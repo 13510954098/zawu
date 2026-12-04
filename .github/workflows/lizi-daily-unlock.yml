@@ -1,0 +1,38 @@
+name: lizi-daily-unlock
+
+# 每天北京时间 00:05 给栗子漫画账号解锁「当天全天阅读时间」。
+# 流程（逆向所得）：reward/query 登记 transId → reward/progress 结算，每天 3 次，
+# 前两次各 +30 分钟，第 3 次把剩余时间拉到当天 24:00。
+# 注意：schedule 只用默认分支（main）里的这份 cron，放在其它分支不会自动跑。
+
+on:
+  schedule:
+    - cron: '5 16 * * *'      # UTC 16:05 = 北京次日 00:05
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lizi-daily-unlock
+  cancel-in-progress: false
+
+jobs:
+  unlock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 解锁当天阅读时间
+        env:
+          LIZI_EMAIL: ${{ secrets.LIZI_EMAIL }}
+          LIZI_PWD: ${{ secrets.LIZI_PWD }}
+          LIZI_CHAPTER: '492177'
+          LIZI_GAP: '60'
+          LIZI_VERIFY_WAIT: '30'
+        run: python3 lizi/unlock.py
+
+      - name: 汇总
+        if: always()
+        run: echo "结束于 $(date -u '+%Y-%m-%d %H:%M:%SZ')（UTC）" >> "$GITHUB_STEP_SUMMARY"
