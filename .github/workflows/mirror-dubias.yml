@@ -2,6 +2,9 @@ name: Mirror dubias
 
 # 把 Ikaleio/dubias 的最新状态快照到本仓库的 mirror/dubias 分支，
 # 用于上游仓库被删除或封禁时保留一份可用副本。
+#
+# 注：GITHUB_TOKEN 无权推送 .github/workflows/ 下的文件，
+# 因此快照时会把该目录改名为 .github/workflows-disabled/，内容不丢失。
 
 on:
   schedule:
@@ -14,8 +17,6 @@ on:
 
 permissions:
   contents: write
-  # 上游仓库自带 .github/workflows/pages.yml，推送工作流文件需要该权限
-  workflows: write
 
 concurrency:
   group: mirror-dubias
@@ -38,8 +39,20 @@ jobs:
           git clone --depth 1 --single-branch --branch main https://github.com/Ikaleio/dubias.git src
           cd src
           UPSTREAM_SHA=$(git rev-parse HEAD)
-          NEW_TREE=$(git rev-parse 'HEAD^{tree}')
-          echo "upstream ${UPSTREAM_SHA} tree ${NEW_TREE}"
+
+          # 绕开工作流文件的推送限制，保留内容
+          if [ -d .github/workflows ]; then
+            mkdir -p .github/workflows-disabled
+            cp -a .github/workflows/. .github/workflows-disabled/
+            rm -rf .github/workflows
+          fi
+
+          # 重新初始化，避免把浅克隆的残缺历史推上去
+          rm -rf .git
+          git init -q -b snapshot
+          git add -A
+          TREE=$(git write-tree)
+          echo "upstream ${UPSTREAM_SHA} snapshot tree ${TREE}"
 
           REMOTE_SHA=$(git ls-remote "${PUSH_URL}" "refs/heads/${BRANCH}" | awk '{print $1}')
           CURRENT_TREE=""
@@ -48,17 +61,14 @@ jobs:
               "https://api.github.com/repos/${REPO}/commits/${REMOTE_SHA}" \
               | jq -r '.commit.tree.sha? // empty' || true)
           fi
-          if [ "${CURRENT_TREE}" = "${NEW_TREE}" ]; then
-            echo "No change (tree ${NEW_TREE})"
+          if [ "${CURRENT_TREE}" = "${TREE}" ]; then
+            echo "No change (tree ${TREE})"
             exit 0
           fi
 
-          # 重新初始化，避免把浅克隆的残缺历史推上去
-          rm -rf .git
-          git init -q -b snapshot
-          git add -A
           git -c user.name="dubias-mirror" \
               -c user.email="dubias-mirror@users.noreply.github.com" \
-              commit -q -m "Mirror Ikaleio/dubias@${UPSTREAM_SHA:0:12} @ $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+              commit -q -m "Mirror Ikaleio/dubias@${UPSTREAM_SHA:0:12} @ $(date -u +%Y-%m-%dT%H:%M:%SZ)" \
+              -m ".github/workflows 已改名为 .github/workflows-disabled：GITHUB_TOKEN 无法推送工作流文件。"
           git push --force "${PUSH_URL}" "HEAD:refs/heads/${BRANCH}"
           echo "Mirrored ${UPSTREAM_SHA} -> ${BRANCH}"
