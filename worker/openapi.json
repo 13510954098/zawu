@@ -1,0 +1,129 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Dubias API proxy",
+    "version": "1.0.0",
+    "description": "A transparent HTTPS relay for LLM API requests from browsers, implemented by `worker/main.js`. The site proxy at `/api/proxy` accepts same-origin calls only; a self-deployed Worker also accepts the origins listed in `ALLOWED_ORIGINS` and answers on any path.",
+    "license": { "name": "MIT", "url": "https://github.com/Ikaleio/dubias/blob/main/LICENSE" }
+  },
+  "servers": [
+    { "url": "https://lm.ikale.io", "description": "Site proxy, for pages served from lm.ikale.io" },
+    {
+      "url": "https://{worker}",
+      "description": "A self-deployed Worker",
+      "variables": { "worker": { "default": "dubias-api-proxy.example.workers.dev", "description": "Host name of the Worker" } }
+    }
+  ],
+  "tags": [{ "name": "proxy", "description": "Relay and health check" }],
+  "paths": {
+    "/api/proxy": {
+      "get": {
+        "operationId": "checkProxy",
+        "tags": ["proxy"],
+        "summary": "Health check",
+        "description": "Identifies a Dubias proxy and lists its supported upstream formats. The web app calls it from Check proxy. It takes no key and sends nothing upstream.",
+        "responses": {
+          "200": { "description": "The proxy is available.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Health" } } } },
+          "403": { "$ref": "#/components/responses/Forbidden" }
+        }
+      },
+      "post": {
+        "operationId": "relayRequest",
+        "tags": ["proxy"],
+        "summary": "Relay an API request",
+        "description": "Sends `body` to the upstream endpoint `url` and relays the JSON or SSE response, including its status. The proxy sends the caller's key as `x-goog-api-key` for Gemini and `x-api-key` for Messages. Messages also receives `anthropic-version: 2023-06-01` and, when `body` contains `speed`, `anthropic-beta: fast-mode-2026-02-01`. Chat Completions and Responses receive `Authorization`. The proxy blocks redirects, omits cookies and applies a 250-second timeout. Cancelling the call cancels the upstream request.",
+        "security": [{ "upstreamKey": [] }],
+        "requestBody": {
+          "required": true,
+          "content": { "application/json": { "schema": { "$ref": "#/components/schemas/RelayRequest" } } }
+        },
+        "responses": {
+          "200": {
+            "description": "The upstream response, streamed unchanged. Other upstream statuses, such as 401 or 429, are relayed as they are.",
+            "content": {
+              "application/json": { "schema": { "type": "object", "description": "The upstream JSON body." } },
+              "text/event-stream": { "schema": { "type": "string", "description": "The upstream SSE stream." } }
+            }
+          },
+          "400": { "$ref": "#/components/responses/Error", "description": "The protocol, body or public HTTPS endpoint is invalid for the selected format." },
+          "401": { "$ref": "#/components/responses/Error", "description": "The `Authorization: Bearer` header is missing." },
+          "403": { "$ref": "#/components/responses/Forbidden" },
+          "413": { "$ref": "#/components/responses/Error", "description": "The request body exceeds 128 KiB." },
+          "415": { "$ref": "#/components/responses/Error", "description": "The request is not `application/json`." },
+          "499": { "$ref": "#/components/responses/Error", "description": "The caller cancelled the request." },
+          "502": { "$ref": "#/components/responses/Error", "description": "The upstream redirected, returned an unsupported content type with a success status, or could not be reached." },
+          "504": { "$ref": "#/components/responses/Error", "description": "The upstream did not answer within 250 seconds." }
+        }
+      },
+      "options": {
+        "operationId": "preflight",
+        "tags": ["proxy"],
+        "summary": "CORS preflight",
+        "description": "Answered by a self-deployed Worker for the origins in `ALLOWED_ORIGINS`. Browsers send it on their own before a cross-origin `POST`.",
+        "parameters": [
+          { "name": "Origin", "in": "header", "required": true, "schema": { "type": "string" }, "example": "https://lm.ikale.io" },
+          { "name": "Access-Control-Request-Method", "in": "header", "required": true, "schema": { "type": "string" }, "example": "POST" }
+        ],
+        "responses": {
+          "204": {
+            "description": "The origin is allowed. The response carries `Access-Control-Allow-Origin`, `Access-Control-Allow-Methods: GET, POST, OPTIONS`, `Access-Control-Allow-Headers: authorization, content-type` and `Access-Control-Max-Age: 7200`."
+          },
+          "403": { "description": "The origin is not allowed; the response has no CORS headers." }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "upstreamKey": { "type": "http", "scheme": "bearer", "description": "The API key of the upstream service. The proxy does not store it." }
+    },
+    "schemas": {
+      "RelayRequest": {
+        "type": "object",
+        "required": ["url", "format", "body"],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "description": "The complete public HTTPS endpoint on port 443. Use `/chat/completions`, `/responses`, `/messages`, or a Gemini `/models/{model}:generateContent` endpoint. For Gemini SSE, use `:streamGenerateContent`; the proxy supplies `?alt=sse`. URLs must omit credentials and fragments. The only allowed query is `?alt=sse` on Gemini streaming endpoints.",
+            "examples": ["https://api.example.com/v1/chat/completions"]
+          },
+          "format": { "type": "string", "enum": ["openai", "responses", "anthropic", "gemini"], "description": "Chat Completions, Responses, Messages or Gemini API." },
+          "body": {
+            "type": "object",
+            "properties": {
+              "model": { "type": "string", "minLength": 1 },
+              "stream": { "type": "boolean", "description": "Selects SSE for Chat Completions, Responses and Messages." },
+              "contents": { "type": "array", "minItems": 1, "items": { "type": "object" }, "description": "Gemini conversation turns." }
+            },
+            "additionalProperties": true,
+            "description": "The upstream request body, forwarded as supplied. Gemini requires `contents` and selects the model and streaming mode from the endpoint URL. The other formats require `model`."
+          }
+        },
+        "if": { "properties": { "format": { "const": "gemini" } } },
+        "then": { "properties": { "body": { "required": ["contents"] } } },
+        "else": { "properties": { "body": { "required": ["model"] } } }
+      },
+      "Health": {
+        "type": "object",
+        "required": ["service", "formats"],
+        "properties": {
+          "service": { "type": "string", "const": "dubias-api-proxy" },
+          "formats": { "type": "array", "items": { "type": "string", "enum": ["openai", "responses", "anthropic", "gemini"] } }
+        }
+      },
+      "Error": {
+        "type": "object",
+        "required": ["error"],
+        "properties": { "error": { "type": "object", "required": ["message"], "properties": { "message": { "type": "string" } } } }
+      }
+    },
+    "responses": {
+      "Error": { "description": "An error raised by the proxy itself.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } } },
+      "Forbidden": {
+        "description": "The page's origin may not use this proxy, or a same-origin proxy received a cross-site request.",
+        "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Error" } } }
+      }
+    }
+  }
+}
