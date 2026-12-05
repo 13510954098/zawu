@@ -1,0 +1,113 @@
+name: Kaspersky JADX 全量反编译
+
+on:
+  workflow_dispatch: {}
+  push:
+    paths:
+      - '.github/workflows/kaspersky-jadx.yml'
+
+permissions:
+  contents: write
+
+env:
+  APK_URL: 'https://media.githubusercontent.com/media/13510954098/zawu/kaspersky/kaspersky.apk'
+  APK_SHA256: 'e2ab239f16a957d8af034f8ae17bd066c1bb30cdc4e85a7a1c8cb129720d3f9f'
+
+jobs:
+  jadx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: 安装固定版本工具链
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq unzip curl file binutils > /dev/null
+          curl -fsSL --retry 4 -o /tmp/jadx.zip https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-1.5.7.zip
+          echo '1755e4242ade71a077438723689f404079592ec7764a3a0572f98fef94ebcbf3  /tmp/jadx.zip' | sha256sum -c -
+          sudo rm -rf /opt/jadx && sudo mkdir -p /opt/jadx
+          sudo unzip -q /tmp/jadx.zip -d /opt/jadx
+          sudo ln -sf /opt/jadx/bin/jadx /usr/local/bin/jadx
+          pip3 install --break-system-packages -q apkid pyelftools || true
+          jadx --version | head -1
+
+      - name: 下载 Kaspersky APK 并校验哈希
+        run: |
+          mkdir -p work
+          curl -fL --retry 8 --retry-delay 3 --max-time 1800 -o work/app.apk "$APK_URL"
+          echo "$APK_SHA256  work/app.apk" | sha256sum -c -
+          ls -lh work/app.apk | tee work/apk_size.txt
+
+      - name: 加固/壳指纹（尽力而为）
+        continue-on-error: true
+        run: |
+          apkid -j work/app.apk > work/apkid.json 2> work/apkid.log || true
+          head -c 2000 work/apkid.json || true
+
+      - name: JADX 全量反编译（10G 堆，失败不阻塞后续）
+        run: |
+          set +e
+          export JAVA_OPTS='-Xmx10g'
+          timeout 5400 jadx -d work/jadx --no-res --threads-count 4 work/app.apk > work/jadx.log 2>&1
+          RC=$?
+          echo "jadx_exit=$RC" | tee work/jadx.status
+          tail -30 work/jadx.log
+          exit 0
+
+      - name: 汇总类清单与打包自有源码
+        run: |
+          set +e
+          mkdir -p dist/src
+          if [ -d work/jadx/sources ]; then
+            find work/jadx/sources -name '*.java' | wc -l | tee dist/java_count.txt
+            find work/jadx/sources -name '*.java' \
+              | sed 's#work/jadx/sources/##;s#/#.#g;s#.java$##' | sort > dist/classes.txt
+            for p in com/kaspersky com/kaspersky_clean com/kms com/kavsdk; do
+              if [ -d "work/jadx/sources/$p" ]; then
+                cp -r "work/jadx/sources/$p" "dist/src/$p"
+              fi
+            done
+            tar -czf dist/kaspersky-src.tar.gz -C dist/src . 2>/dev/null || true
+            du -sh dist/src dist/kaspersky-src.tar.gz 2>/dev/null
+          else
+            echo 'no sources produced' | tee dist/java_count.txt
+          fi
+          cp work/jadx.log work/jadx.status work/apkid.json work/apk_size.txt dist/ 2>/dev/null || true
+          cat > dist/SUMMARY.md <<EOF
+          # Kaspersky APK — JADX runner 产物
+
+          - run: #${{ github.run_number }}
+          - APK: 211,242,970 bytes, SHA-256 \`$APK_SHA256\`
+          - 反编译状态: \`$(cat work/jadx.status 2>/dev/null || echo unknown)\`
+          - Java 文件数: \`$(cat dist/java_count.txt 2>/dev/null || echo 0)\`
+          - 说明: 仅打包 com.kaspersky / com.kaspersky_clean / com.kms / com.kavsdk 自有代码，第三方与混淆 x/* 不打包。
+          EOF
+          ls -lh dist | head -20
+
+      - name: 推送到结果分支
+        run: |
+          set -e
+          git config user.name 're-bot'
+          git config user.email 're-bot@users.noreply.github.com'
+          DEST='reports/kaspersky-jadx'
+          mkdir -p "$DEST"
+          cp dist/SUMMARY.md dist/classes.txt dist/java_count.txt dist/apkid.json dist/jadx.log dist/jadx.status dist/apk_size.txt "$DEST/" 2>/dev/null || true
+          cp dist/kaspersky-src.tar.gz "$DEST/" 2>/dev/null || true
+          git checkout -B re/kaspersky-jadx
+          git add "$DEST"
+          git commit -m "re: Kaspersky JADX 反编译产物 (run ${{ github.run_number }})" || echo '无变更'
+          git push --force origin re/kaspersky-jadx
+
+      - name: 上传 artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kaspersky-jadx-${{ github.run_number }}
+          path: dist
+          retention-days: 14
