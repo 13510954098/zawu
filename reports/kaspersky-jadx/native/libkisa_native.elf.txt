@@ -1,0 +1,186 @@
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           AArch64
+  Version:                           0x1
+  Entry point address:               0x0
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          577392 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         9
+  Size of section headers:           64 (bytes)
+  Number of section headers:         29
+  Section header string table index: 28
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 9 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset             VirtAddr           PhysAddr
+                 FileSiz            MemSiz              Flags  Align
+  PHDR           0x0000000000000040 0x0000000000000040 0x0000000000000040
+                 0x00000000000001f8 0x00000000000001f8  R      0x8
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000085f20 0x0000000000085f20  R E    0x4000
+  LOAD           0x0000000000085f20 0x0000000000089f20 0x0000000000089f20
+                 0x0000000000005a50 0x00000000000060e0  RW     0x4000
+  LOAD           0x000000000008b970 0x0000000000093970 0x0000000000093970
+                 0x0000000000001400 0x0000000000005880  RW     0x4000
+  DYNAMIC        0x000000000008b180 0x000000000008f180 0x000000000008f180
+                 0x00000000000001e0 0x00000000000001e0  RW     0x8
+  GNU_RELRO      0x0000000000085f20 0x0000000000089f20 0x0000000000089f20
+                 0x0000000000005a50 0x00000000000060e0  R      0x1
+  GNU_EH_FRAME   0x0000000000019698 0x0000000000019698 0x0000000000019698
+                 0x0000000000002a3c 0x0000000000002a3c  R      0x4
+  GNU_STACK      0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000000000 0x0000000000000000  RW     0x0
+  NOTE           0x0000000000000238 0x0000000000000238 0x0000000000000238
+                 0x00000000000000b0 0x00000000000000b0  R      0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .note.android.ident .note.gnu.build-id .dynsym .gnu.version .gnu.version_d .gnu.version_r .gnu.hash .dynstr .rela.dyn .rela.plt .gcc_except_table .rodata .eh_frame_hdr .eh_frame .text __lcxx_override .plt 
+   02     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt .relro_padding 
+   03     .data .bss 
+   04     .dynamic 
+   05     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt .relro_padding 
+   06     .eh_frame_hdr 
+   07     
+   08     .note.android.ident .note.gnu.build-id 
+
+Dynamic section at offset 0x8b180 contains 30 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [liblog.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so]
+ 0x000000000000000e (SONAME)             Library soname: [libkisa_native.so]
+ 0x000000000000001e (FLAGS)              BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW
+ 0x0000000000000007 (RELA)               0x12e0
+ 0x0000000000000008 (RELASZ)             56496 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffff9 (RELACOUNT)          2352
+ 0x0000000000000017 (JMPREL)             0xef90
+ 0x0000000000000002 (PLTRELSZ)           1944 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x8f6d0
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000006 (SYMTAB)             0x2e8
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000005 (STRTAB)             0xd04
+ 0x000000000000000a (STRSZ)              1500 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0xcb8
+ 0x0000000000000019 (INIT_ARRAY)         0x8f050
+ 0x000000000000001b (INIT_ARRAYSZ)       304 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x8f040
+ 0x000000000000001c (FINI_ARRAYSZ)       16 (bytes)
+ 0x000000006ffffff0 (VERSYM)             0xb88
+ 0x000000006ffffffc (VERDEF)             0xc40
+ 0x000000006ffffffd (VERDEFNUM)          2
+ 0x000000006ffffffe (VERNEED)            0xc78
+ 0x000000006fffffff (VERNEEDNUM)         2
+ 0x0000000000000000 (NULL)               0x0
+
+Symbol table '.dynsym' contains 92 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (3)
+     2: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (3)
+     3: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __register_atfork@LIBC (3)
+     4: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_init@LIBC (3)
+     5: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_destroy@LIBC (3)
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_lock@LIBC (3)
+     7: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_unlock@LIBC (3)
+     8: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __vsprintf_chk@LIBC (3)
+     9: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND vsnprintf@LIBC (3)
+    10: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strlen@LIBC (3)
+    11: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcslen@LIBC (3)
+    12: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND calloc@LIBC (3)
+    13: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (3)
+    14: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (3)
+    15: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (3)
+    16: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fflush@LIBC (3)
+    17: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fwrite@LIBC (3)
+    18: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND realloc@LIBC (3)
+    19: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __memcpy_chk@LIBC (3)
+    20: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __memset_chk@LIBC (3)
+    21: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memcmp@LIBC (3)
+    22: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memcpy@LIBC (3)
+    23: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_rdlock@LIBC (3)
+    24: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_unlock@LIBC (3)
+    25: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_rwlock_wrlock@LIBC (3)
+    26: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND syscall@LIBC (3)
+    27: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memmove@LIBC (3)
+    28: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memset@LIBC (3)
+    29: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strerror_r@LIBC (3)
+    30: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND snprintf@LIBC (3)
+    31: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (3)
+    32: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_wait@LIBC (3)
+    33: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_broadcast@LIBC (3)
+    34: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND memchr@LIBC (3)
+    35: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wmemchr@LIBC (3)
+    36: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtof@LIBC (3)
+    37: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtod@LIBC (3)
+    38: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND newlocale@LIBC (3)
+    39: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND uselocale@LIBC (3)
+    40: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND vsscanf@LIBC (3)
+    41: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strftime_l@LIBC (3)
+    42: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND mbsrtowcs@LIBC (3)
+    43: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND sscanf@LIBC (3)
+    44: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND vasprintf@LIBC (3)
+    45: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND freelocale@LIBC (3)
+    46: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND iswlower_l@LIBC (3)
+    47: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcsnrtombs@LIBC (3)
+    48: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND wcrtomb@LIBC (3)
+    49: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND mbsnrtowcs@LIBC (3)
+    50: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND mbrtowc@LIBC (3)
+    51: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND mbtowc@LIBC (3)
+    52: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __ctype_get_mb_cur_max@LIBC (3)
+    53: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND mbrlen@LIBC (3)
+    54: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strcmp@LIBC (3)
+    55: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtoll_l@LIBC (3)
+    56: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtoull_l@LIBC (3)
+    57: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strtold_l@LIBC (3)
+    58: 0000000000000000     0 OBJECT  GLOBAL DEFAULT  UND __sF@LIBC (3)
+    59: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND ungetc@LIBC (3)
+    60: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND getc@LIBC (3)
+    61: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND ungetwc@LIBC (3)
+    62: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND getwc@LIBC (3)
+    63: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fputwc@LIBC (3)
+    64: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __memmove_chk@LIBC (3)
+    65: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_create@LIBC (3)
+    66: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_delete@LIBC (3)
+    67: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_getspecific@LIBC (3)
+    68: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_setspecific@LIBC (3)
+    69: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND vfprintf@LIBC (3)
+    70: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fputc@LIBC (3)
+    71: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND android_set_abort_message@LIBC (3)
+    72: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND openlog@LIBC (3)
+    73: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND syslog@LIBC (3)
+    74: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND closelog@LIBC (3)
+    75: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND posix_memalign@LIBC (3)
+    76: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_once@LIBC (3)
+    77: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND getauxval@LIBC (3)
+    78: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __system_property_get@LIBC (3)
+    79: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strncmp@LIBC (3)
+    80: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fprintf@LIBC (3)
+    81: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dl_iterate_phdr@LIBC (4)
+    82: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __stack_chk_fail@LIBC (3)
+    83: 000000000006a534    16 FUNC    GLOBAL DEFAULT   15 Java_com_kms_kmsshared_Utils_initNative@@NATIVELIB
+    84: 000000000006a544    12 FUNC    GLOBAL DEFAULT   15 Java_com_kms_kmsshared_Utils_freeNative@@NATIVELIB
+    85: 000000000006a550  1248 FUNC    GLOBAL DEFAULT   15 Java_com_kms_kmsshared_Utils_getPasswordHash@@NATIVELIB
+    86: 000000000006d82c   568 FUNC    GLOBAL DEFAULT   15 Java_com_kms_signaturechecker_KisaSignatureChecker_destroy@@NATIVELIB
+    87: 000000000006da64  2252 FUNC    GLOBAL DEFAULT   15 Java_com_kms_signaturechecker_KisaSignatureChecker_calculateHash@@NATIVELIB
+    88: 000000000006a550     0 FUNC    GLOBAL DEFAULT   15 Java_com_kms_kmsshared_Utils_simulateNativeCrash@@NATIVELIB
+    89: 000000000006aae4 11140 FUNC    GLOBAL DEFAULT   15 Java_com_kms_signaturechecker_KisaSignatureChecker_construct@@NATIVELIB
+    90: 000000000006e614  1296 FUNC    GLOBAL DEFAULT   15 Java_com_kms_signaturechecker_KisaSignatureChecker_findHash@@NATIVELIB
+    91: 000000000006ec0c  1988 FUNC    GLOBAL DEFAULT   15 Java_com_kms_signaturechecker_KisaSignatureChecker_verifySignature@@NATIVELIB

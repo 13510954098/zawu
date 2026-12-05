@@ -1,0 +1,217 @@
+ELF Header:
+  Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF64
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              DYN (Shared object file)
+  Machine:                           AArch64
+  Version:                           0x1
+  Entry point address:               0x0
+  Start of program headers:          64 (bytes into file)
+  Start of section headers:          2621640 (bytes into file)
+  Flags:                             0x0
+  Size of this header:               64 (bytes)
+  Size of program headers:           56 (bytes)
+  Number of program headers:         10
+  Size of section headers:           64 (bytes)
+  Number of section headers:         30
+  Section header string table index: 29
+
+Elf file type is DYN (Shared object file)
+Entry point 0x0
+There are 10 program headers, starting at offset 64
+
+Program Headers:
+  Type           Offset             VirtAddr           PhysAddr
+                 FileSiz            MemSiz              Flags  Align
+  PHDR           0x0000000000000040 0x0000000000000040 0x0000000000000040
+                 0x0000000000000230 0x0000000000000230  R      0x8
+  LOAD           0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x00000000000780bc 0x00000000000780bc  R      0x4000
+  LOAD           0x00000000000780c0 0x000000000007c0c0 0x000000000007c0c0
+                 0x0000000000102330 0x0000000000102330  R E    0x4000
+  LOAD           0x000000000017a400 0x0000000000182400 0x0000000000182400
+                 0x00000000000eb268 0x00000000000edc00  RW     0x4000
+  LOAD           0x0000000000265670 0x0000000000271670 0x0000000000271670
+                 0x000000000001a868 0x000000000004f398  RW     0x4000
+  DYNAMIC        0x00000000002652c8 0x000000000026d2c8 0x000000000026d2c8
+                 0x00000000000001c0 0x00000000000001c0  RW     0x8
+  GNU_RELRO      0x000000000017a400 0x0000000000182400 0x0000000000182400
+                 0x00000000000eb268 0x00000000000edc00  R      0x1
+  GNU_EH_FRAME   0x00000000000774b8 0x00000000000774b8 0x00000000000774b8
+                 0x0000000000000204 0x0000000000000204  R      0x4
+  GNU_STACK      0x0000000000000000 0x0000000000000000 0x0000000000000000
+                 0x0000000000000000 0x0000000000000000  RW     0x0
+  NOTE           0x0000000000000270 0x0000000000000270 0x0000000000000270
+                 0x00000000000000b0 0x00000000000000b0  R      0x4
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     
+   01     .note.android.ident .note.go.buildid .dynsym .gnu.version .gnu.version_r .gnu.hash .hash .dynstr .rela.dyn .rela.plt .rodata .eh_frame_hdr .eh_frame 
+   02     .text .plt 
+   03     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt .relro_padding 
+   04     .go.buildinfo .noptrdata .data .bss .noptrbss 
+   05     .dynamic 
+   06     .data.rel.ro .fini_array .init_array .dynamic .got .got.plt .relro_padding 
+   07     .eh_frame_hdr 
+   08     
+   09     .note.android.ident .note.go.buildid 
+
+Dynamic section at offset 0x2652c8 contains 28 entries:
+  Tag        Type                         Name/Value
+ 0x0000000000000001 (NEEDED)             Shared library: [liblog.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libdl.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libm.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so]
+ 0x000000000000001e (FLAGS)              SYMBOLIC BIND_NOW
+ 0x000000006ffffffb (FLAGS_1)            Flags: NOW NODELETE
+ 0x0000000000000007 (RELA)               0x1f08
+ 0x0000000000000008 (RELASZ)             263064 (bytes)
+ 0x0000000000000009 (RELAENT)            24 (bytes)
+ 0x000000006ffffff9 (RELACOUNT)          10960
+ 0x0000000000000017 (JMPREL)             0x422a0
+ 0x0000000000000002 (PLTRELSZ)           1200 (bytes)
+ 0x0000000000000003 (PLTGOT)             0x26d4c0
+ 0x0000000000000014 (PLTREL)             RELA
+ 0x0000000000000006 (SYMTAB)             0x320
+ 0x000000000000000b (SYMENT)             24 (bytes)
+ 0x0000000000000005 (STRTAB)             0x158c
+ 0x000000000000000a (STRSZ)              2424 (bytes)
+ 0x000000006ffffef5 (GNU_HASH)           0xfc8
+ 0x0000000000000004 (HASH)               0x11b4
+ 0x0000000000000019 (INIT_ARRAY)         0x26d2c0
+ 0x000000000000001b (INIT_ARRAYSZ)       8 (bytes)
+ 0x000000000000001a (FINI_ARRAY)         0x26d2b0
+ 0x000000000000001c (FINI_ARRAYSZ)       16 (bytes)
+ 0x000000006ffffff0 (VERSYM)             0xe90
+ 0x000000006ffffffe (VERNEED)            0xf84
+ 0x000000006fffffff (VERNEEDNUM)         2
+ 0x0000000000000000 (NULL)               0x0
+
+Symbol table '.dynsym' contains 122 entries:
+   Num:    Value          Size Type    Bind   Vis      Ndx Name
+     0: 0000000000000000     0 NOTYPE  LOCAL  DEFAULT  UND 
+     1: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_finalize@LIBC (2)
+     2: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __cxa_atexit@LIBC (2)
+     3: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND malloc@LIBC (2)
+     4: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND free@LIBC (2)
+     5: 0000000000000000     0 OBJECT  GLOBAL DEFAULT  UND __sF@LIBC (2)
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fwrite@LIBC (2)
+     7: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND vfprintf@LIBC (2)
+     8: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fputc@LIBC (2)
+     9: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __android_log_vprint
+    10: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND abort@LIBC (2)
+    11: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dlopen@LIBC (3)
+    12: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dlsym@LIBC (3)
+    13: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND dlclose@LIBC (3)
+    14: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_key_create@LIBC (2)
+    15: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_setspecific@LIBC (2)
+    16: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_create@LIBC (2)
+    17: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND nanosleep@LIBC (2)
+    18: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_detach@LIBC (2)
+    19: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND strerror@LIBC (2)
+    20: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND fprintf@LIBC (2)
+    21: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_lock@LIBC (2)
+    22: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_wait@LIBC (2)
+    23: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_mutex_unlock@LIBC (2)
+    24: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_cond_broadcast@LIBC (2)
+    25: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND sigfillset@LIBC (2)
+    26: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_sigmask@LIBC (2)
+    27: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_attr_init@LIBC (2)
+    28: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_attr_getstacksize@LIBC (2)
+    29: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND __errno@LIBC (2)
+    30: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND pthread_attr_destroy@LIBC (2)
+    31: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND mmap@LIBC (2)
+    32: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND munmap@LIBC (2)
+    33: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND setenv@LIBC (2)
+    34: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND unsetenv@LIBC (2)
+    35: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND sigemptyset@LIBC (2)
+    36: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND sigaddset@LIBC (2)
+    37: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND sigaction@LIBC (2)
+    38: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND sigismember@LIBC (2)
+    39: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND setegid@LIBC (2)
+    40: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND seteuid@LIBC (2)
+    41: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND setgid@LIBC (2)
+    42: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND setgroups@LIBC (2)
+    43: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND setregid@LIBC (2)
+    44: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND setresgid@LIBC (2)
+    45: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND setresuid@LIBC (2)
+    46: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND setreuid@LIBC (2)
+    47: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND setuid@LIBC (2)
+    48: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND getnameinfo@LIBC (2)
+    49: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND getaddrinfo@LIBC (2)
+    50: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND freeaddrinfo@LIBC (2)
+    51: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND gai_strerror@LIBC (2)
+    52: 00000000000e4f30   112 FUNC    GLOBAL DEFAULT   14 crosscall2
+    53: 000000000017cde0    64 FUNC    GLOBAL DEFAULT   14 _cgoexp_3eca9d5f4525_WireGuardGoGetRuntimeStatistics
+    54: 000000000017d704     8 FUNC    GLOBAL DEFAULT   14 x_cgo_unsetenv
+    55: 000000000017d50c   164 FUNC    GLOBAL DEFAULT   14 _cgo_sys_thread_start
+    56: 00000000000774a0     8 OBJECT  GLOBAL DEFAULT   11 GoDirectConnectionClosed
+    57: 000000000017dbb8    20 FUNC    GLOBAL DEFAULT   14 CallArg3FunctionPointer
+    58: 000000000017d6d8    28 FUNC    GLOBAL DEFAULT   14 x_cgo_munmap
+    59: 000000000017ce60   100 FUNC    GLOBAL DEFAULT   14 GenerateKeysPair
+    60: 000000000017d83c    92 FUNC    GLOBAL DEFAULT   14 x_cgo_callers
+    61: 000000000017de78    88 FUNC    GLOBAL DEFAULT   14 _cgo_aa9d4edb43b6_Cfunc_CallArg7FunctionPointer
+    62: 00000000000774a8     8 OBJECT  GLOBAL DEFAULT   11 GoSyncConnectionClosed
+    63: 000000000017d454    68 FUNC    GLOBAL DEFAULT   14 x_cgo_notify_runtime_init_done
+    64: 000000000017dd28    80 FUNC    GLOBAL DEFAULT   14 _cgo_aa9d4edb43b6_Cfunc_CallArg3FunctionPointer
+    65: 000000000028bed0     8 OBJECT  GLOBAL DEFAULT   25 x_cgo_inittls
+    66: 000000000017d898    92 FUNC    GLOBAL DEFAULT   14 x_cgo_thread_start
+    67: 000000000017d70c   304 FUNC    GLOBAL DEFAULT   14 x_cgo_sigaction
+    68: 000000000017df9c   100 FUNC    GLOBAL DEFAULT   14 _cgo_6e10d262398f_C2func_getaddrinfo
+    69: 000000000017cec4   100 FUNC    GLOBAL DEFAULT   14 TunnelConnect
+    70: 000000000017cfbc    68 FUNC    GLOBAL DEFAULT   14 WireGuardGoRunGC
+    71: 000000000017db0c    64 FUNC    GLOBAL DEFAULT   14 _cgo_libc_setuid
+    72: 000000000017dbcc    24 FUNC    GLOBAL DEFAULT   14 CallArg4FunctionPointer
+    73: 000000000017ae60    16 FUNC    GLOBAL DEFAULT   14 main.main
+    74: 000000000017cce0    96 FUNC    GLOBAL DEFAULT   14 _cgoexp_3eca9d5f4525_GenerateKeysPair
+    75: 000000000017cf28    68 FUNC    GLOBAL DEFAULT   14 TunnelDisconnect
+    76: 000000000017db98     4 FUNC    GLOBAL DEFAULT   14 CallArg0FunctionPointer
+    77: 000000000017d258   192 FUNC    GLOBAL DEFAULT   14 x_cgo_sys_thread_create
+    78: 0000000000077498     8 OBJECT  GLOBAL DEFAULT   11 _cgo_yield
+    79: 000000000017d934    64 FUNC    GLOBAL DEFAULT   14 _cgo_libc_seteuid
+    80: 000000000017dac8    68 FUNC    GLOBAL DEFAULT   14 _cgo_libc_setreuid
+    81: 00000000000df0b0    64 FUNC    GLOBAL DEFAULT   14 _cgo_topofstack
+    82: 000000000017dd78    84 FUNC    GLOBAL DEFAULT   14 _cgo_aa9d4edb43b6_Cfunc_CallArg4FunctionPointer
+    83: 000000000017d220    56 FUNC    GLOBAL DEFAULT   14 _cgo_release_context
+    84: 000000000017cf6c    80 FUNC    GLOBAL DEFAULT   14 WireGuardGoGetRuntimeStatistics
+    85: 000000000017d974    64 FUNC    GLOBAL DEFAULT   14 _cgo_libc_setgid
+    86: 000000000017ded0   112 FUNC    GLOBAL DEFAULT   14 _cgo_6e10d262398f_C2func_getnameinfo
+    87: 000000000017ce20    64 FUNC    GLOBAL DEFAULT   14 _cgoexp_3eca9d5f4525_WireGuardGoRunGC
+    88: 000000000017d498    56 FUNC    GLOBAL DEFAULT   14 x_cgo_set_context_function
+    89: 000000000017dbe4    28 FUNC    GLOBAL DEFAULT   14 CallArg5FunctionPointer
+    90: 000000000017dc44    72 FUNC    GLOBAL DEFAULT   14 _cgo_aa9d4edb43b6_Cfunc_CallArg0FunctionPointer
+    91: 00000000000774b0     8 OBJECT  GLOBAL DEFAULT   11 GoTunClosed
+    92: 000000000017cda0    64 FUNC    GLOBAL DEFAULT   14 _cgoexp_3eca9d5f4525_TunnelDisconnect
+    93: 000000000017d6f4    16 FUNC    GLOBAL DEFAULT   14 x_cgo_setenv
+    94: 000000000017d8f4    64 FUNC    GLOBAL DEFAULT   14 _cgo_libc_setegid
+    95: 000000000017d9f4    68 FUNC    GLOBAL DEFAULT   14 _cgo_libc_setregid
+    96: 000000000017db9c    12 FUNC    GLOBAL DEFAULT   14 CallArg1FunctionPointer
+    97: 000000000017d000    68 FUNC    GLOBAL DEFAULT   14 _cgo_3eca9d5f4525_Cfunc__Cmalloc
+    98: 000000000017d04c   212 FUNC    GLOBAL DEFAULT   14 fatalf
+    99: 000000000017ddcc    84 FUNC    GLOBAL DEFAULT   14 _cgo_aa9d4edb43b6_Cfunc_CallArg5FunctionPointer
+   100: 000000000017dc8c    76 FUNC    GLOBAL DEFAULT   14 _cgo_aa9d4edb43b6_Cfunc_CallArg1FunctionPointer
+   101: 000000000017d318   172 FUNC    GLOBAL DEFAULT   14 _cgo_try_pthread_create
+   102: 000000000017da80    72 FUNC    GLOBAL DEFAULT   14 _cgo_libc_setresuid
+   103: 000000000017dc00    32 FUNC    GLOBAL DEFAULT   14 CallArg6FunctionPointer
+   104: 000000000017e054    80 FUNC    GLOBAL DEFAULT   14 _cgo_6e10d262398f_Cfunc_getaddrinfo
+   105: 000000000017dba8    16 FUNC    GLOBAL DEFAULT   14 CallArg2FunctionPointer
+   106: 000000000017e000     8 FUNC    GLOBAL DEFAULT   14 _cgo_6e10d262398f_Cfunc_freeaddrinfo
+   107: 000000000017d4d0    60 FUNC    GLOBAL DEFAULT   14 _cgo_get_context_function
+   108: 000000000017d9b4    64 FUNC    GLOBAL DEFAULT   14 _cgo_libc_setgroups
+   109: 000000000017cd40    96 FUNC    GLOBAL DEFAULT   14 _cgoexp_3eca9d5f4525_TunnelConnect
+   110: 000000000017d6a8    48 FUNC    GLOBAL DEFAULT   14 x_cgo_mmap
+   111: 000000000017de20    88 FUNC    GLOBAL DEFAULT   14 _cgo_aa9d4edb43b6_Cfunc_CallArg6FunctionPointer
+   112: 000000000017e008    76 FUNC    GLOBAL DEFAULT   14 _cgo_6e10d262398f_Cfunc_gai_strerror
+   113: 000000000017da38    72 FUNC    GLOBAL DEFAULT   14 _cgo_libc_setresgid
+   114: 000000000017df40    92 FUNC    GLOBAL DEFAULT   14 _cgo_6e10d262398f_Cfunc_getnameinfo
+   115: 00000000000e4ef0    64 FUNC    GLOBAL DEFAULT   14 _cgo_panic
+   116: 000000000017d044     8 FUNC    GLOBAL DEFAULT   14 _cgo_3eca9d5f4525_Cfunc_free
+   117: 000000000017d5ec   188 FUNC    GLOBAL DEFAULT   14 x_cgo_init
+   118: 000000000017dcd8    80 FUNC    GLOBAL DEFAULT   14 _cgo_aa9d4edb43b6_Cfunc_CallArg2FunctionPointer
+   119: 000000000017d3c4   144 FUNC    GLOBAL DEFAULT   14 _cgo_wait_runtime_init_done
+   120: 000000000017db4c     0 NOTYPE  GLOBAL DEFAULT   14 crosscall1
+   121: 000000000017dc20    36 FUNC    GLOBAL DEFAULT   14 CallArg7FunctionPointer

@@ -1,0 +1,12 @@
+total 26524
+-rw-rw-rw- 1 runner runner    10096 Jan  1  1981 libandroidx.graphics.path.so
+-rw-rw-rw- 1 runner runner 22078888 Jan  1  1981 libapp_services.so
+-rw-rw-rw- 1 runner runner     5240 Jan  1  1981 libcore_dump_watchdog.so
+-rw-rw-rw- 1 runner runner   864616 Jan  1  1981 libcrashlytics-common.so
+-rw-rw-rw- 1 runner runner   222056 Jan  1  1981 libcrashlytics-handler.so
+-rw-rw-rw- 1 runner runner     4744 Jan  1  1981 libcrashlytics-trampoline.so
+-rw-rw-rw- 1 runner runner   231960 Jan  1  1981 libcrashlytics.so
+-rw-rw-rw- 1 runner runner     7112 Jan  1  1981 libdatastore_shared_counter.so
+-rw-rw-rw- 1 runner runner   579248 Jan  1  1981 libkisa_native.so
+-rw-rw-rw- 1 runner runner   506216 Jan  1  1981 libscannative.so
+-rw-rw-rw- 1 runner runner  2623560 Jan  1  1981 libwireguard_go.so

@@ -1,0 +1,780 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:installLocation="internalOnly" package="com.kaspersky.security.cn" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="true" android:xlargeScreens="true"/>
+    <uses-feature android:name="android.hardware.location.network" android:required="false"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-feature android:name="android.hardware.location" android:required="false"/>
+    <uses-feature android:name="android.hardware.location.gps" android:required="false"/>
+    <uses-feature android:name="android.hardware.screen.portrait" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera.front" android:required="false"/>
+    <uses-feature android:name="android.hardware.fingerprint" android:required="false"/>
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.RECEIVE_SMS"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.WRITE_CONTACTS"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.KILL_BACKGROUND_PROCESSES"/>
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.USE_FACERECOGNITION"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <permission android:label="Kashell service" android:name="com.kaspersky.kashell.permission_kisa" android:protectionLevel="signature"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="false"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <uses-permission android:name="no.nordicsemi.android.LOG"/>
+    <queries>
+        <package android:name="no.nordicsemi.android.log"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="com.yandex.auth.action.YA_SDK_LOGIN"/>
+        </intent>
+        <package android:name="com.yandex.browser"/>
+        <package android:name="ru.yandex.searchplugin"/>
+        <package android:name="com.yandex.searchapp"/>
+        <package android:name="ru.yandex.taxi"/>
+        <package android:name="ru.yandex.mail"/>
+        <package android:name="ru.yandex.disk"/>
+        <package android:name="com.yandex.bank"/>
+        <package android:name="ru.yandex.key"/>
+        <package android:name="ru.yandex.auth.client"/>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+        </intent>
+        <package android:name="com.facebook.katana"/>
+        <intent>
+            <action android:name="ru.vk.store.provider.appupdate.RemoteAppUpdateFlowProvider"/>
+        </intent>
+        <intent>
+            <action android:name="ru.vk.store.sdk.install.referrer.InstallReferrerProvider"/>
+        </intent>
+        <intent>
+            <action android:name="ru.vk.store.provider.analytics.AnalyticsProvider"/>
+        </intent>
+        <package android:name="ru.vk.store"/>
+        <package android:name="ru.vk.store.qa"/>
+        <intent>
+            <action android:name="ru.vk.store.RequestIgnoreBatteryOptimizations"/>
+        </intent>
+        <intent>
+            <action android:name="com.appsflyer.referrer.INSTALL_PROVIDER"/>
+        </intent>
+        <package android:name="com.instagram.android"/>
+        <package android:name="com.sec.android.app.samsungapps"/>
+        <package android:name="com.xiaomi.mipicks"/>
+        <intent>
+            <action android:name="com.apptouch.intent.action.update_hms"/>
+        </intent>
+        <intent>
+            <action android:name="com.huawei.appmarket.intent.action.AppDetail"/>
+        </intent>
+        <package android:name="com.hisilicon.android.hiRMService"/>
+        <intent>
+            <action android:name="com.huawei.hms.core.aidlservice"/>
+        </intent>
+        <intent>
+            <action android:name="com.huawei.hms.core"/>
+        </intent>
+        <intent>
+            <action android:name="com.huawei.appmarket.intent.action.ThirdUpdateAction"/>
+        </intent>
+        <package android:name="com.huawei.hff"/>
+        <package android:name="com.huawei.hms"/>
+        <package android:name="com.huawei.hwid"/>
+        <package android:name="com.huawei.hwid.tv"/>
+        <package android:name="com.huawei.works"/>
+    </queries>
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"/>
+    <uses-permission android:name="android.permission.GET_PACKAGE_SIZE"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-feature android:glEsVersion="0x30000" android:required="true"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+    <permission android:name="com.kaspersky.security.cn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.kaspersky.security.cn.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA"/>
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+    <permission android:name="com.kaspersky.security.cn.permission.PROCESS_PUSH_MSG" android:protectionLevel="signature"/>
+    <permission android:name="com.kaspersky.security.cn.permission.PUSH_PROVIDER" android:protectionLevel="signature"/>
+    <permission android:name="com.kaspersky.security.cn.permission.PUSH_WRITE_PROVIDER" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.kaspersky.security.cn.permission.PROCESS_PUSH_MSG"/>
+    <uses-permission android:name="com.kaspersky.security.cn.permission.PUSH_PROVIDER"/>
+    <meta-data android:name="com.huawei.hms.min_api_level:apptouch:apptouch" android:value="4"/>
+    <application android:allowBackup="false" android:allowClearUserData="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:dataExtractionRules="@xml/data_extraction_rules" android:extractNativeLibs="false" android:fullBackupContent="@xml/appsflyer_backup_rules" android:hardwareAccelerated="true" android:icon="@mipmap/app_icon" android:label="@string/app_name" android:largeHeap="true" android:manageSpaceActivity="com.kms.gui.KMS6ManageSpaceActivity" android:name="com.kaspersky.TheApplication" android:networkSecurityConfig="@xml/network_security_config" android:persistent="true" android:preserveLegacyExternalStorage="true" android:requestLegacyExternalStorage="true" android:resizeableActivity="false" android:supportsRtl="true" android:theme="@style/UIKitThemeV2" android:usesCleartextTraffic="false">
+        <meta-data android:name="firebase_crashlytics_collection_enabled" android:value="false"/>
+        <meta-data android:name="firebase_inapp_messaging_auto_data_collection_enabled" android:value="false"/>
+        <meta-data android:name="firebase_inapp_messaging_auto_init_enabled" android:value="false"/>
+        <meta-data android:name="firebase_performance_collection_enabled" android:value="false"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <meta-data android:name="com.google.android.gms.analytics.globalConfigResource" android:resource="@xml/tracker_global_config"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_icon" android:resource="@drawable/ic_notification_ok"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="@string/firebase_push_notification_channel_id"/>
+        <meta-data android:name="com.kaspersky.security.KsConnectService" android:value="@string/old_ks_service"/>
+        <meta-data android:name="com.kaspersky.security.NewKsConnectService" android:value="@string/ks_service_name"/>
+        <meta-data android:name="vpn_enabled" android:value="true"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:configChanges="locale|keyboardHidden|screenSize|layoutDirection" android:launchMode="singleTask" android:name="com.kaspersky_clean.utils.test.FragmentTestActivity" android:theme="@style/UIKitThemeV2.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTop" android:name="com.kms.gui.ShareItActivity" android:theme="@style/UIKitThemeV2.NoActionBar.UserActionDialog"/>
+        <activity android:configChanges="keyboardHidden" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.antivirus.views.AvUserActionActivity" android:theme="@style/UIKitThemeV2.NoActionBar.UserActionDialog"/>
+        <activity android:configChanges="keyboardHidden" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.licensing.have_license.activity.HaveLicenseWizardActivity" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <activity android:configChanges="keyboardHidden" android:launchMode="singleTask" android:name="com.kms.sdcard.GetStorageAccessActivity" android:theme="@style/UIKitThemeV2.NoActionBar.UserActionDialog"/>
+        <activity android:configChanges="keyboardHidden" android:launchMode="singleTask" android:name="com.kms.gui.antiphishing.SmsAskUserActivity" android:theme="@style/UIKitThemeV2.NoActionBar.UserActionDialog.Round16"/>
+        <activity android:name="com.kms.antitheft.gui.DeviceAdminLockScreenActivity" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <activity android:excludeFromRecents="true" android:label="@string/str_passw_recovery_action_header" android:name="com.kaspersky_clean.presentation.antitheft.recovery_code.view.RecoveryCodeActivity" android:theme="@style/UIKitThemeV2.NoActionBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:excludeFromRecents="true" android:name="com.kms.antitheft.gui.CorrectRecoveryActivity" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kms.antitheft.gui.LockInfoActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kms.activation.gui.LicenseInfoActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:name="com.kaspersky_clean.presentation.wizard.common_sso.SsoWizardActivity" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.antispam.AntiSpamMainActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.kms.issues.auto_revoke_permissions.AutoRevokePermissionsActivity" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <activity android:configChanges="uiMode" android:name="com.kaspersky_clean.presentation.features.settings.view.ScreenshotActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:name="com.kaspersky_clean.presentation.antispam.AntiSpamAfterCallSpamActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:name="com.kaspersky_clean.presentation.antispam.AntiSpamAfterCallReportActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kms.gui.KMS6ManageSpaceActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:launchMode="singleTop" android:name="com.kms.rateus.gui.KMSRateUsActivity" android:theme="@style/UIKitThemeV2.RateUsDialog"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kaspersky_clean.presentation.licensing.convert_saas.view.LicenseConvertActivity" android:theme="@style/UIKitThemeV2"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTop" android:name="com.kaspersky_clean.presentation.hack_events.HackBlockActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:name="com.kaspersky_clean.utils.PortalWebViewActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:hardwareAccelerated="false" android:name="com.kms.activation.gui.RenewalValidationFormActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kaspersky.kts.gui.wizard.WizardActivity" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.frw.view.FrwWizardMainActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.carousel.view.PremiumCarouselActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.features.view.FeaturesActivity" android:screenOrientation="behind" android:theme="@style/FeatureScreen"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:name="com.kaspersky_clean.presentation.about.main.AboutActivity" android:theme="@style/FeatureScreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kaspersky.kts.gui.settings.SettingsMainActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:launchMode="singleTask" android:name="com.kms.ipm.gui.view.IpmMessageActivity" android:theme="@style/FeatureScreen"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.firebase_ipm.view.ShowFirebaseIpmActivity" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.kms.ipm.gui.IpmLicenseNotificationActivity" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <activity android:exported="true" android:label="@string/app_name_short" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.launch.view.LauncherActivity" android:theme="@style/SplashScreen"/>
+        <activity-alias android:exported="true" android:name="com.kms.free.PermissionsActivityLauncher" android:targetActivity="com.kaspersky_clean.presentation.launch.view.LauncherActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:name="com.kaspersky_clean.presentation.kpc_share.view.KpcShareUrlActivity" android:theme="@style/FeatureScreen"/>
+        <activity android:label="@string/app_name_short" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.main_screen.MainScreenWrapperActivity" android:theme="@style/FeatureScreen"/>
+        <activity android:name="com.kms.ucp.gui.UcpUsefulnessActivity" android:theme="@style/FeatureScreen"/>
+        <activity android:name="com.kaspersky_clean.presentation.antispam.AntiSpamWizardActivity" android:theme="@style/FeatureScreen"/>
+        <activity android:label="@string/app_name_short" android:name="com.kms.permissions.gui.DeniedPermissionsActivity" android:theme="@style/FeatureScreen"/>
+        <service android:name="com.kms.antivirus.ScanForegroundService"/>
+        <activity android:name="com.kms.wizard.base.FlexibleWizardActivity" android:theme="@style/UIKitThemeV2.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.kms.antivirus.appuninstall.RemoveApplicationThreatActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:name="com.kaspersky.kts.antitheft.photo.CameraPreviewActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:name="com.kms.permissions.gui.PermissionTranslucentActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:name="com.kaspersky_clean.data.inapp_updater.InAppUpdateShadowActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.wizard.compromisedaccount.CompromisedAccountWizardActivity" android:theme="@style/UIKitThemeV2.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.nhdp.SeparateLocationPermissionsWizardActivity" android:theme="@style/UIKitThemeV2.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.licensing.account_based_migration.view.AccountBasedLicenseWizardActivity" android:theme="@style/UIKitThemeV2.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|screenSize" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.licensing.account_based_migration.view.AccountBasedAuthWizardActivity" android:theme="@style/UIKitThemeV2.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.kaspersky_clean.presentation.wizard.agreement.view.SingleAgreementActivity" android:theme="@style/FeatureScreen"/>
+        <activity android:launchMode="singleInstance" android:name="com.kaspersky_clean.presentation.features.app_lock.views.AppLockBlockActivity" android:noHistory="true" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <activity android:autoRemoveFromRecents="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.deep_linking.DeepLinkingActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/Theme.AppCompat.Transparent.NoActionBar">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https"/>
+                <data android:scheme="http"/>
+                <data android:host="www.kaspersky.com" android:pathPattern="/android-security/deeplinks"/>
+                <data android:host="www.kaspersky.com" android:pathPrefix="/kaspersky-premium"/>
+                <data android:host="www.kaspersky.com" android:pathPrefix="/kaspersky-plus"/>
+                <data android:host="www.kaspersky.com" android:pathPrefix="/kaspersky-standard"/>
+                <data android:host="kisaallsoft.page.link"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="kaspersky_exclusion.com" android:scheme="kisa"/>
+                <data android:host="kaspersky_shareit.com" android:scheme="kisa"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.kaspersky_clean.domain.licensing.deeplink.DeepLinkActivationCodeActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.features.antiphishing.redesigned.SafeMessagingRootActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:autoRemoveFromRecents="true" android:configChanges="keyboardHidden" android:excludeFromRecents="true" android:launchMode="singleTop" android:name="com.kaspersky_clean.presentation.features.antiphishing.redesigned.notification.NotificationsAntiPhishingActivity" android:noHistory="true" android:taskAffinity="" android:theme="@style/UIKitThemeV2.NoActionBar.UserActionDialog.Round16"/>
+        <receiver android:exported="true" android:name="com.kms.kmsdaemon.SMSReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+                <action android:name="android.provider.Telephony.GSM_SMS_RECEIVED"/>
+            </intent-filter>
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.intent.action.DATA_SMS_RECEIVED"/>
+                <data android:host="localhost" android:scheme="sms"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.kms.kmsdaemon.BootReceiver" android:priority="999">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:enabled="true" android:exported="true" android:name="com.kms.LAUNCH"/>
+            </intent-filter>
+            <intent-filter android:priority="999">
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kaspersky_clean.domain.antivirus.newapp.NewApplicationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="NEW_APPLICATION_SCAN"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kaspersky.kts.antitheft.GpsStateNotifier">
+            <intent-filter>
+                <action android:name="android.location.PROVIDERS_CHANGED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kms.kmsdaemon.TimeUpdatedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.kms.kmsdaemon.UserPresentReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.USER_PRESENT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:description="@string/app_name" android:exported="false" android:label="@string/app_name" android:name="com.kms.selfprotection.DeviceAdmin" android:permission="android.permission.BIND_DEVICE_ADMIN">
+            <meta-data android:name="android.app.device_admin" android:resource="@xml/device_admin"/>
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kms.kmsdaemon.SmsSentReceiverV1">
+            <intent-filter>
+                <action android:name="com.kms.broadcast.sentsms.v1"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kms.kmsdaemon.SmsSentReceiverV2">
+            <intent-filter>
+                <action android:name="com.kms.broadcast.sentsms.v2"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kms.kmsdaemon.DeliveredSmsReceiver">
+            <intent-filter>
+                <action android:name="com.kms.broadcast.deliveredsms"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.appsflyer.MultipleInstallBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kms.InstallReferrerReceiver">
+            <intent-filter>
+                <action android:name="com.android.vending.INSTALL_REFERRER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.kms.kmsdaemon.WatchDogReceiver">
+            <intent-filter>
+                <action android:exported="true" android:name="com.avsdk.READY"/>
+                <action android:exported="true" android:name="com.avsdk.LAUNCH"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="false" android:exported="true" android:name="com.kaspersky.whocalls.services.IncomingCallReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.PHONE_STATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kaspersky_clean.data.kpc_share.ShareKpcLinkResultReceiver"/>
+        <receiver android:name="com.kms.kmsshared.alarmscheduler.KMSAlarmBroadcastReceiver"/>
+        <receiver android:name="com.kms.licensing.iapurchase.InAppGraceAlertActionReceiver"/>
+        <receiver android:name="com.kaspersky_clean.data.licensing.renew.CancelRenewNotificationReceiver"/>
+        <service android:enabled="true" android:exported="true" android:name="com.kms.free.KsConnectService">
+            <meta-data android:name="com.kaspersky.security.KsConnectService" android:value="@string/old_ks_service"/>
+            <meta-data android:name="com.kaspersky.security.NewKsConnectService" android:value="@string/ks_service_name"/>
+        </service>
+        <service android:enabled="true" android:exported="true" android:name="com.kaspersky.rss_server.remote.security_service.RemoteSecuritySubscriberService"/>
+        <service android:name="com.kavsdk.SdkService"/>
+        <service android:exported="false" android:label="@string/app_name" android:name="com.kaspersky.components.accessibility.KasperskyAccessibility" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/accessibility_service_config"/>
+        </service>
+        <service android:exported="true" android:name="com.kaspersky.kashell.remote.KashellRemoteService" android:permission="com.kaspersky.kashell.permission_kisa">
+            <intent-filter>
+                <action android:name="com.kaspersky.kashell.remote.IKashellRemoteService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.kms.kmsshared.alarmscheduler.JobSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:name="com.kms.antiphishing.WiFiProxyForegroundService"/>
+        <service android:name="com.kms.applock.AppLockForegroundService"/>
+        <service android:foregroundServiceType="specialUse" android:name="com.kms.kmsshared.ApplicationForegroundService">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="This service type is necessary for an uninterrupted background functioning of the antivirus component: for it to scan new files &amp; apps for malicious ones, as well as execute user-defined actions for them (delete or quarantine); to update antivirus database with the latest signatures of malicious objects, thus improving user's protection. This service type may also be used by the following app features that help users have more secure digital experiences: Smart Home Monitor (monitors home Wi-Fi for unsanctioned access), App Lock (secures access to sensitive apps with a code), Safe Browsing (prevents user from opening links to malicious websites or apps), and Where Is My Device (helps locate, protect, or wipe device that's been lost or stolen)."/>
+        </service>
+        <service android:exported="true" android:name="com.kaspersky_clean.data.repositories.antivirus.scan.weekly.service.WeeklyFullScanServiceV21" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:enabled="false" android:name="com.kaspersky.whocalls.services.WhoCallsService"/>
+        <service android:exported="true" android:name="com.kaspersky.whocalls.services.CallScreeningServiceImpl" android:permission="android.permission.BIND_SCREENING_SERVICE">
+            <intent-filter>
+                <action android:name="android.telecom.CallScreeningService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.kaspersky_clean.data.gms.GooglePlayReceiver" android:permission="com.google.android.gms.permission.BIND_NETWORK_TASK_SERVICE">
+            <intent-filter>
+                <action android:name="com.google.android.gms.gcm.ACTION_TASK_READY"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.kaspersky.security.cn.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="com.kaspersky.feature_sso.domain.FacebookProviderInteractor" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="okhttp3.internal.platform.PlatformInitializer" android:value="androidx.startup"/>
+        </provider>
+        <provider android:authorities="com.kaspersky.security.cn.provider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/>
+        </provider>
+        <provider android:authorities="com.kaspersky.security.cn.firebaseinitprovider" android:directBootAware="true" android:exported="false" android:initOrder="600" android:name="com.google.firebase.provider.FirebaseInitProvider"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.feature_compromised_accounts.ui.CompromisedAccountActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="true" android:name="com.kaspersky.check_phone_number.CpnActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.vpn.ui.KisaVpnActivity" android:screenOrientation="behind" android:theme="@style/FeatureScreen.Vpn" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.vpn.ui.faq.KisaVpnFaqActivity" android:screenOrientation="behind" android:theme="@style/FeatureScreen.Vpn"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:excludeFromRecents="true" android:launchMode="singleTask" android:name="com.kaspersky.saas.vpn.PrepareVpnActivity" android:screenOrientation="behind" android:taskAffinity="" android:theme="@style/FeatureScreen.Vpn"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.kaspersky.vpn.ui.regions.KisaVpnRegionsActivity" android:screenOrientation="behind" android:theme="@style/FeatureScreen.Vpn.Regions"/>
+        <activity android:name="com.kaspersky.vpn.presentation.VpnPurchaseActivityStub" android:theme="@style/FeatureScreen.Vpn"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.vpn.ui.KisaVpnAdaptivityDialogActivity" android:screenOrientation="behind" android:taskAffinity="" android:theme="@style/AppTheme.NoActionBar.Transparent"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.vpn.ui.license.VpnAvailabilityForTier2WizardActivity" android:theme="@style/FeatureScreen.Vpn" android:windowSoftInputMode="adjustResize"/>
+        <receiver android:exported="false" android:name="com.kaspersky.notifications.receivers.VpnNotificationsIntentReceiver">
+            <intent-filter>
+                <action android:name="com.kaspersky.nhdp.ACTION_PENDING_INTENT_RECEIVER"/>
+            </intent-filter>
+        </receiver>
+        <activity android:name="com.kaspersky.iap.data.activity.InvisibleActivity" android:theme="@style/Theme.AppCompat.Transparent.NoActionBar"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.kaspersky.feature_ktag.presentation.KtagRootActivity" android:theme="@style/UIKitThemeV2.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky_clean.presentation.main_screen.PrivacyMainScreenActivity" android:theme="@style/FeatureScreen"/>
+        <activity android:name="com.kaspersky.qrscanner.presentation.QrScannerActivity" android:theme="@style/UIKitThemeV2.NoActionBar"/>
+        <provider android:authorities="com.kaspersky.security.cn.app-update-init" android:exported="false" android:name="com.kaspersky.platform.components.appupdate.impl.presentation.provider.AppUpdateInitProvider"/>
+        <receiver android:exported="false" android:name="com.kaspersky.platform.components.appupdate.impl.presentation.receiver.RetryDownloadReceiver">
+            <intent-filter>
+                <action android:name="com.kaspersky.platform.components.appupdate.ACTION_RETRY"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kaspersky.platform.components.appupdate.impl.presentation.receiver.CancelDownloadReceiver">
+            <intent-filter>
+                <action android:name="com.kaspersky.platform.components.appupdate.ACTION_CANCEL"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kaspersky.platform.components.appupdate.impl.presentation.receiver.ApkInstallTriggerReceiver">
+            <intent-filter>
+                <action android:name="com.kaspersky.platform.components.appupdate.ACTION_INSTALL"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kaspersky.platform.components.appupdate.impl.presentation.receiver.ApkInstallStateReceiver"/>
+        <receiver android:exported="false" android:name="com.kaspersky.platform.components.appupdate.impl.presentation.receiver.ApkReplacedReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:foregroundServiceType="dataSync|location|connectedDevice" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.kaspersky.feature_anti_stalking.presentation.view.AntiStalkingRootActivity" android:theme="@style/UIKitThemeV2.NoActionBar" android:windowSoftInputMode="adjustResize"/>
+        <receiver android:exported="false" android:name="com.kaspersky.platform.components.bletags.ktag.domain.KtagScanBroadcastReceiver"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontScale" android:exported="true" android:launchMode="singleTask" android:name="com.kaspersky.feature_sso.presentation.view.SsoActivity" android:theme="@style/UIKitThemeV2.NoActionBar.Transparent">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="kaspersky_auth" android:scheme="kisa"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="" android:name="com.yandex.authsdk.internal.AuthSdkActivity" android:theme="@style/Theme.AuthSdk.Transparent"/>
+        <activity android:launchMode="singleTop" android:name="com.yandex.authsdk.internal.ChromeTabLoginActivity" android:theme="@style/Theme.AuthSdk.Transparent"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:name="com.yandex.authsdk.internal.WebViewLoginActivity" android:theme="@style/Theme.AuthSdk"/>
+        <activity android:exported="true" android:name="com.yandex.authsdk.internal.ChromeTabDataActivity" android:theme="@style/Theme.AuthSdk.Transparent">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:host="yxcec3761398504ef28fac351fe358a043.oauth.yandex.ru"/>
+                <data android:path="/auth/finish"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:path="/auth/finish" android:scheme="yxcec3761398504ef28fac351fe358a043"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.yandex.auth.CLIENT_ID" android:value="cec3761398504ef28fac351fe358a043"/>
+        <meta-data android:name="com.yandex.auth.OAUTH_HOST" android:value="oauth.yandex.ru"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.feature_weak_settings.ui.non_hidden.ui.WeakSettingsActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.kaspersky.feature_weak_settings.ui.threat_detail.ui.ThreatDetailActivity" android:parentActivityName="com.kaspersky.feature_weak_settings.ui.non_hidden.ui.WeakSettingsActivity" android:theme="@style/FeatureScreen"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.feature_weak_settings.ui.wizard.WeakSettingsWizardActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.feature_ksc_myapps.presentation.view.root.AppsMainActivity" android:screenOrientation="behind" android:theme="@style/FeatureScreen"/>
+        <activity android:name="com.kaspersky.feature_ksc_myapps.presentation.view.applicationinfo.ApplicationInfoActivity" android:screenOrientation="behind" android:theme="@style/FeatureScreen"/>
+        <activity android:name="com.kaspersky.feature_ksc_myapps.presentation.view.applicationswithallowedpermissiongroup.ApplicationsWithAllowedPermissionGroupActivity" android:screenOrientation="behind" android:theme="@style/FeatureScreen"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.feature_ksc_myapps.presentation.view.permissiongroupinfo.PermissionGroupInfoActivity" android:screenOrientation="behind" android:theme="@style/FeatureScreen"/>
+        <activity android:launchMode="singleTask" android:name="com.kaspersky.feature_ksc_myapps.presentation.view.AboutFeatureActivity" android:screenOrientation="behind" android:theme="@style/FeatureScreen"/>
+        <activity android:name="com.kaspersky.nhdp.presentation.NhdpMainActivity" android:theme="@style/FeatureScreen" android:windowSoftInputMode="adjustResize"/>
+        <receiver android:exported="false" android:name="com.kaspersky.nhdp.data.NhdpNotificationsIntentReceiver">
+            <intent-filter>
+                <action android:name="com.kaspersky.nhdp.ACTION_PENDING_INTENT_RECEIVER"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="firebase_analytics_collection_enabled" android:value="false"/>
+        <service android:exported="true" android:name="com.kaspersky.data.fcm.FirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:exported="false" android:name="com.kaspersky.data.hms.PushKitMessagingService">
+            <intent-filter>
+                <action android:name="com.huawei.push.action.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="false"/>
+        <meta-data android:name="push_kit_auto_init_enabled" android:value="false"/>
+        <activity android:name="com.kaspersky.billing.provider.api.activity.PurchaseActivity" android:theme="@style/Theme.AppCompat.Transparent.NoActionBar"/>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ndk.CrashlyticsNdkRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.perf.FirebasePerfRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.sessions.FirebaseSessionsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.inappmessaging.display.FirebaseInAppMessagingDisplayKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.inappmessaging.display.FirebaseInAppMessagingDisplayRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.inappmessaging.FirebaseInAppMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.inappmessaging.FirebaseInAppMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.storage.FirebaseStorageKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.storage.StorageRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.appcheck.FirebaseAppCheckRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density|fontScale" android:exported="true" android:launchMode="singleTask" android:name="com.kaspersky.platform.components.myk.auth.main.sso.signin.ui.SsoActivity" android:theme="@style/UIKitThemeV2.DayNight.NoActionBar.Transparent">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="@string/platform__myk__auth__main__account_portal_sso_host" android:scheme="@string/platform__myk__auth__main__account_portal_sso_scheme"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="com.kaspersky.platform.components.myk.auth.activation.accountbased.ui.DeepLinkActivationActivity" android:theme="@style/UIKitThemeV2.DayNight.NoActionBar.Transparent">
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/platform__myk__auth__main__deep_link_activation_scheme_1"/>
+                <data android:scheme="@string/platform__myk__auth__main__deep_link_activation_scheme_2"/>
+                <data android:host="@string/platform__myk__auth__main__deep_link_activation_host"/>
+                <data android:pathPrefix="@string/platform__myk__auth__main__deep_link_activation_path_prefix_1"/>
+                <data android:pathPrefix="@string/platform__myk__auth__main__deep_link_activation_path_prefix_2"/>
+                <data android:pathPrefix="@string/platform__myk__auth__main__deep_link_activation_path_prefix_3"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>
+        <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@string/facebook_client_token"/>
+        <activity android:exported="true" android:name="com.facebook.CustomTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="@string/fb_login_protocol_scheme"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.com.kaspersky.security.cn" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.facebook.sdk.AutoLogAppEventsEnabled" android:value="false"/>
+        <meta-data android:name="com.facebook.sdk.AdvertiserIDCollectionEnabled" android:value="false"/>
+        <service android:exported="false" android:name="com.kaspersky.platform.components.notificationlistener.impl.MtpNotificationListenerService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="8.0.0"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="yandex.maps.runtime.stl.linkage" android:value="static"/>
+        <service android:exported="true" android:name="com.yandex.runtime.connectivity.internal.ConnectivityService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:enabled="true" android:exported="false" android:name="androidx.credentials.playservices.CredentialProviderMetadataHolder">
+            <meta-data android:name="androidx.credentials.CREDENTIAL_PROVIDER_KEY" android:value="androidx.credentials.playservices.CredentialProviderPlayServicesImpl"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.HiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:enabled="true" android:exported="false" android:fitsSystemWindows="true" android:name="androidx.credentials.playservices.IdentityCredentialApiHiddenActivity" android:theme="@style/Theme.Hidden"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="android.ext.adservices" android:required="false"/>
+        <activity android:exported="true" android:name="androidx.compose.ui.tooling.PreviewActivity"/>
+        <activity android:exported="false" android:name="ru.rustore.sdk.activitylauncher.RuStoreActivityLauncher" android:theme="@style/Theme.ActivityLauncher.Transparent"/>
+        <service android:exported="false" android:label="SendMetricsEventJobService" android:name="ru.rustore.sdk.metrics.internal.presentation.SendMetricsEventJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:hianalytics" android:value="hianalytics:6.12.0.301"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:hianalytics:hianalytics" android:value="1"/>
+        <receiver android:exported="false" android:name="com.huawei.hms.analytics.receiver.HiAnalyticsSvcEvtReceiver">
+            <intent-filter>
+                <action android:name="com.huawei.hms.analytics.pps.event"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.kaspersky.security.cn.AnalyticsKitInitializeProvider" android:exported="false" android:name="com.huawei.hms.analytics.provider.AnalyticsInitializeProvider"/>
+        <service android:exported="false" android:name="com.huawei.agconnect.core.ServiceDiscovery">
+            <meta-data android:name="com.huawei.agconnect.credential.CredentialServiceRegistrar:100" android:value="com.huawei.agconnect.core.ServiceRegistrar"/>
+        </service>
+        <receiver android:enabled="true" android:exported="true" android:name="com.kaspersky.remote.security_service.base.KsUninstallReceiver" android:permission="android.permission.BROADCAST_PACKAGE_REMOVED">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
+                <data android:scheme="package"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="KS Protocol" android:value="35"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:ads-identifier" android:value="ads-identifier:3.4.62.300"/>
+        <receiver android:exported="true" android:name="com.kavsdk.shared.cellmon.SMSReceiver" android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED"/>
+                <action android:name="android.provider.Telephony.GSM_SMS_RECEIVED"/>
+            </intent-filter>
+            <intent-filter android:priority="999">
+                <action android:name="android.intent.action.DATA_SMS_RECEIVED"/>
+                <data android:host="localhost" android:port="1100" android:scheme="sms"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.kavsdk.JobSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <activity android:launchMode="singleTop" android:name="com.kavsdk.shared.cellmon.FakeActivity" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <receiver android:exported="true" android:name="com.kavsdk.StartReceiver">
+            <intent-filter>
+                <action android:exported="true" android:name="com.avsdk.READY"/>
+                <action android:exported="true" android:name="com.avsdk.LAUNCH"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.kavsdk.AppInstallationReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_ADDED"/>
+                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
+                <action android:name="android.intent.action.PACKAGE_REPLACED"/>
+                <data android:scheme="package"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.kavsdk.AlarmReceiver"/>
+        <receiver android:exported="true" android:name="com.kavsdk.simwatch.generic.SimStateChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.SIM_STATE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="true" android:exported="true" android:name="com.huawei.hms.support.api.push.PushMsgReceiver" android:permission="com.kaspersky.security.cn.permission.PROCESS_PUSH_MSG">
+            <intent-filter>
+                <action android:name="com.huawei.intent.action.PUSH_DELAY_NOTIFY"/>
+                <action android:name="com.huawei.intent.action.PUSH"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="true" android:exported="true" android:name="com.huawei.hms.support.api.push.PushReceiver" android:permission="com.kaspersky.security.cn.permission.PROCESS_PUSH_MSG">
+            <intent-filter>
+                <action android:name="com.huawei.android.push.intent.REGISTRATION"/>
+                <action android:name="com.huawei.android.push.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:enabled="true" android:exported="true" android:name="com.huawei.hms.support.api.push.service.HmsMsgService" android:process=":pushservice">
+            <intent-filter>
+                <action android:name="com.huawei.push.msg.NOTIFY_MSG"/>
+                <action android:name="com.huawei.push.msg.PASSBY_MSG"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.kaspersky.security.cn.huawei.push.provider" android:exported="true" android:name="com.huawei.hms.support.api.push.PushProvider" android:readPermission="com.kaspersky.security.cn.permission.PUSH_PROVIDER" android:writePermission="com.kaspersky.security.cn.permission.PUSH_WRITE_PROVIDER"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:push" android:value="push:6.11.0.300"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:push:push" android:value="1"/>
+        <activity android:exported="false" android:name="com.huawei.hms.support.api.push.TransActivity"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:iap" android:value="iap:6.13.0.300"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:iap:iap" android:value="1"/>
+        <receiver android:name="com.kaspersky.components.scheduler.AlarmBroadcastReceiver"/>
+        <service android:exported="true" android:name="com.kaspersky.components.scheduler.JobSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <meta-data android:name="huawei_module_scankit_local" android:value="10320300"/>
+        <meta-data android:name="huawei_module_scankit_sdk_version" android:value="scan:2.12.0.301"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:scan" android:value="scan:2.12.0.301"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:scan:huawei_module_scankit" android:value="1"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:scan:hmscore" android:value="1"/>
+        <activity android:configChanges="navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.huawei.hms.hmsscankit.ScanKitActivity"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <provider android:authorities="com.kaspersky.security.cn.aaidinitprovider" android:exported="false" android:initOrder="500" android:name="com.huawei.hms.aaid.InitProvider"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:opendevice" android:value="opendevice:6.12.0.300"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:opendevice:push" android:value="1"/>
+        <meta-data android:name="com.huawei.hms.jos.versioncode" android:value="61400300"/>
+        <meta-data android:name="availableHMSCoreInstaller" android:value="yes"/>
+        <provider android:authorities="com.kaspersky.security.cn.hms.update.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.huawei.hms.update.provider.UpdateProvider"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:base" android:value="base:6.12.0.300"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:base:hmscore" android:value="1"/>
+        <meta-data android:name="availableLoaded" android:value="yes"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.huawei.updatesdk.service.otaupdate.AppUpdateActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <meta-data android:name="hwc-theme" android:value="androidhwext:style/Theme.Emui.Translucent.NoTitleBar"/>
+            <meta-data android:name="hnc-theme" android:value="androidhnext:style/Theme.Magic.Translucent.NoTitleBar"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.huawei.updatesdk.support.pm.PackageInstallerActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <meta-data android:name="hwc-theme" android:value="androidhwext:style/Theme.Emui.Translucent"/>
+            <meta-data android:name="hnc-theme" android:value="androidhnext:style/Theme.Magic.Translucent"/>
+        </activity>
+        <provider android:authorities="com.kaspersky.security.cn.updateSdk.fileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.huawei.updatesdk.fileprovider.UpdateSdkFileProvider"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:dynamic-api" android:value="dynamic-api:1.0.24.300"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:dynamic-api:huawei_module_dynamicloader" android:value="10"/>
+        <provider android:authorities="com.kaspersky.security.cn.MLInitializerProvider" android:exported="false" android:name="com.huawei.hms.mlsdk.common.provider.MLInitializerProvider"/>
+        <activity android:configChanges="locale|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|layoutDirection|fontScale" android:excludeFromRecents="true" android:exported="false" android:hardwareAccelerated="true" android:name="com.huawei.hms.activity.BridgeActivity" android:screenOrientation="behind" android:theme="@style/Base_Translucent">
+            <meta-data android:name="hwc-theme" android:value="androidhwext:style/Theme.Emui.Translucent"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.huawei.hms.activity.EnableServiceActivity"/>
+        <meta-data android:name="componentverify_ag_cbg_root" android:value="@string/ag_sdk_cbg_root"/>
+        <meta-data android:name="com.android.dynamic.apk.fused.modules" android:value="base"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+    </application>
+</manifest>
