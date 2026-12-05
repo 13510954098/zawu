@@ -14,6 +14,8 @@ on:
 
 permissions:
   contents: write
+  # 上游仓库自带 .github/workflows/pages.yml，推送工作流文件需要该权限
+  workflows: write
 
 concurrency:
   group: mirror-dubias
