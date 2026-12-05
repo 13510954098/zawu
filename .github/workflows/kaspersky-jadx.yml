@@ -50,6 +50,34 @@ jobs:
           apkid -j work/app.apk > work/apkid.json 2> work/apkid.log || true
           head -c 2000 work/apkid.json || true
 
+      - name: 解码 AndroidManifest 与资源
+        continue-on-error: true
+        run: |
+          curl -fsSL --retry 4 -o /tmp/apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar
+          echo 'dbf930b076c6b9be08d57c449cacefc3bdd6b71ebd59b3066fc0e1f5b14f9423  /tmp/apktool.jar' | sha256sum -c -
+          java -Xmx2g -jar /tmp/apktool.jar d -f --no-src -o work/decoded work/app.apk > work/apktool.log 2>&1 || true
+          mkdir -p dist/manifest
+          cp work/decoded/AndroidManifest.xml dist/manifest/ 2>/dev/null || true
+          cp work/decoded/res/xml/network_security_config.xml dist/manifest/ 2>/dev/null || true
+          cp work/apktool.log dist/ 2>/dev/null || true
+          ls -l dist/manifest || true
+
+      - name: native 库清单与字符串
+        continue-on-error: true
+        run: |
+          mkdir -p work/lib dist/native
+          unzip -o -q work/app.apk 'lib/arm64-v8a/*' -d work/lib
+          ls -l work/lib/lib/arm64-v8a > dist/native/lib_arm64_list.txt
+          for so in libapp_services libkisa_native libscannative libwireguard_go; do
+            B="work/lib/lib/arm64-v8a/$so.so"
+            if [ -f "$B" ]; then
+              strings -a -n 5 "$B" > "dist/native/$so.strings.txt"
+              { readelf -h "$B"; readelf -l "$B"; readelf -d "$B"; readelf --dyn-syms -W "$B"; } > "dist/native/$so.elf.txt" 2>&1 || true
+              gzip -f "dist/native/$so.strings.txt"
+            fi
+          done
+          du -sh dist/native
+
       - name: JADX 全量反编译（10G 堆，失败不阻塞后续）
         run: |
           set +e
@@ -63,18 +91,19 @@ jobs:
       - name: 汇总类清单与打包自有源码
         run: |
           set +e
-          mkdir -p dist/src
+          mkdir -p dist
           if [ -d work/jadx/sources ]; then
             find work/jadx/sources -name '*.java' | wc -l | tee dist/java_count.txt
             find work/jadx/sources -name '*.java' \
               | sed 's#work/jadx/sources/##;s#/#.#g;s#.java$##' | sort > dist/classes.txt
             for p in com/kaspersky com/kaspersky_clean com/kms com/kavsdk; do
               if [ -d "work/jadx/sources/$p" ]; then
-                cp -r "work/jadx/sources/$p" "dist/src/$p"
+                OUT="dist/$(echo "$p" | tr '/' '-')-src.tar.gz"
+                tar -czf "$OUT" -C work/jadx/sources "$p" 2>/dev/null || true
+                echo "$OUT $(du -h "$OUT" 2>/dev/null | cut -f1)"
               fi
             done
-            tar -czf dist/kaspersky-src.tar.gz -C dist/src . 2>/dev/null || true
-            du -sh dist/src dist/kaspersky-src.tar.gz 2>/dev/null
+            du -sh dist/*-src.tar.gz 2>/dev/null
           else
             echo 'no sources produced' | tee dist/java_count.txt
           fi
@@ -98,7 +127,11 @@ jobs:
           DEST='reports/kaspersky-jadx'
           mkdir -p "$DEST"
           cp dist/SUMMARY.md dist/classes.txt dist/java_count.txt dist/apkid.json dist/jadx.log dist/jadx.status dist/apk_size.txt "$DEST/" 2>/dev/null || true
-          cp dist/kaspersky-src.tar.gz "$DEST/" 2>/dev/null || true
+          cp dist/*-src.tar.gz "$DEST/" 2>/dev/null || true
+          mkdir -p "$DEST/manifest" "$DEST/native"
+          cp dist/manifest/* "$DEST/manifest/" 2>/dev/null || true
+          cp dist/native/* "$DEST/native/" 2>/dev/null || true
+          cp dist/apktool.log "$DEST/" 2>/dev/null || true
           git checkout -B re/kaspersky-jadx
           git add "$DEST"
           git commit -m "re: Kaspersky JADX 反编译产物 (run ${{ github.run_number }})" || echo '无变更'
