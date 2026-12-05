@@ -1,0 +1,52 @@
+name: Mirror dubias
+
+# 把 Ikaleio/dubias 的最新状态快照到本仓库的 mirror/dubias 分支，
+# 用于上游仓库被删除或封禁时保留一份可用副本。
+
+on:
+  schedule:
+    - cron: '*/20 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/mirror-dubias.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mirror-dubias
+  cancel-in-progress: false
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Snapshot upstream into mirror/dubias
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          BRANCH=mirror/dubias
+          git clone --depth 1 --single-branch --branch main https://github.com/Ikaleio/dubias.git src
+          cd src
+          UPSTREAM_SHA=$(git rev-parse HEAD)
+          NEW_TREE=$(git rev-parse 'HEAD^{tree}')
+          CURRENT_TREE=$(curl -fsS -H "Authorization: Bearer ${GH_TOKEN}" \
+            "https://api.github.com/repos/${REPO}/commits/${BRANCH}" \
+            | jq -r '.commit.tree.sha? // empty' || true)
+          if [ "${CURRENT_TREE}" = "${NEW_TREE}" ]; then
+            echo "Upstream unchanged (tree ${NEW_TREE})"
+            exit 0
+          fi
+          git checkout --orphan snapshot
+          git add -A
+          git -c user.name="dubias-mirror" -c user.email="dubias-mirror@users.noreply.github.com" \
+            commit -q -m "Mirror Ikaleio/dubias@${UPSTREAM_SHA:0:12} @ $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push --force \
+            "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" \
+            "HEAD:refs/heads/${BRANCH}"
+          echo "Mirrored ${UPSTREAM_SHA} -> ${BRANCH}"
