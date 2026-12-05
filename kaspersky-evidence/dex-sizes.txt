@@ -1,0 +1,21 @@
+DEX sizes (bytes):
+classes.dex    10945928
+classes2.dex       1220
+classes3.dex     8530480
+classes4.dex    11515128
+classes5.dex     8862708
+classes6.dex     5030580
+total          44886044
+
+Native arm64-v8a:
+libapp_services.so             22078888
+libwireguard_go.so              2623560
+libcrashlytics-common.so         864616
+libkisa_native.so                579248
+libscannative.so                 506216
+libcrashlytics.so                231960
+libcrashlytics-handler.so        222056
+libandroidx.graphics.path.so      10096
+libdatastore_shared_counter.so     7112
+libcore_dump_watchdog.so           5240
+libcrashlytics-trampoline.so       4744

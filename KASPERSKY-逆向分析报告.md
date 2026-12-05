@@ -743,7 +743,16 @@ Go 版 WireGuard，含 `vpn`、`wireguard` 字符串；`apkid` 报 `anti_hook: s
   - 修复后 run #2 成功产出 41,047 个 Java 文件，`jadx_exit=3`（400 个方法报错，属大包正常现象）。
 - 仅有 `com.kaspersky`、`com.kaspersky_clean`、`com.kms`、`com.kavsdk` 四个自有包被打包，共 7,306 个 Java 文件、约 55 MB；`x/*` 与第三方库未纳入，避免源码包过大。
 
-### 16.3 局限
+### 16.3 本分支附带材料
+
+为便于复核，`kaspersky` 分支除本报告外还附带：
+
+- `kaspersky-source/`：四个自有包的反编译源码压缩包（4,565 + 2,147 + 270 + 324 = 7,306 个 Java 文件）及 `README.md`；
+- `kaspersky-evidence/`：`signature.json`、`androidpkg.json`、`apkid.json`、`jadx-SUMMARY.md`、`jni_app_services.txt`、`kisa_analyze.json`、`kisa_verify.json`、`summary.json`、`dex-sizes.txt` 及说明。
+
+这些材料与正文结论对应；源码包不是原始工程，限制见 `kaspersky-source/README.md`。
+
+### 16.4 局限
 
 1. 未做动态执行：没有可用 Android 设备/模拟器，Frida/动态调试未执行；所有“行为”结论来自代码/字符串/Manifest。
 2. Native 只对 `libkisa_native` 做了较完整 Ghidra 分析；`libapp_services` 22 MB 只做了 JNI/字符串/导入级分析，未逐函数反编译 Root 扫描、KSN 协议、UCP 状态机。
