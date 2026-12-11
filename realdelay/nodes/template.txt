@@ -1,0 +1,1 @@
+vless://1769eeda-837f-4165-8627-00c87ada4003@{IP}:443?security=tls&type=ws&ech=cloudflare-ech.com%2Bhttps%3A%2F%2Fdns.alidns.com%2Fdns-query&host=13510950498.ccwu.cc&fp=chrome&sni=13510950498.ccwu.cc&path=%2Fproxyip%3D203.69.23.30%3A443&encryption=none&alpn=
