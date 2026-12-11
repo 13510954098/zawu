@@ -153,9 +153,9 @@ internal static partial class RealdelayCli
             try
             {
                 using var tcp = new System.Net.Sockets.TcpClient();
-                var task = tcp.ConnectAsync("127.0.0.1", port).AsTask();
-                var done = await Task.WhenAny(task, Task.Delay(600)).ConfigureAwait(false);
-                if (done == task && task.IsCompletedSuccessfully)
+                var connect = tcp.ConnectAsync("127.0.0.1", port);
+                var done = await Task.WhenAny(connect, Task.Delay(600)).ConfigureAwait(false);
+                if (done == connect && connect.IsCompletedSuccessfully)
                 {
                     return true;
                 }
