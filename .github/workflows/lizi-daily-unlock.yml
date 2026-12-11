@@ -28,6 +28,7 @@ jobs:
         env:
           LIZI_EMAIL: ${{ secrets.LIZI_EMAIL }}
           LIZI_PWD: ${{ secrets.LIZI_PWD }}
+          LIZI_SIGN_SALT: ${{ secrets.LIZI_SIGN_SALT }}
           LIZI_CHAPTER: '492177'
           LIZI_GAP: '60'
           LIZI_VERIFY_WAIT: '30'

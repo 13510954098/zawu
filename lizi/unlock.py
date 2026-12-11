@@ -13,9 +13,10 @@
 本脚本：登录 → 按 query+progress 打满 3 次 → 用章节接口验证真的能取图 →
 结果写进 GITHUB_STEP_SUMMARY，失败非 0 退出。
 
-环境变量：
-    LIZI_EMAIL / LIZI_PWD   账号（不填用内置默认值）
-    LIZI_CHAPTER            验证用章节 id（默认 492177，脚本会先按 comicID 校正）
+环境变量（全部必填，由 Actions secrets 传入，不要写回代码）：
+    LIZI_EMAIL / LIZI_PWD   账号
+    LIZI_SIGN_SALT          接口签名盐
+    LIZI_CHAPTER            验证用章节 id（默认 492177）
     LIZI_GAP                两轮之间的最小间隔秒数（默认 60）
     LIZI_VERIFY_WAIT        最后一轮后等待生效的秒数（默认 30）
 """
@@ -29,12 +30,20 @@ import urllib.error
 import urllib.request
 import uuid
 
-SEC = 'q2sIObYXCp2uBZgCNBlY93J3z67hK0wS'   # lzsign 固定盐，App 常量池反出
+def _required(name):
+    """必填环境变量：缺失就立刻退出，避免回退到任何硬编码值。"""
+    value = os.environ.get(name)
+    if not value:
+        raise SystemExit('缺少必需的环境变量 %s（请在 Actions secrets 中配置）' % name)
+    return value
+
+
+SEC = _required('LIZI_SIGN_SALT')   # 接口签名盐，来自 Actions secrets
 BASE = 'http://cdn.mechat.fun'
 UA = 'Dart/3.5 (dart:io)'
 
-EMAIL = os.environ.get('LIZI_EMAIL') or '928081274@qq.com'
-PWD = os.environ.get('LIZI_PWD') or 'Zmh20100227'
+EMAIL = _required('LIZI_EMAIL')
+PWD = _required('LIZI_PWD')
 CHAPTER = os.environ.get('LIZI_CHAPTER') or '492177'
 GAP = int(os.environ.get('LIZI_GAP') or 60)
 VERIFY_WAIT = int(os.environ.get('LIZI_VERIFY_WAIT') or 30)
