@@ -3,6 +3,10 @@ name: v2rayN 真延迟三连测
 on:
   workflow_dispatch:
     inputs:
+      test:
+        description: '跑真延迟三连测（1=跑，0=只编译出软件）'
+        required: false
+        default: '0'
       nodes:
         description: '节点文件（每行一条 vless URI，或配合 template 的纯 IP）'
         required: false
@@ -95,13 +99,46 @@ jobs:
             https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
           unzip -oq /tmp/xray.zip -d out/v2rayn/bin/xray
           chmod +x out/v2rayn/bin/xray/xray
+          out/v2rayn/bin/xray/xray version
+
+      - name: 打包改造版软件
+        id: pack
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          NAME="v2rayn-${{ steps.vn.outputs.tag }}-realdelay-linux-x64"
+          tar -C out -czf "dist/$NAME.tar.gz" v2rayn
+          echo "asset=$NAME.tar.gz" >> "$GITHUB_OUTPUT"
+          ls -lh "dist/$NAME.tar.gz"
+
+      - name: 上传软件 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: v2rayn-${{ steps.vn.outputs.tag }}-realdelay-linux-x64
+          path: dist/*.tar.gz
+          retention-days: 30
+
+      - name: 发布改造版软件
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2rayn-${{ steps.vn.outputs.tag }}-realdelay
+          name: v2rayN ${{ steps.vn.outputs.tag }} + realdelay（runner 编译）
+          body: |
+            改造版 v2rayN（${{ steps.vn.outputs.tag }}）由 GitHub Actions runner 现编译：
+            - 已注入无头真延迟入口，配合自带的 `bin/xray/xray` 做批量真连接测试
+            - 用法：`v2rayN --realdelay --nodes ips.txt --template tpl.txt --out out.csv --rounds 3`
+            - 内置 Xray（linux-x64）
+          files: dist/*.tar.gz
+          overwrite_files: true
 
       - name: 生成节点清单
+        if: ${{ github.event.inputs.test == '1' }}
         run: |
           set -euo pipefail
           python3 realdelay/tools/gen_ips.py
 
       - name: 真延迟三连测
+        if: ${{ github.event.inputs.test == '1' }}
         env:
           NODES: ${{ github.event.inputs.nodes }}
           LIMIT: ${{ github.event.inputs.limit }}
@@ -133,12 +170,12 @@ jobs:
           exit "$rc"
 
       - name: 结果概览
-        if: always()
+        if: ${{ always() && github.event.inputs.test == '1' }}
         run: |
           python3 realdelay/tools/summary.py >> "$GITHUB_STEP_SUMMARY"
 
       - name: 上传结果
-        if: always()
+        if: ${{ always() && github.event.inputs.test == '1' }}
         uses: actions/upload-artifact@v4
         with:
           name: realdelay-${{ github.run_number }}
@@ -146,7 +183,7 @@ jobs:
           retention-days: 30
 
       - name: 回写结果到仓库
-        if: always()
+        if: ${{ always() && github.event.inputs.test == '1' }}
         run: |
           mkdir -p realdelay/results
           git config user.name "realdelay-bot"
