@@ -1,0 +1,150 @@
+name: v2rayN 真延迟三连测
+
+on:
+  workflow_dispatch:
+    inputs:
+      nodes:
+        description: '节点文件（每行一条 vless URI，或配合 template 的纯 IP）'
+        required: false
+        default: 'realdelay/nodes/ips.txt'
+      limit:
+        description: '只测前 N 个节点（0=全部）'
+        required: false
+        default: '0'
+      batch:
+        description: '每批节点数（同一 xray 进程内）'
+        required: false
+        default: '400'
+      concurrency:
+        description: '批内并发'
+        required: false
+        default: '400'
+      timeout_ms:
+        description: '单节点单轮超时（毫秒）'
+        required: false
+        default: '5000'
+  push:
+    paths:
+      - 'realdelay/nodes/**'
+      - 'realdelay/patch/**'
+      - 'realdelay/tools/**'
+      - '.github/workflows/v2rayn-realdelay.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: realdelay-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  realdelay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: 取 v2rayN 最新版
+        id: vn
+        run: |
+          set -euo pipefail
+          TAG=$(curl -fsSL https://api.github.com/repos/2dust/v2rayN/releases/latest \
+                | python3 -c 'import sys,json;print(json.load(sys.stdin)["tag_name"])')
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "v2rayN 最新版：$TAG"
+
+      - name: 下载源码（含子模块）
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch "${{ steps.vn.outputs.tag }}" \
+            --recurse-submodules --shallow-submodules \
+            https://github.com/2dust/v2rayN.git _v2rayn
+
+      - name: 改造（注入无头真延迟入口）
+        run: |
+          set -euo pipefail
+          cp realdelay/patch/RealdelayCli.cs realdelay/patch/RealdelayCli.Nodes.cs \
+             realdelay/patch/RealdelayCli.Xray.cs _v2rayn/v2rayN/v2rayN.Desktop/
+          python3 realdelay/patch/apply.py _v2rayn
+          grep -n "RealdelayCli.TryRun" _v2rayn/v2rayN/v2rayN.Desktop/Program.cs
+
+      - name: 编译（runner 上 dotnet publish）
+        run: |
+          set -euo pipefail
+          dotnet publish _v2rayn/v2rayN/v2rayN.Desktop/v2rayN.Desktop.csproj \
+            -c Release -r linux-x64 \
+            -p:PublishSingleFile=false -p:SelfContained=true \
+            -o out/v2rayn
+          ls -l out/v2rayn/v2rayN
+
+      - name: 放置内置内核（xray）
+        run: |
+          set -euo pipefail
+          mkdir -p out/v2rayn/bin/xray
+          curl -fsSL -o /tmp/xray.zip \
+            https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          unzip -oq /tmp/xray.zip -d out/v2rayn/bin/xray
+          chmod +x out/v2rayn/bin/xray/xray
+
+      - name: 生成节点清单
+        run: |
+          set -euo pipefail
+          python3 realdelay/tools/gen_ips.py
+
+      - name: 真延迟三连测
+        env:
+          NODES: ${{ github.event.inputs.nodes }}
+          LIMIT: ${{ github.event.inputs.limit }}
+          BATCH: ${{ github.event.inputs.batch }}
+          CONC: ${{ github.event.inputs.concurrency }}
+          TIMEOUT_MS: ${{ github.event.inputs.timeout_ms }}
+        run: |
+          set -uo pipefail
+          : "${NODES:=realdelay/nodes/ips.txt}"
+          : "${LIMIT:=0}"
+          : "${BATCH:=400}"
+          : "${CONC:=400}"
+          : "${TIMEOUT_MS:=5000}"
+          mkdir -p realdelay/results
+          OUT="realdelay/results/realdelay_$(date -u +%Y%m%dT%H%M%SZ).csv"
+          echo "节点：$NODES  limit=$LIMIT  batch=$BATCH  concurrency=$CONC  timeout=${TIMEOUT_MS}ms"
+          out/v2rayn/v2rayN --realdelay \
+            --nodes "$NODES" --template realdelay/nodes/template.txt \
+            --out "$OUT" --rounds 3 \
+            --batch "$BATCH" --concurrency "$CONC" --timeout "$TIMEOUT_MS" --limit "$LIMIT" \
+            || echo "::warning::测试进程返回非 0，可能只有部分结果"
+          cp -f "$OUT" realdelay/results/realdelay-latest.csv || true
+          head -3 realdelay/results/realdelay-latest.csv || true
+
+      - name: 结果概览
+        if: always()
+        run: |
+          python3 realdelay/tools/summary.py >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 上传结果
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: realdelay-${{ github.run_number }}
+          path: realdelay/results/*.csv
+          retention-days: 30
+
+      - name: 回写结果到仓库
+        if: always()
+        run: |
+          git config user.name "realdelay-bot"
+          git config user.email "realdelay-bot@users.noreply.github.com"
+          git add realdelay/results
+          if git diff --cached --quiet; then
+            echo "无结果变更"
+          else
+            git commit -m "realdelay: v2rayN ${{ steps.vn.outputs.tag }} 真延迟三连测 ($(date -u +%F))"
+            git push
+          fi
