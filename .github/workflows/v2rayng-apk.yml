@@ -181,18 +181,19 @@ jobs:
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: v2rayng-${{ steps.vg.outputs.tag }}-apk
+          name: v2rayng-${{ steps.vg.outputs.tag }}-apk-rd
           path: dist/*.apk
           retention-days: 30
 
       - name: 发布 APK
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v2rayng-${{ steps.vg.outputs.tag }}-apk
+          tag_name: v2rayng-${{ steps.vg.outputs.tag }}-apk-rd
           name: v2rayNG ${{ steps.vg.outputs.tag }} APK（runner 编译）
           body: |
             v2rayNG ${{ steps.vg.outputs.tag }} 由 GitHub Actions runner 现编译（playstore flavor，含真延迟测试）。
             - 安装包：`v2rayNG_<ver>_arm64-v8a.apk`（手机一般用这个）或 `v2rayNG_<ver>_universal.apk`
-            - 签名：runner 现场生成的测试密钥（非官方签名，覆盖安装需先卸载官方版）
+            - 包名：`com.v2ray.ang.rd`，可与官方 v2rayNG 共存，不会签名冲突
+            - 菜单：右上「更多」→「真延迟三连测（导出CSV）」
           files: dist/*.apk
           overwrite_files: true
