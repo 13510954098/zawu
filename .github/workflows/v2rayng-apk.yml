@@ -14,6 +14,7 @@ on:
   push:
     paths:
       - '.github/workflows/v2rayng-apk.yml'
+      - 'realdelay/apk/**'
 
 permissions:
   contents: write
@@ -56,6 +57,14 @@ jobs:
           fi
           git -C _v2rayng submodule status || true
           ls _v2rayng
+
+      - name: 改造（注入真延迟三连测 + CSV 导出）
+        run: |
+          set -euo pipefail
+          python3 realdelay/apk/patch/apply.py _v2rayng
+          grep -n "realdelay3Rounds\|TestRealPing3Rounds" \
+            _v2rayng/V2rayNG/app/src/main/java/com/v2ray/ang/ui/main/MainViewModel.kt \
+            _v2rayng/V2rayNG/app/src/main/java/com/v2ray/ang/ui/main/MainContract.kt | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
