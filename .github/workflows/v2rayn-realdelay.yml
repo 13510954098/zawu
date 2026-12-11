@@ -77,16 +77,19 @@ jobs:
 
       - name: 编译（runner 上 dotnet publish）
         run: |
-          set -euo pipefail
+          set -uo pipefail
           dotnet publish _v2rayn/v2rayN/v2rayN.Desktop/v2rayN.Desktop.csproj \
             -c Release -r linux-x64 \
             -p:PublishSingleFile=false -p:SelfContained=true \
-            -o out/v2rayn
-          ls -l out/v2rayn/v2rayN
+            -o out/v2rayn 2>&1 | tee build.log
+          rc=${PIPESTATUS[0]}
+          grep -E ": error |error CS" build.log | head -40 >> "$GITHUB_STEP_SUMMARY" || true
+          exit "$rc"
 
       - name: 放置内置内核（xray）
         run: |
           set -euo pipefail
+          ls -l out/v2rayn/v2rayN
           mkdir -p out/v2rayn/bin/xray
           curl -fsSL -o /tmp/xray.zip \
             https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
@@ -119,9 +122,15 @@ jobs:
             --nodes "$NODES" --template realdelay/nodes/template.txt \
             --out "$OUT" --rounds 3 \
             --batch "$BATCH" --concurrency "$CONC" --timeout "$TIMEOUT_MS" --limit "$LIMIT" \
-            || echo "::warning::测试进程返回非 0，可能只有部分结果"
+            2>&1 | tee run.log
+          rc=${PIPESTATUS[0]}
           cp -f "$OUT" realdelay/results/realdelay-latest.csv || true
           head -3 realdelay/results/realdelay-latest.csv || true
+          if [ "$rc" -ne 0 ]; then
+            echo "::warning::测试进程返回 $rc，可能只有部分结果"
+            tail -30 run.log >> "$GITHUB_STEP_SUMMARY" || true
+          fi
+          exit "$rc"
 
       - name: 结果概览
         if: always()
@@ -139,9 +148,10 @@ jobs:
       - name: 回写结果到仓库
         if: always()
         run: |
+          mkdir -p realdelay/results
           git config user.name "realdelay-bot"
           git config user.email "realdelay-bot@users.noreply.github.com"
-          git add realdelay/results
+          git add -A realdelay/results
           if git diff --cached --quiet; then
             echo "无结果变更"
           else
