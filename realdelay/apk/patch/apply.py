@@ -30,6 +30,18 @@ def main() -> None:
     shutil.copyfile(PATCH / "strings_realdelay_zh-rCN.xml", APP / "res" / "values-zh-rCN" / "strings_realdelay.xml")
     print("copied: BatchRealdelay.kt, strings_realdelay.xml x2")
 
+    # 1.5) 改包名，便于和官方版共存（避免签名冲突导致安装失败）
+    gradle = SRC / "V2rayNG" / "app" / "build.gradle.kts"
+    gtext = gradle.read_text(encoding="utf-8")
+    if 'applicationId = "com.v2ray.ang.rd"' not in gtext:
+        gtext = gtext.replace(
+            'applicationId = "com.v2ray.ang"',
+            'applicationId = "com.v2ray.ang.rd"',
+            1,
+        )
+        gradle.write_text(gtext, encoding="utf-8")
+    print("gradle applicationId:", 'com.v2ray.ang.rd' if 'com.v2ray.ang.rd' in gradle.read_text(encoding="utf-8") else "unchanged")
+
     # 2) MainAction
     edit(
         JAVA / "ui" / "main" / "MainContract.kt",
