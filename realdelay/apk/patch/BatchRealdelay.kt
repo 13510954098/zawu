@@ -1,11 +1,15 @@
 package com.v2ray.ang.service
 
+import android.app.NotificationChannel
+import android.app.NotificationManager
 import android.content.ContentValues
 import android.content.Context
 import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore
+import androidx.core.app.NotificationCompat
 import com.v2ray.ang.AppConfig
+import com.v2ray.ang.R
 import com.v2ray.ang.core.CoreConfigManager
 import com.v2ray.ang.core.CoreNativeManager
 import com.v2ray.ang.handler.MmkvManager
@@ -20,15 +24,20 @@ import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.atomic.AtomicInteger
+import java.util.concurrent.atomic.AtomicLong
 
 /**
  * 批量真连接延迟测试：每个节点连续测 [rounds] 轮，逐节点记录每轮毫秒数，
  * 结果写成 CSV（Download/realdelay/ 或应用私有目录），并把最小值回写到节点延迟。
  *
  * 复用 App 自身链路：CoreConfigManager.getV2rayConfig4Speedtest + CoreNativeManager.measureOutboundDelay，
- * 与「测试真连接延迟」完全同一条测法，只是重复多轮并落盘。
+ * 与「测试真连接延迟」完全同一条测法，只是重复多轮并落盘。进度在通知栏实时显示。
  */
 object BatchRealdelay {
+
+    private const val CHANNEL_ID = "realdelay_progress"
+    private const val NOTIFICATION_ID = 524401
+    private const val PROGRESS_INTERVAL_MS = 800L
 
     data class Target(
         val guid: String,
@@ -50,8 +59,14 @@ object BatchRealdelay {
         val testUrl = SettingsManager.getDelayTestUrl()
         val total = targets.size
         val done = AtomicInteger(0)
+        val fullOk = AtomicInteger(0)
+        val lastNotify = AtomicLong(0L)
         val results = ConcurrentHashMap<Int, LongArray>()
         val threads = concurrency.coerceIn(1, 32)
+
+        val manager = context.getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager
+        ensureChannel(context, manager)
+        showProgress(context, manager, 0, total, 0, "准备中")
 
         val pool = Executors.newFixedThreadPool(threads)
         try {
@@ -69,9 +84,14 @@ object BatchRealdelay {
                         LogUtil.e(AppConfig.TAG, "batch realdelay failed: ${target.server}", e)
                     }
                     results[index] = delays
+                    var ok = 0
+                    for (d in delays) if (d > 0) ok++
+                    if (ok == rounds) fullOk.incrementAndGet()
                     val finished = done.incrementAndGet()
-                    if (finished % 200 == 0) {
-                        LogUtil.i(AppConfig.TAG, "batch realdelay progress: $finished / $total")
+                    val now = System.currentTimeMillis()
+                    val last = lastNotify.get()
+                    if (now - last >= PROGRESS_INTERVAL_MS && lastNotify.compareAndSet(last, now)) {
+                        showProgress(context, manager, finished, total, fullOk.get(), "测速中")
                     }
                 }
             }
@@ -116,7 +136,54 @@ object BatchRealdelay {
         }.format(Date())
         val fileName = "realdelay_$stamp.csv"
         val saved = saveCsv(context, fileName, csv.toString())
+        cancelProgress(manager)
         return "三连测完成：$tested 个节点，三轮全通 $allOk 个，CSV → $saved"
+    }
+
+    private fun ensureChannel(context: Context, manager: NotificationManager?) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && manager != null) {
+            val channel = NotificationChannel(
+                CHANNEL_ID,
+                context.getString(R.string.app_name),
+                NotificationManager.IMPORTANCE_LOW
+            )
+            channel.setShowBadge(false)
+            manager.createNotificationChannel(channel)
+        }
+    }
+
+    private fun showProgress(
+        context: Context,
+        manager: NotificationManager?,
+        done: Int,
+        total: Int,
+        allOk: Int,
+        title: String,
+    ) {
+        if (manager == null) return
+        val percent = if (total <= 0) 0 else (done * 100 / total).coerceIn(0, 100)
+        val notification = NotificationCompat.Builder(context, CHANNEL_ID)
+            .setSmallIcon(android.R.drawable.stat_sys_download)
+            .setContentTitle("真延迟三连测 · $title")
+            .setContentText("$done / $total　三轮全通 $allOk")
+            .setProgress(100, percent, false)
+            .setOngoing(true)
+            .setOnlyAlertOnce(true)
+            .setPriority(NotificationCompat.PRIORITY_LOW)
+            .build()
+        try {
+            manager.notify(NOTIFICATION_ID, notification)
+        } catch (e: Throwable) {
+            LogUtil.e(AppConfig.TAG, "notify progress failed", e)
+        }
+    }
+
+    private fun cancelProgress(manager: NotificationManager?) {
+        try {
+            manager?.cancel(NOTIFICATION_ID)
+        } catch (e: Throwable) {
+            LogUtil.e(AppConfig.TAG, "cancel progress notification failed", e)
+        }
     }
 
     private fun escape(value: String): String {
