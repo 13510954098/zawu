@@ -69,7 +69,7 @@ git push origin --delete re/frida-20261122-v11
 用户确认"无用的话就清了吧"后，只执行了本文第一节（无功能依赖）里的内容，第二节/第三节未动：
 
 - 已删除 121 个 `arc/*` 心跳标签 → 标签从 129 个降到 8 个。
-- 已删除 4 个无实质内容分支：`arena/bde28a2b-zawu`、`ci/kaspersky-jadx`、`re/first-pass`、`re/dyn-20261121-090331` → 仓库现在 21 个分支（含治理分支 `cleanup/2026-12-11-repo-hygiene`）。
+- 已删除 4 个无实质内容分支：`arena/bde28a2b-zawu`、`ci/kaspersky-jadx`、`re/first-pass`、`re/dyn-20261121-090331` → 分支从 23 个降到 20 个（含治理分支 `cleanup/2026-12-11-repo-hygiene`）。
 
 未执行：
 
