@@ -7,14 +7,14 @@
 | 文档 | 内容 |
 | --- | --- |
 | [docs/REPO_MAP.md](docs/REPO_MAP.md) | 全部分支 / 标签 / 体积盘点，以及每块内容是什么 |
-| [docs/BRANCH_CLEANUP.md](docs/BRANCH_CLEANUP.md) | 建议清理的分支与标签（含可直接执行的命令，**尚未执行**） |
+| [docs/BRANCH_CLEANUP.md](docs/BRANCH_CLEANUP.md) | 分支与标签清理清单；第一节已于 2026-12-12 执行 |
 | [docs/SECURITY_AND_COMPLIANCE.md](docs/SECURITY_AND_COMPLIANCE.md) | 凭据泄露、第三方知识产权与合规风险清单及处置建议 |
 
 ## 现状速览
 
-- 23 个分支、129 个标签（仅 62 个唯一提交）、855 个提交，`.git` 约 1.23 GiB。
-- 全部 23 个分支都带着同样 4 个根目录压缩包（约 12.9 MB），是体积和噪音的主要来源之一。
-- `main` 只有 26 个文件：4 个压缩包 + 6 个工作流 + `lizi/` + `realdelay/`。真正的历史资产都在其它分支。
+- 21 个分支、8 个标签、855 个提交，`.git` 约 1.23 GiB。
+- 2026-12-12 已清掉 121 个 `arc/*` 心跳标签和 4 个无内容分支。
+- `main` 只有 22 个文件：6 个工作流 + `lizi/` + `realdelay/` + 文档（4 个根目录压缩包已移除）。真正的历史资产都在其它分支。
 
 ## main 上有什么
 
@@ -39,3 +39,4 @@
 ## 治理记录
 
 - 2026-12-11：`cleanup/2026-12-11-repo-hygiene` —— 补齐仓库地图与风险文档、`.gitignore`、移除根目录 4 个压缩包、移除 `lizi/unlock.py` 中的明文账号口令。
+- 2026-12-12：删除 121 个 `arc/*` 心跳标签、4 个无实质内容的分支（`arena/bde28a2b-zawu`、`ci/kaspersky-jadx`、`re/first-pass`、`re/dyn-20261121-090331`），分支降到 21 个、标签降到 8 个。
