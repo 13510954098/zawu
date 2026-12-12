@@ -1,0 +1,48 @@
+# ── 生成的中间产物（不要入库） ─────────────────────────────
+# 节点清单由 realdelay/tools/gen_ips.py 在 runner 上生成
+realdelay/nodes/ips.txt
+
+# Actions runner 上的临时工作目录
+_v2rayn/
+_v2rayng/
+out/
+dist/
+build.log
+clone.log
+run.log
+
+# ── 签名材料 ───────────────────────────────────────────────
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# ── 二进制产物：走 Release 资产 / Actions artifact，不进 git ──
+*.apk
+*.aab
+*.zip
+*.tar.gz
+*.7z
+*.gz
+*.dmp
+*.memdump
+
+# 动态分析 / 运行产物目录
+dyn/
+
+# ── 凭据 ───────────────────────────────────────────────────
+.env
+.env.*
+secrets.*
+
+# ── 编辑器与系统 ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+*.swp
+
+# 注意：realdelay/results/*.csv 是流水线有意回写的结果，**不要**忽略。
