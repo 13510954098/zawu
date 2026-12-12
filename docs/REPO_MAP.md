@@ -2,7 +2,7 @@
 
 数据来源：对 `13510954098/zawu` 做全量镜像克隆后用 `git for-each-ref` / `git ls-tree` / `git rev-list --objects` 统计。
 
-- 分支 23 个 → 清理后 21 个（含治理分支 `cleanup/2026-12-11-repo-hygiene`）
+- 分支 24 个 → 清理后 20 个（含治理分支 `cleanup/2026-12-11-repo-hygiene`）
 - 标签 129 个 → 清理后 8 个（2026-12-12 删掉 121 个 `arc/*` 心跳标签）
 - 提交 855 个；`.git` 打包后约 1.23 GiB
 - 清理前每个分支的根目录都带着同样 4 个压缩包（合计约 12.9 MB / 分支）；`main` 上的这 4 个已在治理分支移除
@@ -49,8 +49,8 @@
 | 74.4 MB × 11 个版本 | `downloads/animeko/animeko-lanerc-arm64-debug.apk` | `arena/44f5d2ee-zawu` |
 | 50.0 MB × 2 | `downloads/lanerc/lanerc-supplied-1.apk.part01/.part02` | `arena/44f5d2ee-zawu` |
 | 25–37 MB × 十余个 | `dyn/*/memdump.gz`（第三方 App 内存转储） | `re/frida-*`、`re/dyn-*` |
-| 12.7 MB × 23 个分支 | `site-clone-arena.ai-2026-10-25-06-27-36.zip` | 全部分支 |
-| 0.8 MB × 23 个分支 | `lean-re.zip`（含 `.git` 的整仓拷贝） | 全部分支 |
+| 12.7 MB × 24 个分支 | `site-clone-arena.ai-2026-10-25-06-27-36.zip` | 全部分支 |
+| 0.8 MB × 24 个分支 | `lean-re.zip`（含 `.git` 的整仓拷贝） | 全部分支 |
 
 结论：仓库体积主要由**反复提交的二进制产物**（APK、内存转储、整站抓取包）撑起来，而不是源码。这些文件在每个分支里各存一份，是历史无法瘦身的根因；删分支只减引用，不减对象。
 
