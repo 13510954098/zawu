@@ -35,3 +35,7 @@ Success
 package:com.deepseek.chat
 Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
 [06:22:39] installed-launched
+NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
+NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
+NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
+[06:23:56] tick-2m
