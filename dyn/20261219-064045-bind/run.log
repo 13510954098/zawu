@@ -29,3 +29,14 @@ Permissive
 bind_exit=0
 -rw-r--r-- 1 root root 4261 2026-12-19 06:42 /system/etc/security/cacerts/c8750f0d.0
 [06:42:30] ca-push-ok
+install_exit=0
+Performing Streamed Install
+Success
+package:com.deepseek.chat
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+launch_attempt=1 pid=
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+launch_attempt=2 pid=
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+launch_attempt=3 pid=
+[06:44:02] installed-launched
