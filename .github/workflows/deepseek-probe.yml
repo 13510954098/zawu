@@ -32,13 +32,21 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        # 两条路线并行：direct=adb root 后直接 remount（-writable-system 的 overlayfs）；
+        # verity=disable-verity 后杀掉并重启模拟器进程（不依赖 adb reboot，API 30 镜像上 adb reboot 会卡死）。
+        mode: [direct, verity]
+    env:
+      MODE: ${{ matrix.mode }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
       - name: 0. Bootstrap（心跳分支 + 日志目录）
         run: |
-          TS=$(date -u +%Y%m%d-%H%M%S)
+          TS=$(date -u +%Y%m%d-%H%M%S)-$MODE
           echo "TS=$TS" >> "$GITHUB_ENV"
           echo "BRANCH=${GITHUB_REF_NAME}" >> "$GITHUB_ENV"
           DUR="${{ inputs.duration_minutes || '5' }}"
@@ -59,15 +67,20 @@ jobs:
           TS="$1"; shift
           BRANCH=$(git symbolic-ref --short HEAD 2>/dev/null || echo re/deepseek-20261219)
           echo "[$(date -u +%H:%M:%S)] $*" >> "dyn/$TS/run.log"
-          if [ "$FULL" = "1" ]; then
-            git add -A "dyn/$TS" 2>/dev/null
-          else
-            for f in "dyn/$TS"/run.log "dyn/$TS"/*.txt "dyn/$TS"/*.md "dyn/$TS"/*.jsonl "dyn/$TS"/*.xml "dyn/$TS"/*.png; do
-              [ -f "$f" ] && git add "$f" 2>/dev/null
-            done
-          fi
-          git commit -q -m "hb(deepseek): $*" 2>/dev/null
-          git push -q origin "HEAD:refs/heads/$BRANCH" 2>/dev/null || true
+          for i in 1 2 3 4 5; do
+            if [ "$FULL" = "1" ]; then
+              git add -A "dyn/$TS" 2>/dev/null
+            else
+              for f in "dyn/$TS"/run.log "dyn/$TS"/*.txt "dyn/$TS"/*.md "dyn/$TS"/*.jsonl "dyn/$TS"/*.xml "dyn/$TS"/*.png; do
+                [ -f "$f" ] && git add "$f" 2>/dev/null
+              done
+            fi
+            git commit -q -m "hb(deepseek-$MODE): $*" 2>/dev/null || true
+            git fetch -q origin "$BRANCH" 2>/dev/null || true
+            git rebase -q "origin/$BRANCH" >/dev/null 2>&1 || { git rebase --abort >/dev/null 2>&1; sleep 2; continue; }
+            if git push -q origin "HEAD:refs/heads/$BRANCH" 2>/dev/null; then break; fi
+            sleep 2
+          done
           HB
           chmod +x /tmp/hb.sh
           /tmp/hb.sh "$TS" init
@@ -162,7 +175,7 @@ jobs:
                       f.write(json.dumps({"err": str(e)}, default=str) + "\n")
           PY
           nohup "$MITM_BIN" --listen-host 0.0.0.0 --listen-port 8080 \
-            -w "dyn/$TS/mitm.flows" --set block_global=false --set flow_detail=1 \
+            --set block_global=false --set flow_detail=1 \
             -s /tmp/dump_flows.py \
             > "dyn/$TS/mitm.log" 2>&1 &
           echo $! > /tmp/mitm.pid
@@ -226,29 +239,40 @@ jobs:
           export ANDROID_AVD_HOME="$AVD_HOME"
           CA="$HOME/.mitmproxy/mitmproxy-ca-cert.pem"
           HASH=$(openssl x509 -in "$CA" -noout -subject_hash_old 2>/dev/null || echo none)
-          echo "ca_hash=$HASH" >> "dyn/$TS/run.log"
+          echo "ca_hash=$HASH mode=$MODE" >> "dyn/$TS/run.log"
           [ "$HASH" != "none" ] || { /tmp/hb.sh "$TS" ca-hash-failed; exit 0; }
           cp "$CA" "/tmp/$HASH.0"
           openssl x509 -in "$CA" -text -noout >> "/tmp/$HASH.0" 2>/dev/null || true
           timeout 60 adb root >> "dyn/$TS/run.log" 2>&1 || true
           sleep 5
-          timeout 60 adb shell avbctl disable-verity >> "dyn/$TS/run.log" 2>&1 || echo "avbctl 不可用" >> "dyn/$TS/run.log"
-          timeout 60 adb disable-verity >> "dyn/$TS/run.log" 2>&1 || true
-          sleep 3
-          timeout 60 adb reboot >> "dyn/$TS/run.log" 2>&1 || true
-          BOOTED=0
-          for i in $(seq 1 40); do
-            sleep 10
-            B=$(timeout 15 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
-            if [ "$B" = "1" ]; then BOOTED=1; echo "reboot_ok_loop=$i" >> "dyn/$TS/run.log"; break; fi
-          done
-          [ "$BOOTED" = "1" ] || { echo "verity 重启后未回正" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-reboot-timeout; exit 0; }
-          timeout 60 adb root >> "dyn/$TS/run.log" 2>&1 || true
-          sleep 5
-          timeout 60 adb remount >> "dyn/$TS/run.log" 2>&1 || { echo "remount 失败" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-remount-failed; exit 0; }
+          timeout 30 adb wait-for-device >> "dyn/$TS/run.log" 2>&1 || true
+          if [ "$MODE" = "verity" ]; then
+            timeout 60 adb shell avbctl disable-verity >> "dyn/$TS/run.log" 2>&1 || echo "avbctl 不可用" >> "dyn/$TS/run.log"
+            timeout 60 adb disable-verity >> "dyn/$TS/run.log" 2>&1 || true
+            sleep 3
+            timeout 30 adb emu kill >> "dyn/$TS/run.log" 2>&1 || true
+            sleep 8
+            EMU=/usr/local/lib/android/sdk/emulator/emulator
+            OPTS="-avd $AVD_NAME -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none -writable-system -http-proxy http://127.0.0.1:8080"
+            nohup $EMU $OPTS -accel ${ACCEL:-on} >> "dyn/$TS/emulator.log" 2>&1 &
+            EMU_PID=$!
+            echo "EMU_PID=$EMU_PID" >> "$GITHUB_ENV"
+            BOOTED=0
+            for i in $(seq 1 60); do
+              sleep 10
+              B=$(timeout 15 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+              if [ "$B" = "1" ]; then BOOTED=1; echo "reboot_ok_loop=$i" >> "dyn/$TS/run.log"; break; fi
+            done
+            [ "$BOOTED" = "1" ] || { echo "verity 重启后未回正" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-reboot-timeout; exit 0; }
+            timeout 60 adb root >> "dyn/$TS/run.log" 2>&1 || true
+            sleep 5
+            timeout 30 adb wait-for-device >> "dyn/$TS/run.log" 2>&1 || true
+          fi
+          timeout 120 adb remount >> "dyn/$TS/run.log" 2>&1 || { echo "remount 失败" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-remount-failed; exit 0; }
           timeout 60 adb push "/tmp/$HASH.0" "/system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 \
             || { echo "CA push 失败" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-push-failed; exit 0; }
           timeout 30 adb shell "chmod 644 /system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
+          timeout 30 adb shell "ls -l /system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
           /tmp/hb.sh "$TS" ca-push-ok
 
       - name: 6. 安装 APK 并启动 App
@@ -256,7 +280,7 @@ jobs:
           export PATH=/usr/local/lib/android/sdk/platform-tools:$PATH
           export ANDROID_AVD_HOME="$AVD_HOME"
           RC=0
-          timeout 420 adb install -r -t -g /tmp/app.apk > "dyn/$TS/install.log" 2>&1 || RC=$?
+          timeout 600 adb install -r -t -g /tmp/app.apk > "dyn/$TS/install.log" 2>&1 || RC=$?
           echo "install_exit=$RC" >> "dyn/$TS/run.log"
           cat "dyn/$TS/install.log" >> "dyn/$TS/run.log" 2>/dev/null || true
           [ $RC -eq 0 ] || { /tmp/hb.sh "$TS" install-failed; exit 1; }
@@ -372,7 +396,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: dyn-deepseek-${{ env.TS }}
+          name: dyn-deepseek-${{ env.TS }}-${{ matrix.mode }}
           path: dyn/
           if-no-files-found: warn
           retention-days: 7
