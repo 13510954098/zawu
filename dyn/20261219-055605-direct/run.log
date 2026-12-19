@@ -22,3 +22,15 @@ emu_pid=3550
 [05:58:05] emulator-up
 boot_ok_loop=2
 [05:58:17] boot-ok
+ca_hash=c8750f0d mode=direct
+Disabling verity for /system
+Using overlayfs for /system
+Using overlayfs for /vendor
+Using overlayfs for /product
+Using overlayfs for /system_ext
+Now reboot your device for settings to take effect
+remount succeeded
+/tmp/c8750f0d.0: 1 file pushed, 0 skipped. 63.7 MB/s (4261 bytes in 0.000s)
+adb: error: failed to copy '/tmp/c8750f0d.0' to '/system/etc/security/cacerts/c8750f0d.0': remote couldn't create file: Read-only file system
+CA push 失败
+[05:58:26] ca-push-failed
