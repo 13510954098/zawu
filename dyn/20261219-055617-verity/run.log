@@ -22,3 +22,13 @@ emu_pid=3740
 [05:57:59] emulator-up
 boot_ok_loop=2
 [05:58:12] boot-ok
+ca_hash=c8750f0d mode=verity
+restarting adbd as root
+Successfully disabled verity. Reboot the device for changes to take effect.
+verity is already disabled
+using overlayfs
+Now reboot your device for settings to take effect
+OK: killing emulator, bye bye
+OK
+verity 重启后未回正
+[06:08:32] ca-reboot-timeout
