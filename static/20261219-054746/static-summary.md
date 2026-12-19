@@ -1,0 +1,172 @@
+# DeepSeek APK 静态摘要（runner 复算）
+
+## DEX
+- 合计 classes=15980
+- classes.dex: 13.29 MB, classes=12555, methods=65536, strings=68191
+- classes2.dex: 2.53 MB, classes=3281, methods=19688, strings=18407
+- classes3.dex: 0.26 MB, classes=144, methods=1604, strings=2040
+
+## Manifest
+- package=com.deepseek.chat app=com.deepseek.chat.App
+- permissions(21): INTERNET, FOREGROUND_SERVICE_MEDIA_PLAYBACK, POST_NOTIFICATIONS, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, CHANGE_NETWORK_STATE, CHANGE_WIFI_STATE, CAMERA, READ_MEDIA_IMAGES, READ_MEDIA_VISUAL_USER_SELECTED, READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, RECORD_AUDIO, MODIFY_AUDIO_SETTINGS, BLUETOOTH, BLUETOOTH_CONNECT, FOREGROUND_SERVICE_MICROPHONE, POST_PROMOTED_NOTIFICATIONS, FOREGROUND_SERVICE_DATA_SYNC, WAKE_LOCK, FOREGROUND_SERVICE
+- exported 组件:
+  - [activity] com.deepseek.chat.wxapi.WXEntryActivity :: 
+  - [activity] com.deepseek.chat.MainActivity :: actions=MAIN ;; actions=VIEW; data=host=authorized_android,scheme=com.deepseek.chat ;; actions=VIEW; data=scheme=dpsk|host=chat|pathPrefix=/new|pathPrefix=/share
+  - [activity] com.deepseek.chat.ShareProxyActivity :: actions=SEND|SEND_MULTIPLE; data=mimeType=image/*|mimeType=text/*|mimeType=application/cu-seeme|mimeType=application/ecmascript|mimeType=application/epub+zip|mimeType=application/javascript|mimeType=application/json|mimeType=application/ld+json|mimeType=application/mathematica|mimeType=application/msword|mimeType=application/octet-stream|mimeType=application/pdf|mimeType=application/pgp-signature|
+  - [service] com.deepseek.chat.services.tile.OpenChatTileService :: actions=QS_TILE
+  - [service] com.deepseek.chat.services.tile.CameraAskTileService :: actions=QS_TILE
+  - [service] com.deepseek.chat.services.tile.PictureAskTileService :: actions=QS_TILE
+  - [service] com.google.android.gms.auth.api.signin.RevocationBoundService :: 
+  - [receiver] com.deepseek.chat.system.ShareResultReceiver :: 
+  - [receiver] androidx.compose.runtime.tracing.RecompositionTracingReceiver :: actions=START_RECOMPOSE_TRACING|STOP_RECOMPOSE_TRACING
+  - [receiver] androidx.profileinstaller.ProfileInstallReceiver :: actions=INSTALL_PROFILE ;; actions=SKIP_FILE ;; actions=SAVE_PROFILE ;; actions=BENCHMARK_OPERATION
+  - [receiver] androidx.tracing.profiler.ConnectedProfilerTracingReceiver :: actions=START|FLUSH_TRACES_GET_PATH|STOP
+- meta-data(5): asset_statements, custom-AppKey, custom-AppSecret, custom-Https, com.google.android.gms.version
+
+## native libs
+- libEncryptorP.so (0.08 MB)
+- libWCDB.so (4.33 MB)
+- libandroidx.graphics.path.so (0.01 MB)
+- libapminsighta.so (0.12 MB)
+- libapminsightb.so (0.13 MB)
+- libc++_shared.so (1.25 MB)
+- libflipped.so (0.01 MB)
+- libimage_processing_util_jni.so (0.03 MB)
+- libliteavsdk.so (11.62 MB)
+- libmmkv.so (0.30 MB)
+- librscrypto.so (0.34 MB)
+- libsmsdk.so (0.84 MB)
+- libsurface_util_jni.so (0.00 MB)
+- libtxffmpeg.so (2.09 MB)
+- libtxsoundtouch.so (0.19 MB)
+- libvolc_log.so (0.13 MB)
+
+## Java 源文件（jadx）: 14434
+
+## API 路径 (81)
+- /api/v0/asr/ws  [nka.java,yi.java]
+- /api/v0/call/config  [r11.java]
+- /api/v0/call/start  [k61.java,us3.java,xsb.java]
+- /api/v0/call/update  [k61.java]
+- /api/v0/chat/completion  [qi2.java,t04.java,us3.java]
+- /api/v0/chat/continue  [t04.java,us3.java,xsb.java]
+- /api/v0/chat/create_pow_challenge  [z91.java]
+- /api/v0/chat/edit_message  [t04.java,us3.java,xsb.java]
+- /api/v0/chat/history_messages  [br5.java,p5.java]
+- /api/v0/chat/message_feedback  [p5.java]
+- /api/v0/chat/regenerate  [t04.java,us3.java,xsb.java]
+- /api/v0/chat/resume_stream  [t04.java]
+- /api/v0/chat/status  [r11.java]
+- /api/v0/chat/stop_stream  [p5.java]
+- /api/v0/chat/tts/  [nu8.java]
+- /api/v0/chat/tts/voice  [nma.java]
+- /api/v0/chat/tts/voices  [r11.java]
+- /api/v0/chat_session/batch_update_pinned  [rk2.java]
+- /api/v0/chat_session/create  [r11.java]
+- /api/v0/chat_session/delete  [rk2.java]
+- /api/v0/chat_session/delete_all  [r11.java]
+- /api/v0/chat_session/fetch_page  [rk2.java]
+- /api/v0/chat_session/update_pinned  [rk2.java]
+- /api/v0/chat_session/update_title  [rk2.java]
+- /api/v0/check_client_update  [rk2.java]
+- /api/v0/client/settings  [rk2.java,tr0.java,yfa.java]
+- /api/v0/client/settings/report  [rk2.java,tr0.java,yfa.java]
+- /api/v0/client/span  [dy1.java]
+- /api/v0/download_export_history  [br5.java,r11.java]
+- /api/v0/export_all  [r11.java]
+- /api/v0/file/fetch_files  [rt3.java]
+- /api/v0/file/fork_file_task  [rt3.java]
+- /api/v0/file/upload_file  [fm4.java,h12.java]
+- /api/v0/index/prepare  [r11.java]
+- /api/v0/index/query  [a02.java]
+- /api/v0/ip_to_country_code  [r11.java]
+- /api/v0/share/content  [mi7.java]
+- /api/v0/share/create  [mi7.java]
+- /api/v0/share/delete  [mi7.java]
+- /api/v0/share/fork  [mi7.java]
+- /api/v0/share/list  [mi7.java]
+- /api/v0/telemetry  [mka.java,nka.java,pka.java]
+- /api/v0/users/auth_token/check_device  [o1a.java]
+- /api/v0/users/auth_token/list  [r11.java]
+- /api/v0/users/auth_token/revoke  [c7c.java]
+- /api/v0/users/check_email_code  [nma.java,wn9.java]
+- /api/v0/users/check_sms_code  [wn9.java,z6c.java]
+- /api/v0/users/create_email_verification_code  [dt3.java,nma.java,ss3.java]
+- /api/v0/users/create_guest_challenge  [nma.java]
+- /api/v0/users/create_sms_verification_code  [a7c.java,dt3.java,ss3.java]
+- /api/v0/users/current  [r11.java]
+- /api/v0/users/email_reset_password  [nma.java,wn9.java]
+- /api/v0/users/get_birthday  [b7c.java]
+- /api/v0/users/login  [c7c.java,wn9.java]
+- /api/v0/users/login_by_mobile_sms  [c7c.java,dt3.java,ss3.java]
+- /api/v0/users/logout  [b7c.java]
+- /api/v0/users/logout_all_sessions  [b7c.java]
+- /api/v0/users/mfa/check_verification_code  [nma.java]
+- /api/v0/users/mfa/create_verification_code  [nma.java,ss3.java]
+- /api/v0/users/mfa/trusted_device/register  [o1a.java]
+- /api/v0/users/mfa/trusted_device/verify  [o1a.java]
+- /api/v0/users/mfa/verify_signature  [c7c.java]
+- /api/v0/users/mobile_reset_password  [c7c.java,wn9.java]
+- /api/v0/users/oauth/get_token  [nma.java]
+- /api/v0/users/oauth/google/authorize  [kw.java]
+- /api/v0/users/oauth/google/login  [dt3.java,nma.java,ss3.java]
+- /api/v0/users/oauth/wechat/bind  [nma.java]
+- /api/v0/users/oauth/wechat/login  [c7c.java]
+- /api/v0/users/oauth/wechat/mobile_verification  [c7c.java,wn9.java]
+- /api/v0/users/oauth/wechat/unbind  [r11.java]
+- /api/v0/users/one_tap_login  [c7c.java]
+- /api/v0/users/rebind_mobile/finish  [c7c.java,wn9.java]
+- /api/v0/users/rebind_mobile/start  [c7c.java]
+- /api/v0/users/rebind_mobile/verify_disabled_old_mobile  [c7c.java]
+- /api/v0/users/register  [c7c.java,dt3.java,ss3.java]
+- /api/v0/users/register_by_mobile  [dt3.java,ss3.java,wn9.java]
+- /api/v0/users/set_birthday  [o1a.java]
+- /api/v0/users/set_minor_mode_mobile  [o1a.java]
+- /api/v0/users/settings  [r11.java]
+- /api/v0/users/unregister  [b7c.java]
+- /api/v0/users/update_settings  [c7c.java]
+
+## 源码中出现的 HTTPS 域名 Top40
+-   24 cdn.deepseek.com
+-   15 apmplus.volces.com
+-    7 www.slf4j.org
+-    6 gator.volces.com
+-    3 klink.volceapplog.com
+-    3 toblog.volceapplog.com
+-    3 js.hcaptcha.com
+-    3 wap.cmpassport.com
+-    2 msv6.wosms.cn
+-    2 chat.deepseek.com
+-    2 ktor.io
+-    2 databyterangers.com.cn
+-    2 goo.gle
+-    2 www.googleapis.com
+-    1 hif-dliq.deepseek.com
+-    1 hif-leim.deepseek.com
+-    1 tobapplog.volceapplog.com
+-    1 abtest.volceapplog.com
+-    1 youtrack.jetbrains.com
+-    1 tab.volces.com
+-    1 download.deepseek.com
+-    1 static.deepseek.com
+-    1 html-preview-
+-    1 html-content-
+-    1 issuetracker.google.com
+-    1 github.com
+-    1 api-device-eur.fengkongcloud.com
+-    1 fp-sa-it-acc.fengkongcloud.com
+-    1 apm.volccdn.com
+-    1 accounts.google.com
+-    1 auth.wosms.cn
+-    1 log2.cmpassport.com
+-    1 config2.cmpassport.com
+-    1 rcs.cmpassport.com
+-    1 e.189.cn
+-    1 ms.zzx9.cn
+-    1 castatic-dev.fengkongcloud.com
+-    1 castatic.fengkongcloud.com
+-    1 captcha.fengkongcloud.cn
+-    1 fp-it-tracker.fengkongcloud.com
+
+## 自定义 x-* 头 (35)
+- x-auth-block, x-auth-token, x-client-bundle-id, x-client-locale, x-client-platform, x-client-timezone-offset, x-client-version, x-debug-recaptcha-challenge, x-device-id, x-device-model, x-ds-challenge-response, x-ds-compression, x-ds-guest-pow-response, x-ds-pow-response, x-ds-served-by, x-ds-sse-heartbeat-timeout-secs, x-ds-trace-id, x-fetch-after-sec, x-file-size, x-hif-dliq, x-hif-leim, x-hif-ttl, x-large, x-log, x-model-type, x-rangers-id, x-request-encryption-key, x-rum-traceparent, x-rum-tracestate, x-server-time, x-settings-token, x-small, x-thinking-enabled, x-tt-logid, x-www-form-urlencoded

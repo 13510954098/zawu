@@ -1,0 +1,9 @@
+== deepseek_pow.py self-test ==
+[PASS] salt='testsalt123' expire=1766100000 answer=777 challenge=5adaf9e0207c02fa9cd821b70f5b2c89fa79fdd5cdf6c9e49c4d8d43149f94ea difficulty=5000 -> solve=777
+[PASS] salt='abc' expire=1766100001 answer=5 challenge=27b2f34b9dda697ba2afd5c7bdcb2a569ed7b7adc21c59cf86cdd9c27ab79039 difficulty=100 -> solve=5
+[PASS] salt='' expire=123 answer=0 challenge=a5d4969b18f72c3ff7e606a57f023125f15aad2644671d583ffd8202d9c244a0 difficulty=10 -> solve=0
+== validate_with_unicorn.py (librscrypto.so) ==
+[PASS] salt='testsalt123' expire=1766100000 answer=777 difficulty=5000 native=777
+[PASS] salt='abc' expire=1766100001 answer=5 difficulty=100 native=5
+[PASS] salt='' expire=123 answer=0 difficulty=10 native=0
+ALL PASS
