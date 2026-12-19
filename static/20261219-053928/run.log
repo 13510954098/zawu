@@ -3,3 +3,7 @@ arch=x86_64 cpu=4 mem=15G
 [05:39:28] init
 sha=64cc85172161d1f0a2964d0222f726f530af7c0aa21b7d78451047cf8a05a82f expect=64cc85172161d1f0a2964d0222f726f530af7c0aa21b7d78451047cf8a05a82f
 [05:39:30] downloaded
+apktool=2.7.0-dirty
+jadx=/tmp/jadx/bin/jadx
+unicorn 2.1.4
+[05:39:49] toolchain-ready
