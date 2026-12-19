@@ -37,7 +37,7 @@ jobs:
       matrix:
         # 两条路线并行：direct=adb root 后直接 remount（-writable-system 的 overlayfs）；
         # verity=disable-verity 后杀掉并重启模拟器进程（不依赖 adb reboot，API 30 镜像上 adb reboot 会卡死）。
-        mode: [direct, verity]
+        mode: [bind, verity]
     env:
       MODE: ${{ matrix.mode }}
     steps:
@@ -246,33 +246,44 @@ jobs:
           timeout 60 adb root >> "dyn/$TS/run.log" 2>&1 || true
           sleep 5
           timeout 30 adb wait-for-device >> "dyn/$TS/run.log" 2>&1 || true
-          if [ "$MODE" = "verity" ]; then
-            timeout 60 adb shell avbctl disable-verity >> "dyn/$TS/run.log" 2>&1 || echo "avbctl 不可用" >> "dyn/$TS/run.log"
-            timeout 60 adb disable-verity >> "dyn/$TS/run.log" 2>&1 || true
-            sleep 3
-            timeout 30 adb emu kill >> "dyn/$TS/run.log" 2>&1 || true
-            sleep 8
-            EMU=/usr/local/lib/android/sdk/emulator/emulator
-            OPTS="-avd $AVD_NAME -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none -writable-system -http-proxy http://127.0.0.1:8080"
-            nohup $EMU $OPTS -accel ${ACCEL:-on} >> "dyn/$TS/emulator.log" 2>&1 &
-            EMU_PID=$!
-            echo "EMU_PID=$EMU_PID" >> "$GITHUB_ENV"
-            BOOTED=0
-            for i in $(seq 1 60); do
-              sleep 10
-              B=$(timeout 15 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
-              if [ "$B" = "1" ]; then BOOTED=1; echo "reboot_ok_loop=$i" >> "dyn/$TS/run.log"; break; fi
-            done
-            [ "$BOOTED" = "1" ] || { echo "verity 重启后未回正" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-reboot-timeout; exit 0; }
-            timeout 60 adb root >> "dyn/$TS/run.log" 2>&1 || true
-            sleep 5
-            timeout 30 adb wait-for-device >> "dyn/$TS/run.log" 2>&1 || true
+          if [ "$MODE" = "bind" ]; then
+            timeout 30 adb shell "getenforce; setenforce 0; getenforce" >> "dyn/$TS/run.log" 2>&1 || true
+            timeout 60 adb shell "rm -rf /data/local/tmp/cacerts; mkdir -p /data/local/tmp/cacerts && cp /system/etc/security/cacerts/* /data/local/tmp/cacerts/ 2>/dev/null; chmod 755 /data/local/tmp/cacerts; chmod 644 /data/local/tmp/cacerts/* 2>/dev/null" >> "dyn/$TS/run.log" 2>&1 || true
+            timeout 60 adb push "/tmp/$HASH.0" "/data/local/tmp/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
+            timeout 60 adb shell "chmod 644 /data/local/tmp/cacerts/$HASH.0; mount --bind /data/local/tmp/cacerts /system/etc/security/cacerts; echo bind_exit=\$?; ls -l /system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
+            /tmp/hb.sh "$TS" ca-push-ok
+            exit 0
           fi
+          timeout 60 adb shell avbctl disable-verity >> "dyn/$TS/run.log" 2>&1 || echo "avbctl 不可用" >> "dyn/$TS/run.log"
+          timeout 60 adb disable-verity >> "dyn/$TS/run.log" 2>&1 || true
+          sleep 3
+          timeout 30 adb emu kill >> "dyn/$TS/run.log" 2>&1 || true
+          sleep 5
+          pkill -f qemu-system-x86_64 2>/dev/null || true
+          sleep 5
+          rm -rf "$AVD_HOME/$AVD_NAME.avd"/*.lock 2>/dev/null || true
+          EMU=/usr/local/lib/android/sdk/emulator/emulator
+          OPTS="-avd $AVD_NAME -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none -writable-system -http-proxy http://127.0.0.1:8080"
+          cp "dyn/$TS/emulator.log" "dyn/$TS/emulator-first.log" 2>/dev/null || true
+          nohup $EMU $OPTS -accel ${ACCEL:-on} > "dyn/$TS/emulator.log" 2>&1 &
+          EMU_PID=$!
+          echo "EMU_PID=$EMU_PID" >> "$GITHUB_ENV"
+          sleep 5
+          kill -0 "$EMU_PID" 2>/dev/null || { echo "模拟器重启失败(立即退出)" >> "dyn/$TS/run.log"; tail -20 "dyn/$TS/emulator.log" >> "dyn/$TS/run.log" 2>/dev/null || true; /tmp/hb.sh "$TS" ca-restart-died; exit 0; }
+          BOOTED=0
+          for i in $(seq 1 45); do
+            sleep 10
+            B=$(timeout 15 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
+            if [ "$B" = "1" ]; then BOOTED=1; echo "reboot_ok_loop=$i" >> "dyn/$TS/run.log"; break; fi
+          done
+          [ "$BOOTED" = "1" ] || { echo "verity 重启后未回正" >> "dyn/$TS/run.log"; tail -15 "dyn/$TS/emulator.log" >> "dyn/$TS/run.log" 2>/dev/null || true; /tmp/hb.sh "$TS" ca-reboot-timeout; exit 0; }
+          timeout 60 adb root >> "dyn/$TS/run.log" 2>&1 || true
+          sleep 5
+          timeout 30 adb wait-for-device >> "dyn/$TS/run.log" 2>&1 || true
           timeout 120 adb remount >> "dyn/$TS/run.log" 2>&1 || { echo "remount 失败" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-remount-failed; exit 0; }
           timeout 60 adb push "/tmp/$HASH.0" "/system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 \
             || { echo "CA push 失败" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-push-failed; exit 0; }
-          timeout 30 adb shell "chmod 644 /system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
-          timeout 30 adb shell "ls -l /system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
+          timeout 30 adb shell "chmod 644 /system/etc/security/cacerts/$HASH.0; ls -l /system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
           /tmp/hb.sh "$TS" ca-push-ok
 
       - name: 6. 安装 APK 并启动 App
@@ -309,15 +320,29 @@ jobs:
           except Exception as e:
               print('no ui xml', e); sys.exit(1)
           nodes = list(root.iter('node'))
+          cand = []
           for n in nodes:
-              t = (n.get('text') or '') + ' ' + (n.get('content-desc') or '')
+              t = ((n.get('text') or '') + ' ' + (n.get('content-desc') or '')).strip()
+              if not t:
+                  continue
+              tl = t.lower()
               for k in kw:
-                  if k.lower() in t.lower():
-                      b = [int(x) for x in re.findall(r'\d+', n.get('bounds'))]
-                      x = (b[0] + b[2]) // 2; y = (b[1] + b[3]) // 2
-                      print('MATCH', k, repr(t.strip())[:80], '->', x, y)
-                      subprocess.run(f"adb shell input tap {x} {y}", shell=True)
-                      sys.exit(0)
+                  kl = k.lower().strip()
+                  if tl == kl:
+                      sc = 0
+                  elif kl in tl and len(t) <= 12:
+                      sc = 1
+                  else:
+                      continue
+                  b = [int(x) for x in re.findall(r'\d+', n.get('bounds'))]
+                  x = (b[0] + b[2]) // 2; y = (b[1] + b[3]) // 2
+                  cand.append((sc, len(t), t, x, y, k))
+          if cand:
+              cand.sort()
+              sc, ln, t, x, y, k = cand[0]
+              print('MATCH', k, repr(t)[:60], '->', x, y)
+              subprocess.run(f"adb shell input tap {x} {y}", shell=True)
+              sys.exit(0)
           print('NO MATCH texts=', [((n.get('text') or n.get('content-desc') or '')).strip() for n in nodes if (n.get('text') or n.get('content-desc'))][:25])
           sys.exit(2)
           PY
@@ -325,13 +350,13 @@ jobs:
             timeout 30 adb exec-out screencap -p > "dyn/$TS/screen-${i}m.png" 2>/dev/null || true
             timeout 30 adb shell "uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; cat /sdcard/ui.xml" > "dyn/$TS/ui-${i}m.xml" 2>/dev/null || true
             if [ "$i" = "1" ]; then
-              python3 /tmp/ui_tap.py 同意 同意并继续 我同意 继续 允许 Allow 好的 OK 我知道了 >> "dyn/$TS/run.log" 2>&1 || true
+              python3 /tmp/ui_tap.py 同意 同意并继续 我同意 继续 允许 Allow Agree Accept 好的 OK 我知道了 Continue >> "dyn/$TS/run.log" 2>&1 || true
               sleep 8
               python3 /tmp/ui_tap.py 跳过 关闭 稍后 以后再说 Skip Later 暂不 >> "dyn/$TS/run.log" 2>&1 || true
               sleep 5
             fi
             if [ "$i" = "2" ]; then
-              python3 /tmp/ui_tap.py 登录 注册 Log in Sign up >> "dyn/$TS/run.log" 2>&1 || true
+              python3 /tmp/ui_tap.py 登录 注册 'Log in' Login 'Sign up' >> "dyn/$TS/run.log" 2>&1 || true
               sleep 12
               timeout 30 adb exec-out screencap -p > "dyn/$TS/screen-2b.png" 2>/dev/null || true
               timeout 30 adb shell "uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; cat /sdcard/ui.xml" > "dyn/$TS/ui-2b.xml" 2>/dev/null || true
