@@ -13,3 +13,4 @@ mitmdump=/usr/bin/mitmdump
 sdk_exit=0
 adb=Android Debug Bridge version 1.0.41
 [06:42:22] toolchain-ready
+[06:42:25] avd-ready
