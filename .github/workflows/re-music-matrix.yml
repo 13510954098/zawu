@@ -7,6 +7,11 @@ name: RE-音乐App 反编译矩阵（汽水音乐 × 酷狗概念版）
 
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: '只跑某个 App：qishui / kugou-lite；留空 = 两个 App 矩阵并行'
+        required: false
+        default: ''
   push:
     paths:
       - '.github/workflows/re-music-matrix.yml'
@@ -20,21 +25,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.set.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: set
+        env:
+          ONLY: ${{ inputs.only }}
+        run: echo "matrix=$(python3 re/qishui-kugou/matrix.py)" >> "$GITHUB_OUTPUT"
+
   decompile:
+    needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 150
     strategy:
       fail-fast: false
-      matrix:
-        include:
-          - app: qishui
-            title: 汽水音乐
-            pkg: com.luna.music
-            url: 'https://server-m.pp.cn/download/apk?ch=jrtt_direct_dl&ch_src=wdj_web&productId=2011&custom=0&fr=android&appId=8330567'
-          - app: kugou-lite
-            title: 酷狗概念版
-            pkg: com.kugou.android.lite
-            url: 'https://server-m.pp.cn/download/apk?ch=jrtt_direct_dl&ch_src=wdj_web&productId=2011&custom=0&fr=android&appId=8074843'
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
     env:
       APP: ${{ matrix.app }}
       TITLE: ${{ matrix.title }}
@@ -57,17 +66,25 @@ jobs:
           mkdir -p "reports/$APP" work
           cat > /tmp/hb.sh <<'HB'
           #!/usr/bin/env bash
+          # 心跳/归档推送：只认领 reports/$APP 目录。每次以 origin 最新为基座重新铺上本 app 目录再提交，
+          # 避免两个矩阵 job 同时 append 同一文件导致 rebase 冲突（旧版 rebase 就卡在这里）。
           cd "$GITHUB_WORKSPACE" || exit 0
           APP="$1"; shift
-          echo "[$(date -u +%H:%M:%S)] $*" >> "reports/$APP/progress.log"
-          for i in 1 2 3 4 5 6; do
+          echo "[$(date -u +%H:%M:%S)] $*" >> "reports/$APP/progress.log" 2>/dev/null || true
+          SNAP=$(mktemp -d)
+          cp -a "reports/$APP" "$SNAP/" 2>/dev/null || true
+          for i in 1 2 3 4 5 6 7 8; do
+            git fetch -q origin "$BRANCH" 2>/dev/null || true
+            git reset -q --hard "origin/$BRANCH" 2>/dev/null || true
+            rm -rf "reports/$APP"
+            mkdir -p reports
+            cp -a "$SNAP/$APP" "reports/$APP" 2>/dev/null || true
             git add -A "reports/$APP" 2>/dev/null || true
             git commit -q -m "hb($APP): $*" 2>/dev/null || true
-            git fetch -q origin "$BRANCH" 2>/dev/null || true
-            git rebase -q "origin/$BRANCH" >/dev/null 2>&1 || { git rebase --abort >/dev/null 2>&1; sleep 2; continue; }
-            if git push -q origin "HEAD:refs/heads/$BRANCH" 2>/dev/null; then exit 0; fi
+            if git push -q origin "HEAD:refs/heads/$BRANCH" 2>/dev/null; then rm -rf "$SNAP"; exit 0; fi
             sleep 3
           done
+          rm -rf "$SNAP"
           HB
           chmod +x /tmp/hb.sh
           /tmp/hb.sh "$APP" "bootstrap $(date -u +%FT%TZ) cpu=$(nproc) mem=$(free -g | awk '/Mem:/{print $2}')G"
@@ -251,15 +268,14 @@ jobs:
         run: |
           set -e
           export BRANCH="${GITHUB_REF_NAME}"
-          git checkout -B "$BRANCH" >/dev/null 2>&1 || true
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          python3 re/qishui-kugou/digest.py
-          git add reports/README.md
-          git commit -q -m "re(music): 汇总总览 reports/README.md" || true
-          for i in 1 2 3 4 5; do
+          for i in 1 2 3 4 5 6; do
             git fetch -q origin "$BRANCH" || true
-            git rebase -q "origin/$BRANCH" >/dev/null 2>&1 || git rebase --abort >/dev/null 2>&1 || true
+            git reset -q --hard "origin/$BRANCH" || true
+            python3 re/qishui-kugou/digest.py
+            git add reports/README.md
+            git commit -q -m "re(music): 汇总总览 reports/README.md" || true
             if git push -q origin "HEAD:refs/heads/$BRANCH"; then break; fi
             sleep 3
           done
