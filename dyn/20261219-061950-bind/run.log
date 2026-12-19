@@ -42,3 +42,6 @@ NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search'
 [06:25:28] tick-4m
 logcat_lines=36738
 [06:26:51] observe-done
+adbd is already running as root
+tar_bytes=821248
+[06:26:59] datadir-done
