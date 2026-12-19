@@ -47,3 +47,6 @@ MATCH in 'Thank you for using DeepSeek. Please carefully read and fully understa
 [06:01:56] tick-4m
 logcat_lines=33005
 [06:03:19] observe-done
+adbd is already running as root
+tar_bytes=449024
+[06:03:27] datadir-done
