@@ -43,9 +43,14 @@ jobs:
           TS="$1"; shift
           BRANCH=$(git symbolic-ref --short HEAD 2>/dev/null || echo re/deepseek-20261219)
           echo "[$(date -u +%H:%M:%S)] $*" >> "static/$TS/run.log"
-          git add -A "static/$TS" 2>/dev/null
-          git commit -q -m "hb(deepseek-static): $*" 2>/dev/null
-          git push -q origin "HEAD:refs/heads/$BRANCH" 2>/dev/null || true
+          for i in 1 2 3 4 5; do
+            git add -A "static/$TS" 2>/dev/null
+            git commit -q -m "hb(deepseek-static): $*" 2>/dev/null || true
+            git fetch -q origin "$BRANCH" 2>/dev/null || true
+            git rebase -q "origin/$BRANCH" >/dev/null 2>&1 || { git rebase --abort >/dev/null 2>&1; sleep 2; continue; }
+            if git push -q origin "HEAD:refs/heads/$BRANCH" 2>/dev/null; then break; fi
+            sleep 2
+          done
           HB
           chmod +x /tmp/hb.sh
           /tmp/hb.sh "$TS" init
@@ -86,6 +91,8 @@ jobs:
 
       - name: 4. 静态摘要 + PoW 交叉验证
         run: |
+          echo "java_files=$(find jadx-out/sources -name '*.java' 2>/dev/null | wc -l)" >> "static/$TS/run.log"
+          tail -3 "static/$TS/jadx.log" 2>/dev/null >> "static/$TS/run.log" || true
           python3 deepseek-re/scripts/static_summary.py decoded jadx-out/sources "static/$TS/static-summary.md" >> "static/$TS/run.log" 2>&1 || true
           {
             echo "== deepseek_pow.py self-test =="
@@ -93,8 +100,19 @@ jobs:
             echo "== validate_with_unicorn.py (librscrypto.so) =="
             python3 deepseek-re/pow/validate_with_unicorn.py decoded/lib/arm64-v8a/librscrypto.so 2>&1 || true
           } > "static/$TS/pow-validate.txt"
-          tail -5 "static/$TS/pow-validate.txt" >> "static/$TS/run.log"
+          cat "static/$TS/pow-validate.txt" >> "static/$TS/run.log"
+          ls -la "static/$TS" >> "static/$TS/run.log"
           /tmp/hb.sh "$TS" all-done
+
+      - name: 4b. 上传产物
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: static-deepseek-${{ env.TS }}
+          path: |
+            static/${{ env.TS }}
+            jadx-out/sources
+          retention-days: 14
 
       - name: 5. Job Summary
         if: always()
