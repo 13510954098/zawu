@@ -5,7 +5,12 @@ name: RE-DeepSeek 静态重算 v1（runner）
 # 产物落在 static/<TS>/ 并推回当前分支。
 
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'static=静态重算（默认）；bridge-probe=桥接真实服务探测（轻量）'
+        required: false
+        default: 'static'
 
 permissions:
   contents: write
@@ -19,7 +24,35 @@ env:
   APK_SHA: '64cc85172161d1f0a2964d0222f726f530af7c0aa21b7d78451047cf8a05a82f'
 
 jobs:
+  bridge-probe:
+    if: inputs.mode == 'bridge-probe'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 1. 真实服务探测（challenge + PoW + 可选 completion）
+        env:
+          DEEPSEEK_TOKEN: ${{ secrets.DEEPSEEK_TOKEN }}
+        run: |
+          set -o pipefail
+          python3 deepseek-re/bridge/probe_real.py 2>&1 | tee /tmp/probe-real.log || true
+      - name: 2. 本地回归（mock 端到端）
+        run: python3 deepseek-re/bridge/test_bridge_mock.py | tail -2
+      - name: 3. Job Summary
+        if: always()
+        run: |
+          {
+            echo '### DeepSeek 桥接真实服务探测'
+            echo '```'
+            tail -80 /tmp/probe-real.log 2>/dev/null || echo '(no log)'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
   static:
+    if: inputs.mode != 'bridge-probe'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
