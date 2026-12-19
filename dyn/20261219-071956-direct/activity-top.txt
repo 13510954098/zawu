@@ -1,0 +1,60 @@
+ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  Stack #9: type=standard mode=fullscreen
+  isSleeping=false
+  mBounds=Rect(0, 0 - 0, 0)
+    mResumedActivity: ActivityRecord{4e26c5b u0 com.deepseek.chat/.MainActivity t9}
+    * Task{a400bd3 #9 visible=true type=standard mode=fullscreen translucent=false A=10167:com.deepseek.chat U=0 StackId=9 sz=1}
+      mBounds=Rect(0, 0 - 0, 0)
+      mMinWidth=-1 mMinHeight=-1
+      userId=0 effectiveUid=u0a167 mCallingUid=2000 mUserSetupComplete=true mCallingPackage=com.android.shell mCallingFeatureId=null
+      affinity=10167:com.deepseek.chat
+      intent={flg=0x10000000 cmp=com.deepseek.chat/.MainActivity}
+      mActivityComponent=com.deepseek.chat/.MainActivity
+      autoRemoveRecents=false isPersistable=true activityType=1
+      rootWasReset=false mNeverRelinquishIdentity=true mReuseTask=false mLockTaskAuth=LOCK_TASK_AUTH_PINNABLE
+      Activities=[ActivityRecord{4e26c5b u0 com.deepseek.chat/.MainActivity t9}]
+      askedCompatMode=false inRecents=true isAvailable=true
+      mRootProcess=ProcessRecord{783a104 4730:com.deepseek.chat/u0a167}
+      taskId=9 stackId=9
+      mHasBeenVisible=true
+      mResizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION mSupportsPictureInPicture=false isResizeable=true
+      lastActiveTime=57909 (inactive for 23s)
+      * Hist #0: ActivityRecord{4e26c5b u0 com.deepseek.chat/.MainActivity t9}
+          packageName=com.deepseek.chat processName=com.deepseek.chat
+          launchedFromUid=2000 launchedFromPackage=com.android.shell launchedFromFeature=null userId=0
+          app=ProcessRecord{783a104 4730:com.deepseek.chat/u0a167}
+          Intent { flg=0x10000000 cmp=com.deepseek.chat/.MainActivity }
+          rootOfTask=true task=Task{a400bd3 #9 visible=true type=standard mode=fullscreen translucent=false A=10167:com.deepseek.chat U=0 StackId=9 sz=1}
+          taskAffinity=10167:com.deepseek.chat
+          mActivityComponent=com.deepseek.chat/.MainActivity
+          baseDir=/data/app/~~u9wWfZa05NSMLIFBX67sZQ==/com.deepseek.chat-Dwr30vwoeFUadgn7tdyLWA==/base.apk
+          dataDir=/data/user/0/com.deepseek.chat
+          stateNotNeeded=false componentSpecified=false mActivityType=standard
+          compat={440dpi} labelRes=0x7f0f003f icon=0x7f0c0001 theme=0x7f100110
+          mLastReportedConfigurations:
+            mGlobalConfig={1.0 310mcc260mnc [en_US] ldltr sw392dp w392dp h750dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2340) mAppBounds=Rect(0, 136 - 1080, 2208) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+            mOverrideConfig={1.0 310mcc260mnc [en_US] ldltr sw392dp w392dp h750dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2340) mAppBounds=Rect(0, 136 - 1080, 2208) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+          CurrentConfiguration={1.0 310mcc260mnc [en_US] ldltr sw392dp w392dp h750dp 440dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2340) mAppBounds=Rect(0, 136 - 1080, 2208) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=standard mAlwaysOnTop=undefined mRotation=ROTATION_0} s.1}
+          taskDescription: label="null" icon=null iconResource=/0 iconFilename=null primaryColor=ff426efe
+            backgroundColor=fffafafa statusBarColor=0 navigationBarColor=0
+          launchFailed=false launchCount=1 lastLaunchTime=-25s52ms
+          mHaveState=false mIcicle=null
+          state=RESUMED stopped=false delayedResume=false finishing=false
+          keysPaused=false inHistory=true setToSleep=false idle=true mStartingWindowState=STARTING_WINDOW_SHOWN
+          occludesParent=true noDisplay=false immersive=false launchMode=2
+          frozenBeforeDestroy=false forceNewConfig=false
+          mActivityType=standard
+          windows=[Window{f0141bc u0 com.deepseek.chat/com.deepseek.chat.MainActivity}, Window{6c25f57 u0 com.deepseek.chat/com.deepseek.chat.MainActivity}, Window{5148a21 u0 com.deepseek.chat/com.deepseek.chat.MainActivity}]
+          windowType=2 hasVisible=true
+          mOccludesParent=true mOrientation=1
+          mVisibleRequested=true mVisible=true mClientVisible=true reportedDrawn=true reportedVisible=true
+          mNumInterestingWindows=3 mNumDrawnWindows=3 allDrawn=true lastAllDrawn=true)
+          startingData=null firstWindowDrawn=true mIsExiting=false
+          nowVisible=true lastVisibleTime=-23s900ms
+          resizeMode=RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION
+          mLastReportedMultiWindowMode=false mLastReportedPictureInPictureMode=false
+
+  Stack #1: type=home mode=fullscreen
+  isSleeping=false
+  mBounds=Rect(0, 0 - 0, 0)

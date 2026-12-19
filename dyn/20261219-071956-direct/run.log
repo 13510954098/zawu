@@ -22,3 +22,11 @@ emu_pid=3777
 [07:21:30] emulator-up
 boot_ok_loop=2
 [07:21:44] boot-ok
+mode=direct: 跳过 CA 注入
+install_exit=0
+Performing Streamed Install
+Success
+package:com.deepseek.chat
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+launch_attempt=1 pid=4730
+[07:22:35] installed-launched
