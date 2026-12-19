@@ -6,9 +6,6 @@ name: RE-DeepSeek 静态重算 v1（runner）
 
 on:
   workflow_dispatch: {}
-  push:
-    branches:
-      - re/deepseek-20261219
 
 permissions:
   contents: write
