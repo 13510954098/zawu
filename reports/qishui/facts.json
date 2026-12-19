@@ -6157,7 +6157,35 @@
     "cert_serial": "6F53017F",
     "entries": 6467
   },
-  "apkid": null,
+  "apkid": {
+    "packer": [
+      "DexGuard ×1"
+    ],
+    "protector": [
+      "Xiaomi Security Open Service Client SDK ×1"
+    ],
+    "anti_vm": [
+      "Build.MANUFACTURER check ×18",
+      "SIM operator check ×10",
+      "Build.MODEL check ×9",
+      "Build.FINGERPRINT check ×8",
+      "Build.BOARD check ×7",
+      "possible Build.SERIAL check ×7",
+      "network operator name check ×7",
+      "Build.PRODUCT check ×5",
+      "ro.kernel.qemu check ×2",
+      "subscriber ID check ×2",
+      "network interface name check ×1",
+      "Build.HARDWARE check ×1",
+      "Build.TAGS check ×1",
+      "device ID check ×1",
+      "ro.product.device check ×1",
+      "emulator file check ×1"
+    ],
+    "compiler": [
+      "r8 ×21"
+    ]
+  },
   "flutter": {
     "flutter_assets": false,
     "libflutter_so": false,

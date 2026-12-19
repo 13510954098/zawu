@@ -4513,7 +4513,41 @@
     "cert_serial": "4D89A109",
     "entries": 10592
   },
-  "apkid": null,
+  "apkid": {
+    "obfuscator": [
+      "Obfuscator-LLVM version 9.x ×1"
+    ],
+    "anti_vm": [
+      "Build.MANUFACTURER check ×11",
+      "SIM operator check ×8",
+      "Build.MODEL check ×7",
+      "Build.PRODUCT check ×7",
+      "Build.BOARD check ×7",
+      "Build.FINGERPRINT check ×6",
+      "Build.TAGS check ×4",
+      "network operator name check ×4",
+      "subscriber ID check ×4",
+      "possible Build.SERIAL check ×4",
+      "emulator file check ×3",
+      "device ID check ×2",
+      "possible ro.secure check ×2",
+      "Build.HARDWARE check ×1",
+      "ro.product.device check ×1",
+      "ro.kernel.qemu check ×1"
+    ],
+    "anti_debug": [
+      "Debug.isDebuggerConnected() check ×2"
+    ],
+    "anti_hook": [
+      "syscalls ×6"
+    ],
+    "compiler": [
+      "r8 ×15",
+      "unknown (please file detection issue!) ×2",
+      "r8 without marker (suspicious) ×1",
+      "dx ×1"
+    ]
+  },
   "flutter": {
     "flutter_assets": false,
     "libflutter_so": false,

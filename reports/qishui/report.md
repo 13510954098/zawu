@@ -134,7 +134,10 @@
 - `appid`×711、`accesskey`×311、`app_id`×243、`secretkey`×202、`appkey`×79、`access_key`×78、`hmackey`×51、`aeskey`×23、`app_key`×20、`secret_key`×16、`appsecret`×9、`app-id`×5
 
 ## 加固指纹（apkid）
-- 无 apkid 结论（或未检出已知加固壳）
+- 加固壳（packer）: DexGuard ×1
+- 保护器/SDK 特征（protector）: Xiaomi Security Open Service Client SDK ×1
+- 反虚拟机（anti_vm）: Build.MANUFACTURER check ×18、SIM operator check ×10、Build.MODEL check ×9、Build.FINGERPRINT check ×8、Build.BOARD check ×7、possible Build.SERIAL check ×7、network operator name check ×7、Build.PRODUCT check ×5、ro.kernel.qemu check ×2、subscriber ID check ×2
+- 编译器（compiler）: r8 ×21
 
 ## 局限
 - 静态结论；运行期行为需设备或抓包证据。签名仅做 v2/v3 块与证书主体提取，未做密码学验签。
