@@ -48,3 +48,9 @@ logcat_lines=34161
 restarting adbd as root
 tar_bytes=1063424
 [07:27:38] datadir-done
+OK: killing emulator, bye bye
+OK
+api_flows=207
+flows_bytes=0
+pcap_bytes=75111985
+[07:27:57] parsed

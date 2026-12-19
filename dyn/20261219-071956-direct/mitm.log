@@ -1,0 +1,2879 @@
+/usr/lib/python3/dist-packages/mitmproxy/certs.py:103: CryptographyDeprecationWarning: Properties that return a naïve datetime object have been deprecated. Please switch to not_valid_after_utc.
+  return datetime.datetime.utcnow() > self._cert.not_valid_after
+Loading script /tmp/dump_flows.py
+Proxy server listening at *:8080
+127.0.0.1:38474: client connect
+127.0.0.1:38474: client disconnect
+127.0.0.1:35484: client connect
+127.0.0.1:35484: error establishing server connection: [Errno 111] Connect call failed ('127.0.0.53', 853)
+127.0.0.1:35484: CONNECT 127.0.0.53:853
+              << 502 Bad Gateway 85b
+127.0.0.1:35484: client disconnect
+127.0.0.1:35496: client connect
+127.0.0.1:35506: client connect
+127.0.0.1:35506: server connect 142.251.154.119:443
+127.0.0.1:35496: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35496: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35496: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35496: client disconnect
+127.0.0.1:35506: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35506: client disconnect
+127.0.0.1:35506: server disconnect 142.251.154.119:443
+127.0.0.1:35514: client connect
+127.0.0.1:35514: server connect www.google.com:80 (142.251.156.119:80)
+127.0.0.1:35514: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:35514: server disconnect www.google.com:80 (142.251.156.119:80)
+127.0.0.1:35514: client disconnect
+127.0.0.1:35524: client connect
+127.0.0.1:35540: client connect
+127.0.0.1:35552: client connect
+127.0.0.1:35552: server connect 142.251.152.119:443
+127.0.0.1:35540: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35540: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35540: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35540: client disconnect
+127.0.0.1:35552: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35552: client disconnect
+127.0.0.1:35552: server disconnect 142.251.152.119:443
+127.0.0.1:35568: client connect
+127.0.0.1:35568: server connect www.google.com:80 (142.251.154.119:80)
+127.0.0.1:35568: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:35568: server disconnect www.google.com:80 (142.251.154.119:80)
+127.0.0.1:35568: client disconnect
+127.0.0.1:35576: client connect
+127.0.0.1:35578: client connect
+127.0.0.1:35576: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35578: server connect 142.251.156.119:443
+127.0.0.1:35576: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35576: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35576: client disconnect
+127.0.0.1:35578: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35578: client disconnect
+127.0.0.1:35578: server disconnect 142.251.156.119:443
+127.0.0.1:35580: client connect
+127.0.0.1:35580: server connect play.googleapis.com:80 (172.217.116.4:80)
+127.0.0.1:35580: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35580: server disconnect play.googleapis.com:80 (172.217.116.4:80)
+127.0.0.1:35580: client disconnect
+127.0.0.1:35584: client connect
+127.0.0.1:35584: server connect 142.251.151.120:443
+127.0.0.1:35586: client connect
+127.0.0.1:35586: server connect 192.179.25.188:5228
+127.0.0.1:35586: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35586: client disconnect
+127.0.0.1:35586: server disconnect 192.179.25.188:5228
+127.0.0.1:35584: Client TLS handshake failed. The client does not trust the proxy's certificate for www.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35584: client disconnect
+127.0.0.1:35584: server disconnect 142.251.151.120:443
+127.0.0.1:35594: client connect
+127.0.0.1:35594: server connect 142.251.155.120:443
+127.0.0.1:35602: client connect
+127.0.0.1:35602: server connect 172.217.119.4:443
+127.0.0.1:35616: client connect
+127.0.0.1:35616: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35616: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:35616: client disconnect
+127.0.0.1:35594: Client TLS handshake failed. The client does not trust the proxy's certificate for www.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35594: client disconnect
+127.0.0.1:35594: server disconnect 142.251.155.120:443
+127.0.0.1:35602: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35602: client disconnect
+127.0.0.1:35602: server disconnect 172.217.119.4:443
+127.0.0.1:35618: client connect
+127.0.0.1:35618: server connect 142.251.157.120:443
+127.0.0.1:35632: client connect
+127.0.0.1:35632: server connect 172.217.114.4:443
+127.0.0.1:35640: client connect
+127.0.0.1:35640: server connect 173.194.45.188:5228
+127.0.0.1:35632: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35632: client disconnect
+127.0.0.1:35632: server disconnect 172.217.114.4:443
+127.0.0.1:35618: Client TLS handshake failed. The client does not trust the proxy's certificate for www.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35640: Client TLS handshake failed. The client does not trust the proxy's certificate for alt7-mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35618: client disconnect
+127.0.0.1:35640: client disconnect
+127.0.0.1:35618: server disconnect 142.251.157.120:443
+127.0.0.1:35640: server disconnect 173.194.45.188:5228
+127.0.0.1:35650: client connect
+127.0.0.1:35650: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35650: CONNECT 2607:f8b0:4004:c29::bc:5228
+              << 502 Bad Gateway 83b
+127.0.0.1:35650: client disconnect
+127.0.0.1:35666: client connect
+127.0.0.1:35670: client connect
+127.0.0.1:35666: server connect 142.251.152.119:443
+127.0.0.1:35670: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35670: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35670: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35670: client disconnect
+127.0.0.1:35666: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35666: client disconnect
+127.0.0.1:35666: server disconnect 142.251.152.119:443
+127.0.0.1:35674: client connect
+127.0.0.1:35674: server connect play.googleapis.com:80 (172.217.112.4:80)
+127.0.0.1:35674: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35674: server disconnect play.googleapis.com:80 (172.217.112.4:80)
+127.0.0.1:35674: client disconnect
+127.0.0.1:35682: client connect
+127.0.0.1:35682: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35682: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35682: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35682: client disconnect
+127.0.0.1:35686: client connect
+127.0.0.1:35686: server connect 142.251.151.119:443
+127.0.0.1:35686: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35686: client disconnect
+127.0.0.1:35686: server disconnect 142.251.151.119:443
+127.0.0.1:35696: client connect
+127.0.0.1:35696: server connect play.googleapis.com:80 (172.217.112.4:80)
+127.0.0.1:35696: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35696: server disconnect play.googleapis.com:80 (172.217.112.4:80)
+127.0.0.1:35696: client disconnect
+127.0.0.1:35708: client connect
+127.0.0.1:35708: server connect 172.217.119.4:443
+127.0.0.1:35708: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35708: client disconnect
+127.0.0.1:35708: server disconnect 172.217.119.4:443
+127.0.0.1:35716: client connect
+127.0.0.1:35716: server connect 172.217.114.4:443
+127.0.0.1:35716: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35716: client disconnect
+127.0.0.1:35716: server disconnect 172.217.114.4:443
+127.0.0.1:35722: client connect
+127.0.0.1:35722: server connect 172.217.117.4:443
+127.0.0.1:35728: client connect
+127.0.0.1:35728: server connect 172.217.117.4:443
+127.0.0.1:35738: client connect
+127.0.0.1:35738: server connect 142.251.156.11:443
+127.0.0.1:35722: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35728: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35722: client disconnect
+127.0.0.1:35728: client disconnect
+127.0.0.1:35722: server disconnect 172.217.117.4:443
+127.0.0.1:35728: server disconnect 172.217.117.4:443
+127.0.0.1:35738: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googletagmanager.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35738: client disconnect
+127.0.0.1:35738: server disconnect 142.251.156.11:443
+127.0.0.1:42348: client connect
+127.0.0.1:42348: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:42348: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:42348: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:42348: client disconnect
+127.0.0.1:42362: client connect
+127.0.0.1:42362: server connect 142.251.150.119:443
+127.0.0.1:42362: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42362: client disconnect
+127.0.0.1:42362: server disconnect 142.251.150.119:443
+127.0.0.1:42366: client connect
+127.0.0.1:42366: server connect www.google.com:80 (142.251.155.119:80)
+127.0.0.1:42366: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:42366: server disconnect www.google.com:80 (142.251.155.119:80)
+127.0.0.1:42366: client disconnect
+127.0.0.1:42372: client connect
+127.0.0.1:42372: server connect 142.251.152.4:443
+127.0.0.1:42380: client connect
+127.0.0.1:42380: server connect 172.217.117.4:443
+127.0.0.1:42372: Client TLS handshake failed. The client does not trust the proxy's certificate for www.youtube.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42372: client disconnect
+127.0.0.1:42372: server disconnect 142.251.152.4:443
+127.0.0.1:42380: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42380: client disconnect
+127.0.0.1:42380: server disconnect 172.217.117.4:443
+127.0.0.1:42384: client connect
+127.0.0.1:42384: server connect 142.251.210.98:443
+127.0.0.1:42386: client connect
+127.0.0.1:42386: server connect 172.217.119.4:443
+127.0.0.1:42386: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42384: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleadservices.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42386: client disconnect
+127.0.0.1:42384: client disconnect
+127.0.0.1:42386: server disconnect 172.217.119.4:443
+127.0.0.1:42384: server disconnect 142.251.210.98:443
+127.0.0.1:42392: client connect
+127.0.0.1:42392: server connect 172.217.114.4:443
+127.0.0.1:42392: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42392: client disconnect
+127.0.0.1:42392: server disconnect 172.217.114.4:443
+127.0.0.1:42394: client connect
+127.0.0.1:42394: server connect 142.251.210.99:443
+127.0.0.1:42404: client connect
+127.0.0.1:42406: client connect
+127.0.0.1:42414: client connect
+127.0.0.1:42404: server connect 142.251.153.119:443
+127.0.0.1:42406: server connect 142.251.153.119:443
+127.0.0.1:42414: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:42414: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:42414: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:42414: client disconnect
+127.0.0.1:42404: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42404: client disconnect
+127.0.0.1:42404: server disconnect 142.251.153.119:443
+127.0.0.1:42430: client connect
+127.0.0.1:42430: server connect www.google.com:80 (142.251.153.119:80)
+127.0.0.1:42430: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:42430: server disconnect www.google.com:80 (142.251.153.119:80)
+127.0.0.1:42430: client disconnect
+127.0.0.1:42394: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42394: client disconnect
+127.0.0.1:42394: server disconnect 142.251.210.99:443
+127.0.0.1:42406: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42406: client disconnect
+127.0.0.1:42406: server disconnect 142.251.153.119:443
+127.0.0.1:42446: client connect
+127.0.0.1:42446: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:42446: CONNECT 2607:f8b0:4009:81e::2003:443
+              << 502 Bad Gateway 84b
+127.0.0.1:42446: client disconnect
+127.0.0.1:42462: client connect
+127.0.0.1:42462: server connect 142.251.210.99:443
+127.0.0.1:42464: client connect
+127.0.0.1:42464: server connect 142.251.210.98:443
+127.0.0.1:42464: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleadservices.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42462: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42464: client disconnect
+127.0.0.1:42462: client disconnect
+127.0.0.1:42464: server disconnect 142.251.210.98:443
+127.0.0.1:42462: server disconnect 142.251.210.99:443
+127.0.0.1:42472: client connect
+127.0.0.1:42472: server connect 142.251.210.98:443
+127.0.0.1:42472: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleadservices.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42472: client disconnect
+127.0.0.1:42472: server disconnect 142.251.210.98:443
+127.0.0.1:42488: client connect
+127.0.0.1:42488: server connect 172.217.115.4:443
+127.0.0.1:42490: client connect
+127.0.0.1:42490: server connect ad.doubleclick.net:80 (142.251.41.70:80)
+127.0.0.1:42488: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42488: client disconnect
+127.0.0.1:42488: server disconnect 172.217.115.4:443
+127.0.0.1:42490: GET http://ad.doubleclick.net/ddm/activity/src=2542116;type…
+              << 302 Found 0b
+127.0.0.1:42496: client connect
+127.0.0.1:42496: server connect 142.251.153.119:443
+127.0.0.1:42512: client connect
+127.0.0.1:42512: server connect 142.251.153.119:443
+127.0.0.1:42512: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42512: client disconnect
+127.0.0.1:42512: server disconnect 142.251.153.119:443
+127.0.0.1:42496: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42496: client disconnect
+127.0.0.1:42496: server disconnect 142.251.153.119:443
+127.0.0.1:42518: client connect
+127.0.0.1:42518: server connect 172.217.119.4:443
+127.0.0.1:42520: client connect
+127.0.0.1:42520: server connect 172.217.115.4:443
+127.0.0.1:42524: client connect
+127.0.0.1:42536: client connect
+127.0.0.1:42524: server connect 142.251.210.99:443
+127.0.0.1:42536: server connect 172.217.116.4:443
+127.0.0.1:42536: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42536: client disconnect
+127.0.0.1:42536: server disconnect 172.217.116.4:443
+127.0.0.1:42524: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42524: client disconnect
+127.0.0.1:42524: server disconnect 142.251.210.99:443
+127.0.0.1:42520: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42520: client disconnect
+127.0.0.1:42520: server disconnect 172.217.115.4:443
+127.0.0.1:42518: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42518: client disconnect
+127.0.0.1:42518: server disconnect 172.217.119.4:443
+127.0.0.1:42542: client connect
+127.0.0.1:42552: client connect
+127.0.0.1:42562: client connect
+127.0.0.1:42542: server connect 172.217.115.4:443
+127.0.0.1:42576: client connect
+127.0.0.1:42552: server connect 172.217.119.4:443
+127.0.0.1:42576: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:42576: CONNECT 2001:4860:482a:7700:::443
+              << 502 Bad Gateway 81b
+127.0.0.1:42576: client disconnect
+127.0.0.1:42562: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:42562: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:42562: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:42562: client disconnect
+127.0.0.1:42542: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42542: client disconnect
+127.0.0.1:42542: server disconnect 172.217.115.4:443
+127.0.0.1:42580: client connect
+127.0.0.1:42552: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42552: client disconnect
+127.0.0.1:42552: server disconnect 172.217.119.4:443
+127.0.0.1:42580: server connect 142.251.150.119:443
+127.0.0.1:42592: client connect
+127.0.0.1:42592: server connect 142.251.153.119:443
+127.0.0.1:42596: client connect
+127.0.0.1:42596: server connect 142.251.153.119:443
+127.0.0.1:42606: client connect
+127.0.0.1:42606: server connect 142.251.210.99:443
+127.0.0.1:42608: client connect
+127.0.0.1:42608: server connect 172.217.115.4:443
+127.0.0.1:42616: client connect
+127.0.0.1:42616: server connect 172.217.117.4:443
+127.0.0.1:42620: client connect
+127.0.0.1:42620: server connect 192.179.25.188:5228
+127.0.0.1:42620: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42596: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42616: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42608: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42606: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42592: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42620: client disconnect
+127.0.0.1:42596: client disconnect
+127.0.0.1:42580: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42616: client disconnect
+127.0.0.1:42608: client disconnect
+127.0.0.1:42606: client disconnect
+127.0.0.1:42592: client disconnect
+127.0.0.1:42624: client connect
+127.0.0.1:42620: server disconnect 192.179.25.188:5228
+127.0.0.1:42596: server disconnect 142.251.153.119:443
+127.0.0.1:42580: client disconnect
+127.0.0.1:42616: server disconnect 172.217.117.4:443
+127.0.0.1:42608: server disconnect 172.217.115.4:443
+127.0.0.1:42606: server disconnect 142.251.210.99:443
+127.0.0.1:42592: server disconnect 142.251.153.119:443
+127.0.0.1:42624: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:42624: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:42580: server disconnect 142.251.150.119:443
+127.0.0.1:42624: client disconnect
+127.0.0.1:42638: client connect
+127.0.0.1:42638: server connect play.googleapis.com:80 (172.217.116.4:80)
+127.0.0.1:42638: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:42638: server disconnect play.googleapis.com:80 (172.217.116.4:80)
+127.0.0.1:42638: client disconnect
+127.0.0.1:42652: client connect
+127.0.0.1:42652: server connect 192.179.25.188:5228
+127.0.0.1:42652: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42652: client disconnect
+127.0.0.1:42652: server disconnect 192.179.25.188:5228
+127.0.0.1:42662: client connect
+127.0.0.1:42662: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:42662: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:42662: client disconnect
+127.0.0.1:42678: client connect
+127.0.0.1:42678: server connect 172.217.114.4:443
+127.0.0.1:42678: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42692: client connect
+127.0.0.1:42678: client disconnect
+127.0.0.1:42678: server disconnect 172.217.114.4:443
+127.0.0.1:42702: client connect
+127.0.0.1:42692: server connect 172.217.119.4:443
+127.0.0.1:42702: server connect 172.217.114.4:443
+127.0.0.1:42702: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42702: client disconnect
+127.0.0.1:42702: server disconnect 172.217.114.4:443
+127.0.0.1:42692: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42692: client disconnect
+127.0.0.1:42692: server disconnect 172.217.119.4:443
+127.0.0.1:42712: client connect
+127.0.0.1:42712: server connect 172.217.114.4:443
+127.0.0.1:42720: client connect
+127.0.0.1:42720: server connect 142.251.210.99:443
+127.0.0.1:42722: client connect
+127.0.0.1:42722: server connect 172.217.114.4:443
+127.0.0.1:42728: client connect
+127.0.0.1:42728: server connect 172.217.116.4:443
+127.0.0.1:42490: client disconnect
+127.0.0.1:42490: server disconnect ad.doubleclick.net:80 (142.251.41.70:80)
+127.0.0.1:42722: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42722: client disconnect
+127.0.0.1:42722: server disconnect 172.217.114.4:443
+127.0.0.1:42736: client connect
+127.0.0.1:42736: server connect 172.217.116.4:443
+127.0.0.1:42736: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42736: client disconnect
+127.0.0.1:42736: server disconnect 172.217.116.4:443
+127.0.0.1:42742: client connect
+127.0.0.1:42742: server connect 172.217.115.4:443
+127.0.0.1:42748: client connect
+127.0.0.1:42748: server connect 172.217.116.4:443
+127.0.0.1:42720: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42720: client disconnect
+127.0.0.1:42720: server disconnect 142.251.210.99:443
+127.0.0.1:42748: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42742: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42748: client disconnect
+127.0.0.1:42748: server disconnect 172.217.116.4:443
+127.0.0.1:42742: client disconnect
+127.0.0.1:42742: server disconnect 172.217.115.4:443
+127.0.0.1:42712: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42712: client disconnect
+127.0.0.1:42712: server disconnect 172.217.114.4:443
+127.0.0.1:42760: client connect
+127.0.0.1:42760: server connect 172.217.117.4:443
+127.0.0.1:42766: client connect
+127.0.0.1:42766: server connect 172.217.119.4:443
+127.0.0.1:42766: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42760: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42766: client disconnect
+127.0.0.1:42760: client disconnect
+127.0.0.1:42766: server disconnect 172.217.119.4:443
+127.0.0.1:42760: server disconnect 172.217.117.4:443
+127.0.0.1:42772: client connect
+127.0.0.1:42772: server connect 172.217.112.4:443
+127.0.0.1:42782: client connect
+127.0.0.1:42782: server connect 172.217.119.4:443
+127.0.0.1:42772: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42782: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42772: client disconnect
+127.0.0.1:42782: client disconnect
+127.0.0.1:42772: server disconnect 172.217.112.4:443
+127.0.0.1:42782: server disconnect 172.217.119.4:443
+127.0.0.1:42786: client connect
+127.0.0.1:42786: server connect 172.217.118.4:443
+127.0.0.1:42802: client connect
+127.0.0.1:42802: server connect 172.217.114.4:443
+127.0.0.1:39926: client connect
+127.0.0.1:39926: server connect 172.217.117.4:443
+127.0.0.1:39936: client connect
+127.0.0.1:39936: server connect 172.217.119.4:443
+127.0.0.1:39926: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:39926: client disconnect
+127.0.0.1:39926: server disconnect 172.217.117.4:443
+127.0.0.1:42802: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:39936: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42786: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:39942: client connect
+127.0.0.1:42802: client disconnect
+127.0.0.1:39936: client disconnect
+127.0.0.1:42786: client disconnect
+127.0.0.1:42802: server disconnect 172.217.114.4:443
+127.0.0.1:39936: server disconnect 172.217.119.4:443
+127.0.0.1:42786: server disconnect 172.217.118.4:443
+127.0.0.1:39950: client connect
+127.0.0.1:39954: client connect
+127.0.0.1:39942: server connect 172.217.116.4:443
+127.0.0.1:39954: server connect 172.217.119.4:443
+127.0.0.1:39950: server connect 172.217.113.4:443
+127.0.0.1:39962: client connect
+127.0.0.1:39962: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:39962: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:39962: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:39962: client disconnect
+127.0.0.1:39954: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:39954: client disconnect
+127.0.0.1:39954: server disconnect 172.217.119.4:443
+127.0.0.1:39950: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:39950: client disconnect
+127.0.0.1:39950: server disconnect 172.217.113.4:443
+127.0.0.1:39942: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:39942: client disconnect
+127.0.0.1:39942: server disconnect 172.217.116.4:443
+127.0.0.1:39968: client connect
+127.0.0.1:39978: client connect
+127.0.0.1:39968: server connect 142.251.150.119:443
+127.0.0.1:39978: server connect 172.217.115.4:443
+127.0.0.1:39968: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:39968: client disconnect
+127.0.0.1:39968: server disconnect 142.251.150.119:443
+127.0.0.1:39978: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:39978: client disconnect
+127.0.0.1:39978: server disconnect 172.217.115.4:443
+127.0.0.1:39992: client connect
+127.0.0.1:39996: client connect
+127.0.0.1:39992: server connect 172.217.118.4:443
+127.0.0.1:39996: server connect play.googleapis.com:80 (172.217.113.4:80)
+127.0.0.1:39996: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:39996: server disconnect play.googleapis.com:80 (172.217.113.4:80)
+127.0.0.1:39996: client disconnect
+127.0.0.1:40008: client connect
+127.0.0.1:40008: server connect 142.251.156.11:443
+127.0.0.1:40008: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googletagmanager.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:39992: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40008: client disconnect
+127.0.0.1:39992: client disconnect
+127.0.0.1:40008: server disconnect 142.251.156.11:443
+127.0.0.1:39992: server disconnect 172.217.118.4:443
+127.0.0.1:40014: client connect
+127.0.0.1:40014: server connect 172.217.113.4:443
+127.0.0.1:40024: client connect
+127.0.0.1:40024: server connect 142.251.210.98:443
+127.0.0.1:40024: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleadservices.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40024: client disconnect
+127.0.0.1:40024: server disconnect 142.251.210.98:443
+127.0.0.1:40014: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40014: client disconnect
+127.0.0.1:40036: client connect
+127.0.0.1:40050: client connect
+127.0.0.1:40014: server disconnect 172.217.113.4:443
+127.0.0.1:40036: server connect 172.217.112.4:443
+127.0.0.1:40050: server connect 142.251.210.98:443
+127.0.0.1:40054: client connect
+127.0.0.1:40054: server connect 172.217.119.4:443
+127.0.0.1:40068: client connect
+127.0.0.1:40068: server connect 172.217.115.4:443
+127.0.0.1:40050: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleadservices.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40050: client disconnect
+127.0.0.1:40050: server disconnect 142.251.210.98:443
+127.0.0.1:40036: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40036: client disconnect
+127.0.0.1:40078: client connect
+127.0.0.1:40036: server disconnect 172.217.112.4:443
+127.0.0.1:40078: server connect 172.217.119.4:443
+127.0.0.1:40080: client connect
+127.0.0.1:40080: server connect ad.doubleclick.net:80 (142.251.41.70:80)
+127.0.0.1:40054: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40054: client disconnect
+127.0.0.1:40080: GET http://ad.doubleclick.net/ddm/activity/src=2542116;type…
+              << 302 Found 0b
+127.0.0.1:40054: server disconnect 172.217.119.4:443
+127.0.0.1:40078: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40078: client disconnect
+127.0.0.1:40096: client connect
+127.0.0.1:40078: server disconnect 172.217.119.4:443
+127.0.0.1:40068: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40068: client disconnect
+127.0.0.1:40068: server disconnect 172.217.115.4:443
+127.0.0.1:40096: server connect 172.217.116.4:443
+127.0.0.1:40102: client connect
+127.0.0.1:40102: server connect 172.217.114.4:443
+127.0.0.1:40080: GET http://ad.doubleclick.net/ddm/activity/src=2542116;type…
+              << 302 Found 0b
+127.0.0.1:40102: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40102: client disconnect
+127.0.0.1:40102: server disconnect 172.217.114.4:443
+127.0.0.1:40096: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40114: client connect
+127.0.0.1:40120: client connect
+127.0.0.1:40096: client disconnect
+127.0.0.1:40096: server disconnect 172.217.116.4:443
+127.0.0.1:40114: server connect 172.217.116.4:443
+127.0.0.1:40120: server connect 172.217.115.4:443
+127.0.0.1:40080: GET http://ad.doubleclick.net/ddm/activity/src=2542116;type…
+              << 302 Found 0b
+127.0.0.1:40120: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40120: client disconnect
+127.0.0.1:40120: server disconnect 172.217.115.4:443
+127.0.0.1:40114: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40114: client disconnect
+127.0.0.1:40130: client connect
+127.0.0.1:40114: server disconnect 172.217.116.4:443
+127.0.0.1:40140: client connect
+127.0.0.1:40130: server connect 172.217.117.4:443
+127.0.0.1:40140: server connect 172.217.115.4:443
+127.0.0.1:40080: GET http://ad.doubleclick.net/ddm/activity/src=2542116;type…
+              << 302 Found 0b
+127.0.0.1:40140: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40130: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40140: client disconnect
+127.0.0.1:40130: client disconnect
+127.0.0.1:40144: client connect
+127.0.0.1:40140: server disconnect 172.217.115.4:443
+127.0.0.1:40130: server disconnect 172.217.117.4:443
+127.0.0.1:40144: server connect 172.217.114.4:443
+127.0.0.1:40158: client connect
+127.0.0.1:40158: server connect 172.217.119.4:443
+127.0.0.1:40158: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40158: client disconnect
+127.0.0.1:40158: server disconnect 172.217.119.4:443
+127.0.0.1:40144: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40144: client disconnect
+127.0.0.1:40174: client connect
+127.0.0.1:40144: server disconnect 172.217.114.4:443
+127.0.0.1:40174: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40174: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40180: client connect
+127.0.0.1:40174: client disconnect
+127.0.0.1:40180: server connect 172.217.114.4:443
+127.0.0.1:40188: client connect
+127.0.0.1:40192: client connect
+127.0.0.1:40188: server connect 172.217.117.4:443
+127.0.0.1:40192: server connect 172.217.117.4:443
+127.0.0.1:40194: client connect
+127.0.0.1:40194: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40194: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40194: client disconnect
+127.0.0.1:40210: client connect
+127.0.0.1:40210: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40210: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40210: client disconnect
+127.0.0.1:40220: client connect
+127.0.0.1:40220: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40220: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40180: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40180: client disconnect
+127.0.0.1:40220: client disconnect
+127.0.0.1:40236: client connect
+127.0.0.1:40180: server disconnect 172.217.114.4:443
+127.0.0.1:40236: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40236: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40236: client disconnect
+127.0.0.1:40244: client connect
+127.0.0.1:40244: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40244: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40244: client disconnect
+127.0.0.1:40260: client connect
+127.0.0.1:40260: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40260: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40260: client disconnect
+127.0.0.1:40188: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40188: client disconnect
+127.0.0.1:40188: server disconnect 172.217.117.4:443
+127.0.0.1:40192: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40192: client disconnect
+127.0.0.1:40192: server disconnect 172.217.117.4:443
+127.0.0.1:40266: client connect
+127.0.0.1:40266: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40266: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40266: client disconnect
+127.0.0.1:40282: client connect
+127.0.0.1:40282: server connect 172.217.118.4:443
+127.0.0.1:40298: client connect
+127.0.0.1:40298: server connect 142.251.152.4:443
+127.0.0.1:40282: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40282: client disconnect
+127.0.0.1:40282: server disconnect 172.217.118.4:443
+127.0.0.1:40308: client connect
+127.0.0.1:40308: server connect 172.217.113.4:443
+127.0.0.1:40298: Client TLS handshake failed. The client does not trust the proxy's certificate for www.youtube.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40298: client disconnect
+127.0.0.1:40298: server disconnect 142.251.152.4:443
+127.0.0.1:40308: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40308: client disconnect
+127.0.0.1:40308: server disconnect 172.217.113.4:443
+127.0.0.1:40312: client connect
+127.0.0.1:40312: server connect 172.217.112.4:443
+127.0.0.1:40326: client connect
+127.0.0.1:40326: server connect 142.251.210.98:443
+127.0.0.1:40328: client connect
+127.0.0.1:40328: server connect 172.217.114.4:443
+127.0.0.1:40328: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40326: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleadservices.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40328: client disconnect
+127.0.0.1:40326: client disconnect
+127.0.0.1:40328: server disconnect 172.217.114.4:443
+127.0.0.1:40326: server disconnect 142.251.210.98:443
+127.0.0.1:40312: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40342: client connect
+127.0.0.1:40356: client connect
+127.0.0.1:40312: client disconnect
+127.0.0.1:40312: server disconnect 172.217.112.4:443
+127.0.0.1:40342: server connect 172.217.119.4:443
+127.0.0.1:40356: server connect 172.217.116.4:443
+127.0.0.1:40356: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40342: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40356: client disconnect
+127.0.0.1:40342: client disconnect
+127.0.0.1:40364: client connect
+127.0.0.1:40356: server disconnect 172.217.116.4:443
+127.0.0.1:40342: server disconnect 172.217.119.4:443
+127.0.0.1:40364: server connect 172.217.116.4:443
+127.0.0.1:42728: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:42728: client disconnect
+127.0.0.1:42728: server disconnect 172.217.116.4:443
+127.0.0.1:40364: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40364: client disconnect
+127.0.0.1:40364: server disconnect 172.217.116.4:443
+127.0.0.1:40368: client connect
+127.0.0.1:40368: server connect 172.217.115.4:443
+127.0.0.1:40382: client connect
+127.0.0.1:40382: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:40382: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:40382: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:40382: client disconnect
+127.0.0.1:40398: client connect
+127.0.0.1:40408: client connect
+127.0.0.1:40408: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40408: CONNECT 2001:4860:4827:7700:::443
+              << 502 Bad Gateway 81b
+127.0.0.1:40368: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40368: client disconnect
+127.0.0.1:40414: client connect
+127.0.0.1:40408: client disconnect
+127.0.0.1:40398: server connect 172.217.113.4:443
+127.0.0.1:40368: server disconnect 172.217.115.4:443
+127.0.0.1:40422: client connect
+127.0.0.1:40414: server connect 172.217.117.4:443
+127.0.0.1:40422: server connect 142.251.152.119:443
+127.0.0.1:40432: client connect
+127.0.0.1:40432: server connect 172.217.116.4:443
+127.0.0.1:40434: client connect
+127.0.0.1:40434: server connect 172.217.115.4:443
+127.0.0.1:40450: client connect
+127.0.0.1:40450: server connect 172.217.119.4:443
+127.0.0.1:40080: client disconnect
+127.0.0.1:40080: server disconnect ad.doubleclick.net:80 (142.251.41.70:80)
+127.0.0.1:40450: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40450: client disconnect
+127.0.0.1:40422: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40414: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40398: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40450: server disconnect 172.217.119.4:443
+127.0.0.1:40422: client disconnect
+127.0.0.1:40414: client disconnect
+127.0.0.1:40398: client disconnect
+127.0.0.1:40422: server disconnect 142.251.152.119:443
+127.0.0.1:40414: server disconnect 172.217.117.4:443
+127.0.0.1:40462: client connect
+127.0.0.1:40468: client connect
+127.0.0.1:40398: server disconnect 172.217.113.4:443
+127.0.0.1:40434: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40462: server connect 172.217.114.4:443
+127.0.0.1:40434: client disconnect
+127.0.0.1:40434: server disconnect 172.217.115.4:443
+127.0.0.1:40468: server connect 172.217.114.4:443
+127.0.0.1:40474: client connect
+127.0.0.1:40432: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40432: client disconnect
+127.0.0.1:40432: server disconnect 172.217.116.4:443
+127.0.0.1:40474: server connect play.googleapis.com:80 (172.217.114.4:80)
+127.0.0.1:40462: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40462: client disconnect
+127.0.0.1:40474: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:40474: server disconnect play.googleapis.com:80 (172.217.114.4:80)
+127.0.0.1:40462: server disconnect 172.217.114.4:443
+127.0.0.1:40474: client disconnect
+127.0.0.1:40488: client connect
+127.0.0.1:40468: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40468: client disconnect
+127.0.0.1:40468: server disconnect 172.217.114.4:443
+127.0.0.1:40498: client connect
+127.0.0.1:40498: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40498: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40488: server connect 172.217.116.4:443
+127.0.0.1:40498: client disconnect
+127.0.0.1:40508: client connect
+127.0.0.1:40508: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40508: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40508: client disconnect
+127.0.0.1:40524: client connect
+127.0.0.1:40524: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40524: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40524: client disconnect
+127.0.0.1:40534: client connect
+127.0.0.1:40534: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40534: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40534: client disconnect
+127.0.0.1:40540: client connect
+127.0.0.1:40540: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40540: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40488: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40540: client disconnect
+127.0.0.1:40488: client disconnect
+127.0.0.1:40488: server disconnect 172.217.116.4:443
+127.0.0.1:40556: client connect
+127.0.0.1:40558: client connect
+127.0.0.1:40558: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40558: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40556: server connect 172.217.115.4:443
+127.0.0.1:40558: client disconnect
+127.0.0.1:40566: client connect
+127.0.0.1:40566: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40566: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40566: client disconnect
+127.0.0.1:40574: client connect
+127.0.0.1:40574: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40574: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40574: client disconnect
+127.0.0.1:40590: client connect
+127.0.0.1:40590: server connect 172.217.118.4:443
+127.0.0.1:40556: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40556: client disconnect
+127.0.0.1:40556: server disconnect 172.217.115.4:443
+127.0.0.1:40590: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40590: client disconnect
+127.0.0.1:40590: server disconnect 172.217.118.4:443
+127.0.0.1:40592: client connect
+127.0.0.1:40592: server connect 172.217.113.4:443
+127.0.0.1:40594: client connect
+127.0.0.1:40594: server connect 172.217.117.4:443
+127.0.0.1:40596: client connect
+127.0.0.1:40596: server connect 172.217.112.4:443
+127.0.0.1:40596: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40596: client disconnect
+127.0.0.1:40596: server disconnect 172.217.112.4:443
+127.0.0.1:40592: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40592: client disconnect
+127.0.0.1:40592: server disconnect 172.217.113.4:443
+127.0.0.1:40594: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40594: client disconnect
+127.0.0.1:40602: client connect
+127.0.0.1:40594: server disconnect 172.217.117.4:443
+127.0.0.1:40606: client connect
+127.0.0.1:40602: server connect 172.217.112.4:443
+127.0.0.1:40606: server connect 172.217.119.4:443
+127.0.0.1:40602: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40618: client connect
+127.0.0.1:40602: client disconnect
+127.0.0.1:40632: client connect
+127.0.0.1:40602: server disconnect 172.217.112.4:443
+127.0.0.1:40606: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40606: client disconnect
+127.0.0.1:40618: server connect 172.217.119.4:443
+127.0.0.1:40606: server disconnect 172.217.119.4:443
+127.0.0.1:40632: server connect 172.217.115.4:443
+127.0.0.1:40636: client connect
+127.0.0.1:40636: server connect 172.217.118.4:443
+127.0.0.1:40644: client connect
+127.0.0.1:40644: server connect 142.251.210.99:443
+127.0.0.1:40632: Client TLS handshake failed. The client does not trust the proxy's certificate for android.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40632: client disconnect
+127.0.0.1:40636: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40632: server disconnect 172.217.115.4:443
+127.0.0.1:40636: client disconnect
+127.0.0.1:40636: server disconnect 172.217.118.4:443
+127.0.0.1:40618: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40618: client disconnect
+127.0.0.1:40646: client connect
+127.0.0.1:40618: server disconnect 172.217.119.4:443
+127.0.0.1:40654: client connect
+127.0.0.1:40646: server connect 172.217.116.4:443
+127.0.0.1:40654: server connect 172.217.115.4:443
+127.0.0.1:40644: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40656: client connect
+127.0.0.1:40644: client disconnect
+127.0.0.1:40644: server disconnect 142.251.210.99:443
+127.0.0.1:40656: server connect 172.217.117.4:443
+127.0.0.1:40646: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40672: client connect
+127.0.0.1:40646: client disconnect
+127.0.0.1:40646: server disconnect 172.217.116.4:443
+127.0.0.1:40654: Client TLS handshake failed. The client does not trust the proxy's certificate for android.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40654: client disconnect
+127.0.0.1:40672: server connect 172.217.115.4:443
+127.0.0.1:40654: server disconnect 172.217.115.4:443
+127.0.0.1:40656: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40656: client disconnect
+127.0.0.1:40656: server disconnect 172.217.117.4:443
+127.0.0.1:40672: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40672: client disconnect
+127.0.0.1:40672: server disconnect 172.217.115.4:443
+127.0.0.1:40684: client connect
+127.0.0.1:40690: client connect
+127.0.0.1:40684: server connect 172.217.117.4:443
+127.0.0.1:40690: server connect 142.251.32.14:443
+127.0.0.1:40694: client connect
+127.0.0.1:40694: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40694: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40694: client disconnect
+127.0.0.1:40684: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40684: client disconnect
+127.0.0.1:40684: server disconnect 172.217.117.4:443
+127.0.0.1:40690: Client TLS handshake failed. The client does not trust the proxy's certificate for app-measurement.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40690: client disconnect
+127.0.0.1:40702: client connect
+127.0.0.1:40714: client connect
+127.0.0.1:40690: server disconnect 142.251.32.14:443
+127.0.0.1:40714: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40714: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40714: client disconnect
+127.0.0.1:40702: server connect 172.217.114.4:443
+127.0.0.1:40720: client connect
+127.0.0.1:40720: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40720: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40720: client disconnect
+127.0.0.1:40734: client connect
+127.0.0.1:40734: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40734: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40734: client disconnect
+127.0.0.1:40748: client connect
+127.0.0.1:40748: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40748: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40748: client disconnect
+127.0.0.1:40764: client connect
+127.0.0.1:40764: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40764: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40702: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40764: client disconnect
+127.0.0.1:40702: client disconnect
+127.0.0.1:40702: server disconnect 172.217.114.4:443
+127.0.0.1:40766: client connect
+127.0.0.1:40766: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40766: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40768: client connect
+127.0.0.1:40768: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40768: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40766: client disconnect
+127.0.0.1:40782: client connect
+127.0.0.1:40768: client disconnect
+127.0.0.1:40782: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40782: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40788: client connect
+127.0.0.1:40788: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40788: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40782: client disconnect
+127.0.0.1:40790: client connect
+127.0.0.1:40788: client disconnect
+127.0.0.1:40790: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40790: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40792: client connect
+127.0.0.1:40790: client disconnect
+127.0.0.1:40808: client connect
+127.0.0.1:40808: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40808: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40792: server connect 172.217.115.4:443
+127.0.0.1:40808: client disconnect
+127.0.0.1:40814: client connect
+127.0.0.1:40814: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40814: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40814: client disconnect
+127.0.0.1:40830: client connect
+127.0.0.1:40830: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40830: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40830: client disconnect
+127.0.0.1:40844: client connect
+127.0.0.1:40844: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40844: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40844: client disconnect
+127.0.0.1:40848: client connect
+127.0.0.1:40848: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40848: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:40792: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40792: client disconnect
+127.0.0.1:40848: client disconnect
+127.0.0.1:40792: server disconnect 172.217.115.4:443
+127.0.0.1:40852: client connect
+127.0.0.1:40858: client connect
+127.0.0.1:40852: server connect 172.217.113.4:443
+127.0.0.1:40858: server connect 172.217.115.4:443
+127.0.0.1:40858: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40858: client disconnect
+127.0.0.1:40858: server disconnect 172.217.115.4:443
+127.0.0.1:40852: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40852: client disconnect
+127.0.0.1:40852: server disconnect 172.217.113.4:443
+127.0.0.1:40872: client connect
+127.0.0.1:40872: server connect 172.217.116.4:443
+127.0.0.1:40872: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40872: client disconnect
+127.0.0.1:40872: server disconnect 172.217.116.4:443
+127.0.0.1:40888: client connect
+127.0.0.1:40898: client connect
+127.0.0.1:40888: server connect 172.217.115.4:443
+127.0.0.1:40898: server connect 172.217.115.4:443
+127.0.0.1:40904: client connect
+127.0.0.1:40904: server connect 172.217.115.4:443
+127.0.0.1:40904: Client TLS handshake failed. The client does not trust the proxy's certificate for android.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40898: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40904: client disconnect
+127.0.0.1:40898: client disconnect
+127.0.0.1:40904: server disconnect 172.217.115.4:443
+127.0.0.1:40898: server disconnect 172.217.115.4:443
+127.0.0.1:40888: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40888: client disconnect
+127.0.0.1:40888: server disconnect 172.217.115.4:443
+127.0.0.1:40908: client connect
+127.0.0.1:40908: server connect 172.217.112.4:443
+127.0.0.1:40916: client connect
+127.0.0.1:40916: server connect 172.217.115.4:443
+127.0.0.1:40932: client connect
+127.0.0.1:40932: server connect 172.217.118.4:443
+127.0.0.1:40916: Client TLS handshake failed. The client does not trust the proxy's certificate for android.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40932: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40916: client disconnect
+127.0.0.1:40932: client disconnect
+127.0.0.1:40916: server disconnect 172.217.115.4:443
+127.0.0.1:40932: server disconnect 172.217.118.4:443
+127.0.0.1:40908: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40938: client connect
+127.0.0.1:40908: client disconnect
+127.0.0.1:40908: server disconnect 172.217.112.4:443
+127.0.0.1:40938: server connect 172.217.113.4:443
+127.0.0.1:40952: client connect
+127.0.0.1:40952: server connect 172.217.115.4:443
+127.0.0.1:40962: client connect
+127.0.0.1:40972: client connect
+127.0.0.1:40962: server connect 142.251.153.119:443
+127.0.0.1:40972: server connect 142.251.153.119:443
+127.0.0.1:40938: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40938: client disconnect
+127.0.0.1:40938: server disconnect 172.217.113.4:443
+127.0.0.1:40972: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40962: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40952: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40980: client connect
+127.0.0.1:40972: client disconnect
+127.0.0.1:40962: client disconnect
+127.0.0.1:40952: client disconnect
+127.0.0.1:40972: server disconnect 142.251.153.119:443
+127.0.0.1:40962: server disconnect 142.251.153.119:443
+127.0.0.1:40952: server disconnect 172.217.115.4:443
+127.0.0.1:40980: server connect 172.217.112.4:443
+127.0.0.1:40980: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40980: client disconnect
+127.0.0.1:40980: server disconnect 172.217.112.4:443
+127.0.0.1:40994: client connect
+127.0.0.1:40994: server connect 172.217.119.4:443
+127.0.0.1:40996: client connect
+127.0.0.1:40996: server connect 172.217.118.4:443
+127.0.0.1:41010: client connect
+127.0.0.1:41010: server connect 172.217.117.4:443
+127.0.0.1:41010: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41010: client disconnect
+127.0.0.1:40996: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40994: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41016: client connect
+127.0.0.1:41010: server disconnect 172.217.117.4:443
+127.0.0.1:40996: client disconnect
+127.0.0.1:40994: client disconnect
+127.0.0.1:40996: server disconnect 172.217.118.4:443
+127.0.0.1:40994: server disconnect 172.217.119.4:443
+127.0.0.1:41016: server connect 172.217.116.4:443
+127.0.0.1:41022: client connect
+127.0.0.1:41022: server connect 142.251.153.119:443
+127.0.0.1:41030: client connect
+127.0.0.1:41030: server connect 172.217.112.4:443
+127.0.0.1:41040: client connect
+127.0.0.1:41040: server connect 142.251.153.119:443
+127.0.0.1:41056: client connect
+127.0.0.1:41056: server connect 172.217.117.4:443
+127.0.0.1:41068: client connect
+127.0.0.1:41068: server connect 172.217.115.4:443
+127.0.0.1:41040: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41068: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41022: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41040: client disconnect
+127.0.0.1:41068: client disconnect
+127.0.0.1:41022: client disconnect
+127.0.0.1:41016: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41056: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41030: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41040: server disconnect 142.251.153.119:443
+127.0.0.1:41068: server disconnect 172.217.115.4:443
+127.0.0.1:41084: client connect
+127.0.0.1:41022: server disconnect 142.251.153.119:443
+127.0.0.1:41016: client disconnect
+127.0.0.1:41056: client disconnect
+127.0.0.1:41030: client disconnect
+127.0.0.1:41016: server disconnect 172.217.116.4:443
+127.0.0.1:41056: server disconnect 172.217.117.4:443
+127.0.0.1:41030: server disconnect 172.217.112.4:443
+127.0.0.1:41084: server connect 172.217.115.4:443
+127.0.0.1:41090: client connect
+127.0.0.1:41090: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41090: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41090: client disconnect
+127.0.0.1:41084: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41084: client disconnect
+127.0.0.1:41084: server disconnect 172.217.115.4:443
+127.0.0.1:41098: client connect
+127.0.0.1:41098: server connect 172.217.117.4:443
+127.0.0.1:41108: client connect
+127.0.0.1:41108: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41108: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41108: client disconnect
+127.0.0.1:41098: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41098: client disconnect
+127.0.0.1:41098: server disconnect 172.217.117.4:443
+127.0.0.1:41124: client connect
+127.0.0.1:41124: server connect 172.217.114.4:443
+127.0.0.1:41132: client connect
+127.0.0.1:41132: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41132: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41132: client disconnect
+127.0.0.1:41124: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41124: client disconnect
+127.0.0.1:41124: server disconnect 172.217.114.4:443
+127.0.0.1:41136: client connect
+127.0.0.1:41136: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41136: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41136: client disconnect
+127.0.0.1:41150: client connect
+127.0.0.1:41150: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41150: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41150: client disconnect
+127.0.0.1:41156: client connect
+127.0.0.1:41156: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41156: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41156: client disconnect
+127.0.0.1:41158: client connect
+127.0.0.1:41158: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41158: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41158: client disconnect
+127.0.0.1:41168: client connect
+127.0.0.1:41168: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41168: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41168: client disconnect
+127.0.0.1:41178: client connect
+127.0.0.1:41178: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41178: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41178: client disconnect
+127.0.0.1:41186: client connect
+127.0.0.1:41186: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41186: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41186: client disconnect
+127.0.0.1:41190: client connect
+127.0.0.1:41190: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41190: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41190: client disconnect
+127.0.0.1:41204: client connect
+127.0.0.1:41204: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41204: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41204: client disconnect
+127.0.0.1:41220: client connect
+127.0.0.1:41220: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41220: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41220: client disconnect
+127.0.0.1:41226: client connect
+127.0.0.1:41226: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41226: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41226: client disconnect
+127.0.0.1:41238: client connect
+127.0.0.1:41238: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41238: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41238: client disconnect
+127.0.0.1:41252: client connect
+127.0.0.1:41252: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:41252: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:41252: client disconnect
+127.0.0.1:41262: client connect
+127.0.0.1:41262: server connect 172.217.115.4:443
+127.0.0.1:41262: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41262: client disconnect
+127.0.0.1:41262: server disconnect 172.217.115.4:443
+127.0.0.1:41272: client connect
+127.0.0.1:41272: server connect 3.173.21.63:443
+127.0.0.1:41278: client connect
+127.0.0.1:41278: server connect 172.217.115.4:443
+127.0.0.1:41278: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41278: client disconnect
+127.0.0.1:41278: server disconnect 172.217.115.4:443
+127.0.0.1:41272: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:41272: client disconnect
+127.0.0.1:41272: server disconnect 3.173.21.63:443
+127.0.0.1:45134: client connect
+127.0.0.1:45134: server connect 172.217.115.4:443
+127.0.0.1:45148: client connect
+127.0.0.1:45148: server connect 172.217.118.4:443
+127.0.0.1:45148: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45148: client disconnect
+127.0.0.1:45148: server disconnect 172.217.118.4:443
+127.0.0.1:45134: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45134: client disconnect
+127.0.0.1:45134: server disconnect 172.217.115.4:443
+127.0.0.1:45156: client connect
+127.0.0.1:45156: server connect 172.217.113.4:443
+127.0.0.1:45160: client connect
+127.0.0.1:45160: server connect 172.217.115.4:443
+127.0.0.1:45160: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45160: client disconnect
+127.0.0.1:45160: server disconnect 172.217.115.4:443
+127.0.0.1:45156: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45156: client disconnect
+127.0.0.1:45156: server disconnect 172.217.113.4:443
+127.0.0.1:45170: client connect
+127.0.0.1:45170: server connect 3.173.21.63:443
+127.0.0.1:45176: client connect
+127.0.0.1:45176: server connect 172.217.115.4:443
+127.0.0.1:45176: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45176: client disconnect
+127.0.0.1:45176: server disconnect 172.217.115.4:443
+127.0.0.1:45170: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45170: client disconnect
+127.0.0.1:45170: server disconnect 3.173.21.63:443
+127.0.0.1:45188: client connect
+127.0.0.1:45188: server connect 172.217.115.4:443
+127.0.0.1:45200: client connect
+127.0.0.1:45200: server connect 172.217.118.4:443
+127.0.0.1:45188: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45188: client disconnect
+127.0.0.1:45188: server disconnect 172.217.115.4:443
+127.0.0.1:45200: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45200: client disconnect
+127.0.0.1:45200: server disconnect 172.217.118.4:443
+127.0.0.1:45210: client connect
+127.0.0.1:45212: client connect
+127.0.0.1:45210: server connect 172.217.113.4:443
+127.0.0.1:45212: server connect 172.217.115.4:443
+127.0.0.1:45210: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45210: client disconnect
+127.0.0.1:45210: server disconnect 172.217.113.4:443
+127.0.0.1:45220: client connect
+127.0.0.1:45230: client connect
+127.0.0.1:45212: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45212: client disconnect
+127.0.0.1:45220: server connect 3.173.21.63:443
+127.0.0.1:45212: server disconnect 172.217.115.4:443
+127.0.0.1:45230: server connect 172.217.112.4:443
+127.0.0.1:45238: client connect
+127.0.0.1:45238: server connect 172.217.115.4:443
+127.0.0.1:45248: client connect
+127.0.0.1:45248: server connect 192.179.25.188:5228
+127.0.0.1:45238: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45238: client disconnect
+127.0.0.1:45238: server disconnect 172.217.115.4:443
+127.0.0.1:45248: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45230: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45248: client disconnect
+127.0.0.1:45220: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45230: client disconnect
+127.0.0.1:45248: server disconnect 192.179.25.188:5228
+127.0.0.1:45220: client disconnect
+127.0.0.1:45254: client connect
+127.0.0.1:45258: client connect
+127.0.0.1:45230: server disconnect 172.217.112.4:443
+127.0.0.1:45220: server disconnect 3.173.21.63:443
+127.0.0.1:45258: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45258: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:45260: client connect
+127.0.0.1:45258: client disconnect
+127.0.0.1:45254: server connect 172.217.119.4:443
+127.0.0.1:45260: server connect 172.217.115.4:443
+127.0.0.1:45260: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45260: client disconnect
+127.0.0.1:45260: server disconnect 172.217.115.4:443
+127.0.0.1:45254: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45254: client disconnect
+127.0.0.1:45254: server disconnect 172.217.119.4:443
+127.0.0.1:45272: client connect
+127.0.0.1:45272: server connect 172.217.116.4:443
+127.0.0.1:45282: client connect
+127.0.0.1:45282: server connect 172.217.115.4:443
+127.0.0.1:45286: client connect
+127.0.0.1:45272: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45272: client disconnect
+127.0.0.1:45272: server disconnect 172.217.116.4:443
+127.0.0.1:45288: client connect
+127.0.0.1:45288: server connect 172.217.115.4:443
+127.0.0.1:45282: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45282: client disconnect
+127.0.0.1:45282: server disconnect 172.217.115.4:443
+127.0.0.1:45290: client connect
+127.0.0.1:45290: server connect 172.217.115.4:443
+127.0.0.1:45286: server connect 192.179.23.188:5228
+127.0.0.1:45288: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45288: client disconnect
+127.0.0.1:45288: server disconnect 172.217.115.4:443
+127.0.0.1:45292: client connect
+127.0.0.1:45292: server connect 172.217.117.4:443
+127.0.0.1:45290: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45290: client disconnect
+127.0.0.1:45290: server disconnect 172.217.115.4:443
+127.0.0.1:45292: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45306: client connect
+127.0.0.1:45292: client disconnect
+127.0.0.1:45292: server disconnect 172.217.117.4:443
+127.0.0.1:45286: Client TLS handshake failed. The client does not trust the proxy's certificate for alt5-mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45286: client disconnect
+127.0.0.1:45310: client connect
+127.0.0.1:45286: server disconnect 192.179.23.188:5228
+127.0.0.1:45310: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45310: CONNECT 2607:f8b0:400d:c20::bc:5228
+              << 502 Bad Gateway 83b
+127.0.0.1:45306: server connect 172.217.114.4:443
+127.0.0.1:45310: client disconnect
+127.0.0.1:45306: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45306: client disconnect
+127.0.0.1:45306: server disconnect 172.217.114.4:443
+127.0.0.1:45312: client connect
+127.0.0.1:45312: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45312: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45312: client disconnect
+127.0.0.1:45328: client connect
+127.0.0.1:45328: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45328: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45328: client disconnect
+127.0.0.1:45340: client connect
+127.0.0.1:45340: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45340: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45340: client disconnect
+127.0.0.1:45352: client connect
+127.0.0.1:45352: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45352: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45352: client disconnect
+127.0.0.1:45368: client connect
+127.0.0.1:45368: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45368: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45368: client disconnect
+127.0.0.1:45382: client connect
+127.0.0.1:45382: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45382: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45382: client disconnect
+127.0.0.1:45384: client connect
+127.0.0.1:45384: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45384: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45384: client disconnect
+127.0.0.1:45396: client connect
+127.0.0.1:45396: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45396: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45396: client disconnect
+127.0.0.1:45412: client connect
+127.0.0.1:45412: server connect 172.217.115.4:443
+127.0.0.1:45412: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45412: client disconnect
+127.0.0.1:45412: server disconnect 172.217.115.4:443
+127.0.0.1:45424: client connect
+127.0.0.1:45424: server connect 172.217.115.4:443
+127.0.0.1:45434: client connect
+127.0.0.1:45434: server connect 3.173.21.63:443
+127.0.0.1:45424: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45434: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45424: client disconnect
+127.0.0.1:45434: client disconnect
+127.0.0.1:45424: server disconnect 172.217.115.4:443
+127.0.0.1:45434: server disconnect 3.173.21.63:443
+127.0.0.1:45448: client connect
+127.0.0.1:45448: server connect 172.217.115.4:443
+127.0.0.1:45448: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45448: client disconnect
+127.0.0.1:45448: server disconnect 172.217.115.4:443
+127.0.0.1:45464: client connect
+127.0.0.1:45464: server connect 172.217.115.4:443
+127.0.0.1:45476: client connect
+127.0.0.1:45464: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45464: client disconnect
+127.0.0.1:45464: server disconnect 172.217.115.4:443
+127.0.0.1:45476: server connect 3.173.21.63:443
+127.0.0.1:45490: client connect
+127.0.0.1:45490: server connect 172.217.117.4:443
+127.0.0.1:45476: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45476: client disconnect
+127.0.0.1:45490: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45476: server disconnect 3.173.21.63:443
+127.0.0.1:45490: client disconnect
+127.0.0.1:45490: server disconnect 172.217.117.4:443
+127.0.0.1:45506: client connect
+127.0.0.1:45522: client connect
+127.0.0.1:45522: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45522: CONNECT 2001:4860:482b:7700:::443
+              << 502 Bad Gateway 81b
+127.0.0.1:45522: client disconnect
+127.0.0.1:45534: client connect
+127.0.0.1:45506: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:45506: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:45534: server connect 142.251.150.119:443
+127.0.0.1:45506: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:45506: client disconnect
+127.0.0.1:45542: client connect
+127.0.0.1:45542: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45542: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45534: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45534: client disconnect
+127.0.0.1:45552: client connect
+127.0.0.1:45542: client disconnect
+127.0.0.1:45534: server disconnect 142.251.150.119:443
+127.0.0.1:45562: client connect
+127.0.0.1:45562: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45562: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45562: client disconnect
+127.0.0.1:45566: client connect
+127.0.0.1:45566: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45566: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45552: server connect www.google.com:80 (142.251.153.119:80)
+127.0.0.1:45566: client disconnect
+127.0.0.1:45572: client connect
+127.0.0.1:45572: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45572: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45572: client disconnect
+127.0.0.1:45588: client connect
+127.0.0.1:45588: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45588: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45588: client disconnect
+127.0.0.1:45600: client connect
+127.0.0.1:45552: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:45552: server disconnect www.google.com:80 (142.251.153.119:80)
+127.0.0.1:45600: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45600: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45552: client disconnect
+127.0.0.1:45600: client disconnect
+127.0.0.1:45602: client connect
+127.0.0.1:45602: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45602: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45602: client disconnect
+127.0.0.1:45616: client connect
+127.0.0.1:45616: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45616: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:45616: client disconnect
+127.0.0.1:45630: client connect
+127.0.0.1:45630: server connect 172.217.119.4:443
+127.0.0.1:45630: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45630: client disconnect
+127.0.0.1:45630: server disconnect 172.217.119.4:443
+127.0.0.1:45642: client connect
+127.0.0.1:45652: client connect
+127.0.0.1:45642: server connect 172.217.119.4:443
+127.0.0.1:45652: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:45652: CONNECT 2607:f8b0:4009:815::2003:443
+              << 502 Bad Gateway 84b
+127.0.0.1:45652: client disconnect
+127.0.0.1:45660: client connect
+127.0.0.1:45660: server connect 142.251.210.99:443
+127.0.0.1:45642: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45642: client disconnect
+127.0.0.1:45642: server disconnect 172.217.119.4:443
+127.0.0.1:45660: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45660: client disconnect
+127.0.0.1:45660: server disconnect 142.251.210.99:443
+127.0.0.1:45670: client connect
+127.0.0.1:45670: server connect 172.217.118.4:443
+127.0.0.1:45670: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45670: client disconnect
+127.0.0.1:45670: server disconnect 172.217.118.4:443
+127.0.0.1:45672: client connect
+127.0.0.1:45672: server connect 172.217.113.4:443
+127.0.0.1:45672: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45672: client disconnect
+127.0.0.1:45686: client connect
+127.0.0.1:45672: server disconnect 172.217.113.4:443
+127.0.0.1:45686: server connect 172.217.112.4:443
+127.0.0.1:45686: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45686: client disconnect
+127.0.0.1:45688: client connect
+127.0.0.1:45686: server disconnect 172.217.112.4:443
+127.0.0.1:45688: server connect 172.217.119.4:443
+127.0.0.1:45688: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:45688: client disconnect
+127.0.0.1:48122: client connect
+127.0.0.1:45688: server disconnect 172.217.119.4:443
+127.0.0.1:48122: server connect 172.217.116.4:443
+127.0.0.1:48122: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48122: client disconnect
+127.0.0.1:48122: server disconnect 172.217.116.4:443
+127.0.0.1:48134: client connect
+127.0.0.1:48134: server connect 172.217.115.4:443
+127.0.0.1:48150: client connect
+127.0.0.1:48164: client connect
+127.0.0.1:48150: server connect 142.251.154.119:443
+127.0.0.1:48164: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:48164: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:48164: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:48164: client disconnect
+127.0.0.1:48150: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48134: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48170: client connect
+127.0.0.1:48150: client disconnect
+127.0.0.1:48134: client disconnect
+127.0.0.1:48150: server disconnect 142.251.154.119:443
+127.0.0.1:48178: client connect
+127.0.0.1:48134: server disconnect 172.217.115.4:443
+127.0.0.1:48170: server connect 172.217.117.4:443
+127.0.0.1:48178: server connect www.google.com:80 (142.251.151.119:80)
+127.0.0.1:48178: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:48178: server disconnect www.google.com:80 (142.251.151.119:80)
+127.0.0.1:48178: client disconnect
+127.0.0.1:48170: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48170: client disconnect
+127.0.0.1:48170: server disconnect 172.217.117.4:443
+127.0.0.1:48184: client connect
+127.0.0.1:48184: server connect 172.217.114.4:443
+127.0.0.1:48184: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48184: client disconnect
+127.0.0.1:48184: server disconnect 172.217.114.4:443
+127.0.0.1:48198: client connect
+127.0.0.1:48198: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48198: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48198: client disconnect
+127.0.0.1:48202: client connect
+127.0.0.1:48202: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48202: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48202: client disconnect
+127.0.0.1:48218: client connect
+127.0.0.1:48218: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48218: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48218: client disconnect
+127.0.0.1:48224: client connect
+127.0.0.1:48224: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48224: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48224: client disconnect
+127.0.0.1:48226: client connect
+127.0.0.1:48226: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48226: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48226: client disconnect
+127.0.0.1:48230: client connect
+127.0.0.1:48230: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48230: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48230: client disconnect
+127.0.0.1:48240: client connect
+127.0.0.1:48240: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48240: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48240: client disconnect
+127.0.0.1:48254: client connect
+127.0.0.1:48254: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48254: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48254: client disconnect
+127.0.0.1:48270: client connect
+127.0.0.1:48270: server connect 172.217.117.4:443
+127.0.0.1:48270: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48270: client disconnect
+127.0.0.1:48270: server disconnect 172.217.117.4:443
+127.0.0.1:51796: client connect
+127.0.0.1:51796: server connect 172.217.118.4:443
+127.0.0.1:51796: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51796: client disconnect
+127.0.0.1:51810: client connect
+127.0.0.1:51796: server disconnect 172.217.118.4:443
+127.0.0.1:51810: server connect 172.217.113.4:443
+127.0.0.1:51810: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51810: client disconnect
+127.0.0.1:51822: client connect
+127.0.0.1:51810: server disconnect 172.217.113.4:443
+127.0.0.1:51822: server connect 172.217.112.4:443
+127.0.0.1:51822: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51822: client disconnect
+127.0.0.1:51824: client connect
+127.0.0.1:51822: server disconnect 172.217.112.4:443
+127.0.0.1:51824: server connect 172.217.119.4:443
+127.0.0.1:51824: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51824: client disconnect
+127.0.0.1:51836: client connect
+127.0.0.1:51824: server disconnect 172.217.119.4:443
+127.0.0.1:51836: server connect 172.217.116.4:443
+127.0.0.1:51850: client connect
+127.0.0.1:51850: server connect 172.217.119.4:443
+127.0.0.1:51850: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51850: client disconnect
+127.0.0.1:51850: server disconnect 172.217.119.4:443
+127.0.0.1:51836: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51836: client disconnect
+127.0.0.1:51836: server disconnect 172.217.116.4:443
+127.0.0.1:51856: client connect
+127.0.0.1:51866: client connect
+127.0.0.1:51856: server connect 172.217.115.4:443
+127.0.0.1:51866: server connect 172.217.119.4:443
+127.0.0.1:51866: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51856: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51866: client disconnect
+127.0.0.1:51872: client connect
+127.0.0.1:51856: client disconnect
+127.0.0.1:51866: server disconnect 172.217.119.4:443
+127.0.0.1:51856: server disconnect 172.217.115.4:443
+127.0.0.1:51872: server connect 172.217.117.4:443
+127.0.0.1:51872: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51886: client connect
+127.0.0.1:51872: client disconnect
+127.0.0.1:51872: server disconnect 172.217.117.4:443
+127.0.0.1:51886: server connect 172.217.114.4:443
+127.0.0.1:51886: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51886: client disconnect
+127.0.0.1:51894: client connect
+127.0.0.1:51886: server disconnect 172.217.114.4:443
+127.0.0.1:51894: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:51894: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:51894: client disconnect
+127.0.0.1:51908: client connect
+127.0.0.1:51908: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:51908: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:51908: client disconnect
+127.0.0.1:51914: client connect
+127.0.0.1:51914: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:51914: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:51914: client disconnect
+127.0.0.1:51926: client connect
+127.0.0.1:51926: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:51926: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:51926: client disconnect
+127.0.0.1:51932: client connect
+127.0.0.1:51932: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:51932: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:51932: client disconnect
+127.0.0.1:51946: client connect
+127.0.0.1:51946: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:51946: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:51946: client disconnect
+127.0.0.1:51950: client connect
+127.0.0.1:51950: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:51950: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:51950: client disconnect
+127.0.0.1:51952: client connect
+127.0.0.1:51952: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:51952: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:51952: client disconnect
+127.0.0.1:58600: client connect
+127.0.0.1:58600: server connect 3.173.21.63:443
+127.0.0.1:58614: client connect
+127.0.0.1:58620: client connect
+127.0.0.1:58614: server connect 3.173.21.63:443
+127.0.0.1:58620: server connect 3.173.21.63:443
+127.0.0.1:58600: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58600: client disconnect
+127.0.0.1:58600: server disconnect 3.173.21.63:443
+127.0.0.1:58614: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58614: client disconnect
+127.0.0.1:58614: server disconnect 3.173.21.63:443
+127.0.0.1:58620: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58620: client disconnect
+127.0.0.1:58620: server disconnect 3.173.21.63:443
+127.0.0.1:58630: client connect
+127.0.0.1:58636: client connect
+127.0.0.1:58630: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58630: CONNECT 2600:9000:2715:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:58630: client disconnect
+127.0.0.1:58636: server connect 3.173.21.63:443
+127.0.0.1:58644: client connect
+127.0.0.1:58644: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58644: CONNECT 2600:9000:2716:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:58644: client disconnect
+127.0.0.1:58654: client connect
+127.0.0.1:58654: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58654: CONNECT 2600:9000:2717:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:58654: client disconnect
+127.0.0.1:58636: Client TLS handshake failed. The client does not trust the proxy's certificate for hif-leim.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58636: client disconnect
+127.0.0.1:58636: server disconnect 3.173.21.63:443
+127.0.0.1:58662: client connect
+127.0.0.1:58666: client connect
+127.0.0.1:58662: server connect 36.110.225.218:443
+127.0.0.1:58670: client connect
+127.0.0.1:58666: server connect 43.179.174.38:443
+127.0.0.1:58662: Client TLS handshake failed. The client does not trust the proxy's certificate for fp-it.fengkongcloud.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58662: client disconnect
+127.0.0.1:58662: server disconnect 36.110.225.218:443
+127.0.0.1:58672: client connect
+127.0.0.1:58672: server connect 163.181.246.195:443
+127.0.0.1:58682: client connect
+127.0.0.1:58682: server connect 172.217.117.4:443
+127.0.0.1:58698: client connect
+127.0.0.1:58698: server connect 142.251.210.99:443
+127.0.0.1:58698: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58698: client disconnect
+127.0.0.1:58698: server disconnect 142.251.210.99:443
+127.0.0.1:58682: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58682: client disconnect
+127.0.0.1:58682: server disconnect 172.217.117.4:443
+127.0.0.1:58706: client connect
+127.0.0.1:58706: server connect 172.217.115.4:443
+127.0.0.1:58672: client disconnect
+127.0.0.1:58672: server disconnect 163.181.246.195:443
+127.0.0.1:58706: Client TLS handshake failed. The client does not trust the proxy's certificate for android.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58706: client disconnect
+127.0.0.1:58706: server disconnect 172.217.115.4:443
+127.0.0.1:58666: client disconnect
+127.0.0.1:58666: server disconnect 43.179.174.38:443
+127.0.0.1:58718: client connect
+127.0.0.1:58718: server connect 172.217.115.4:443
+127.0.0.1:58718: Client TLS handshake failed. The client does not trust the proxy's certificate for android.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58718: client disconnect
+127.0.0.1:58718: server disconnect 172.217.115.4:443
+127.0.0.1:58670: server connect 1.194.217.10:443
+127.0.0.1:58670: client disconnect
+127.0.0.1:58670: server disconnect 1.194.217.10:443
+127.0.0.1:58734: client connect
+127.0.0.1:58734: server connect 192.179.25.188:5228
+127.0.0.1:58734: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58734: client disconnect
+127.0.0.1:58734: server disconnect 192.179.25.188:5228
+127.0.0.1:58748: client connect
+127.0.0.1:58748: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58748: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:58748: client disconnect
+127.0.0.1:58760: client connect
+127.0.0.1:58760: server connect 192.179.25.188:5228
+127.0.0.1:58760: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58760: client disconnect
+127.0.0.1:58760: server disconnect 192.179.25.188:5228
+127.0.0.1:58770: client connect
+127.0.0.1:58770: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58770: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:58770: client disconnect
+127.0.0.1:58786: client connect
+127.0.0.1:58786: server connect 172.217.118.4:443
+127.0.0.1:58786: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58786: client disconnect
+127.0.0.1:58800: client connect
+127.0.0.1:58786: server disconnect 172.217.118.4:443
+127.0.0.1:58800: server connect 172.217.113.4:443
+127.0.0.1:58800: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58800: client disconnect
+127.0.0.1:58800: server disconnect 172.217.113.4:443
+127.0.0.1:58810: client connect
+127.0.0.1:58810: server connect 172.217.112.4:443
+127.0.0.1:58812: client connect
+127.0.0.1:58812: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:58812: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:58812: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:58812: client disconnect
+127.0.0.1:58822: client connect
+127.0.0.1:58822: server connect 142.251.157.119:443
+127.0.0.1:58822: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58822: client disconnect
+127.0.0.1:58822: server disconnect 142.251.157.119:443
+127.0.0.1:58828: client connect
+127.0.0.1:58828: server connect www.google.com:80 (142.251.152.119:80)
+127.0.0.1:58828: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:58828: server disconnect www.google.com:80 (142.251.152.119:80)
+127.0.0.1:58828: client disconnect
+127.0.0.1:58810: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58810: client disconnect
+127.0.0.1:58810: server disconnect 172.217.112.4:443
+127.0.0.1:58834: client connect
+127.0.0.1:58834: server connect 172.217.119.4:443
+127.0.0.1:58834: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58834: client disconnect
+127.0.0.1:58834: server disconnect 172.217.119.4:443
+127.0.0.1:58840: client connect
+127.0.0.1:58840: server connect 172.217.116.4:443
+127.0.0.1:58840: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58840: client disconnect
+127.0.0.1:58840: server disconnect 172.217.116.4:443
+127.0.0.1:48820: client connect
+127.0.0.1:48820: server connect 172.217.115.4:443
+127.0.0.1:48820: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48820: client disconnect
+127.0.0.1:48820: server disconnect 172.217.115.4:443
+127.0.0.1:48826: client connect
+127.0.0.1:48826: server connect 172.217.117.4:443
+127.0.0.1:48830: client connect
+127.0.0.1:48830: server connect 172.217.119.4:443
+127.0.0.1:48832: client connect
+127.0.0.1:48832: server connect 172.217.117.4:443
+127.0.0.1:48830: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48830: client disconnect
+127.0.0.1:48830: server disconnect 172.217.119.4:443
+127.0.0.1:48826: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48826: client disconnect
+127.0.0.1:48826: server disconnect 172.217.117.4:443
+127.0.0.1:48848: client connect
+127.0.0.1:48832: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48860: client connect
+127.0.0.1:48832: client disconnect
+127.0.0.1:48832: server disconnect 172.217.117.4:443
+127.0.0.1:48848: server connect 172.217.119.4:443
+127.0.0.1:48860: server connect 172.217.114.4:443
+127.0.0.1:48860: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48848: Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48860: client disconnect
+127.0.0.1:48848: client disconnect
+127.0.0.1:48860: server disconnect 172.217.114.4:443
+127.0.0.1:48866: client connect
+127.0.0.1:48848: server disconnect 172.217.119.4:443
+127.0.0.1:48866: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48866: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48866: client disconnect
+127.0.0.1:48882: client connect
+127.0.0.1:48882: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48882: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48882: client disconnect
+127.0.0.1:48896: client connect
+127.0.0.1:48896: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48896: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48896: client disconnect
+127.0.0.1:48906: client connect
+127.0.0.1:48906: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48906: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48906: client disconnect
+127.0.0.1:48920: client connect
+127.0.0.1:48920: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48920: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48920: client disconnect
+127.0.0.1:48934: client connect
+127.0.0.1:48934: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48934: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48934: client disconnect
+127.0.0.1:48940: client connect
+127.0.0.1:48940: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48940: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48940: client disconnect
+127.0.0.1:48944: client connect
+127.0.0.1:48944: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48944: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48944: client disconnect
+127.0.0.1:48956: client connect
+127.0.0.1:48954: client connect
+127.0.0.1:48954: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48954: CONNECT 2001:4860:4828:7700:::443
+              << 502 Bad Gateway 81b
+127.0.0.1:48954: client disconnect
+127.0.0.1:48982: client connect
+127.0.0.1:48956: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:48982: server connect 142.251.154.119:443
+127.0.0.1:48956: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:48956: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:48956: client disconnect
+127.0.0.1:48982: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48982: client disconnect
+127.0.0.1:48982: server disconnect 142.251.154.119:443
+127.0.0.1:48988: client connect
+127.0.0.1:48988: server connect www.google.com:80 (142.251.156.119:80)
+127.0.0.1:48988: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:48988: server disconnect www.google.com:80 (142.251.156.119:80)
+127.0.0.1:48988: client disconnect
+127.0.0.1:58664: client connect
+127.0.0.1:58664: server connect 142.251.153.119:443
+127.0.0.1:58680: client connect
+127.0.0.1:58680: server connect 142.251.153.119:443
+127.0.0.1:58680: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58680: client disconnect
+127.0.0.1:58664: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58680: server disconnect 142.251.153.119:443
+127.0.0.1:58664: client disconnect
+127.0.0.1:58664: server disconnect 142.251.153.119:443
+127.0.0.1:58692: client connect
+127.0.0.1:58706: client connect
+127.0.0.1:58692: server connect 142.251.153.119:443
+127.0.0.1:58706: server connect 142.251.153.119:443
+127.0.0.1:58706: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58692: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58706: client disconnect
+127.0.0.1:58692: client disconnect
+127.0.0.1:58706: server disconnect 142.251.153.119:443
+127.0.0.1:58692: server disconnect 142.251.153.119:443
+127.0.0.1:53930: client connect
+127.0.0.1:53930: server connect 172.217.118.4:443
+127.0.0.1:53930: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:53930: client disconnect
+127.0.0.1:53930: server disconnect 172.217.118.4:443
+127.0.0.1:53938: client connect
+127.0.0.1:53938: server connect 172.217.113.4:443
+127.0.0.1:53938: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:53938: client disconnect
+127.0.0.1:53954: client connect
+127.0.0.1:53938: server disconnect 172.217.113.4:443
+127.0.0.1:53954: server connect 172.217.112.4:443
+127.0.0.1:53954: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:53954: client disconnect
+127.0.0.1:53954: server disconnect 172.217.112.4:443
+127.0.0.1:53958: client connect
+127.0.0.1:53958: server connect 172.217.119.4:443
+127.0.0.1:53958: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:53958: client disconnect
+127.0.0.1:53958: server disconnect 172.217.119.4:443
+127.0.0.1:53974: client connect
+127.0.0.1:53974: server connect 172.217.116.4:443
+127.0.0.1:53974: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:53974: client disconnect
+127.0.0.1:53974: server disconnect 172.217.116.4:443
+127.0.0.1:53986: client connect
+127.0.0.1:53986: server connect 172.217.115.4:443
+127.0.0.1:53986: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:53986: client disconnect
+127.0.0.1:53986: server disconnect 172.217.115.4:443
+127.0.0.1:53998: client connect
+127.0.0.1:53998: server connect 172.217.117.4:443
+127.0.0.1:53998: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:53998: client disconnect
+127.0.0.1:53998: server disconnect 172.217.117.4:443
+127.0.0.1:54014: client connect
+127.0.0.1:54014: server connect 172.217.114.4:443
+127.0.0.1:54014: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:54014: client disconnect
+127.0.0.1:54014: server disconnect 172.217.114.4:443
+127.0.0.1:54020: client connect
+127.0.0.1:54020: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:54020: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:54020: client disconnect
+127.0.0.1:54024: client connect
+127.0.0.1:54024: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:54024: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:54024: client disconnect
+127.0.0.1:54030: client connect
+127.0.0.1:54030: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:54030: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:54030: client disconnect
+127.0.0.1:54040: client connect
+127.0.0.1:54040: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:54040: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:54040: client disconnect
+127.0.0.1:54046: client connect
+127.0.0.1:54046: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:54046: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:54046: client disconnect
+127.0.0.1:54052: client connect
+127.0.0.1:54052: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:54052: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:54052: client disconnect
+127.0.0.1:54054: client connect
+127.0.0.1:54054: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:54054: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:54054: client disconnect
+127.0.0.1:54060: client connect
+127.0.0.1:54060: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:54060: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:54060: client disconnect
+127.0.0.1:49726: client connect
+127.0.0.1:49726: server connect 142.251.214.67:443
+127.0.0.1:49726: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:49726: client disconnect
+127.0.0.1:49726: server disconnect 142.251.214.67:443
+127.0.0.1:49728: client connect
+127.0.0.1:49730: client connect
+127.0.0.1:49728: server connect 1.194.217.10:443
+127.0.0.1:49730: server connect 43.179.174.38:443
+127.0.0.1:49730: Client TLS handshake failed. The client does not trust the proxy's certificate for devc.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:49730: client disconnect
+127.0.0.1:49730: server disconnect 43.179.174.38:443
+127.0.0.1:49736: client connect
+127.0.0.1:49736: server connect 3.173.21.63:443
+127.0.0.1:49736: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:49736: client disconnect
+127.0.0.1:49752: client connect
+127.0.0.1:49736: server disconnect 3.173.21.63:443
+127.0.0.1:49752: server connect 43.179.210.37:443
+127.0.0.1:49752: Client TLS handshake failed. The client does not trust the proxy's certificate for cfgc.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:49752: client disconnect
+127.0.0.1:49752: server disconnect 43.179.210.37:443
+127.0.0.1:49758: client connect
+127.0.0.1:49758: server connect 3.173.21.63:443
+127.0.0.1:49758: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:49758: client disconnect
+127.0.0.1:49758: server disconnect 3.173.21.63:443
+127.0.0.1:49762: client connect
+127.0.0.1:49762: server connect 3.173.21.63:443
+127.0.0.1:49762: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:49762: client disconnect
+127.0.0.1:49762: server disconnect 3.173.21.63:443
+127.0.0.1:55548: client connect
+127.0.0.1:55548: server connect 3.173.21.63:443
+127.0.0.1:55556: client connect
+127.0.0.1:55548: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55548: client disconnect
+127.0.0.1:55548: server disconnect 3.173.21.63:443
+127.0.0.1:55556: server connect 111.48.108.100:443
+127.0.0.1:55558: client connect
+127.0.0.1:55558: server connect 3.173.21.63:443
+127.0.0.1:55558: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55558: client disconnect
+127.0.0.1:55558: server disconnect 3.173.21.63:443
+127.0.0.1:55570: client connect
+127.0.0.1:55580: client connect
+127.0.0.1:55588: client connect
+127.0.0.1:55570: server connect 3.173.21.63:443
+127.0.0.1:55580: server connect 3.173.21.63:443
+127.0.0.1:55598: client connect
+127.0.0.1:55598: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:55598: CONNECT 2600:9000:2715:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:55608: client connect
+127.0.0.1:55588: server connect 3.173.21.63:443
+127.0.0.1:55598: client disconnect
+127.0.0.1:55608: server connect 3.173.21.63:443
+127.0.0.1:55620: client connect
+127.0.0.1:55620: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:55620: CONNECT 2600:9000:2716:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:55620: client disconnect
+127.0.0.1:55636: client connect
+127.0.0.1:55636: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:55636: CONNECT 2600:9000:2717:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:55636: client disconnect
+127.0.0.1:55580: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55580: client disconnect
+127.0.0.1:55570: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55580: server disconnect 3.173.21.63:443
+127.0.0.1:55570: client disconnect
+127.0.0.1:55588: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55570: server disconnect 3.173.21.63:443
+127.0.0.1:55588: client disconnect
+127.0.0.1:55608: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55588: server disconnect 3.173.21.63:443
+127.0.0.1:55608: client disconnect
+127.0.0.1:55608: server disconnect 3.173.21.63:443
+127.0.0.1:55644: client connect
+127.0.0.1:55644: server connect 3.173.21.63:443
+127.0.0.1:55644: Client TLS handshake failed. The client does not trust the proxy's certificate for hif-leim.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55644: client disconnect
+127.0.0.1:55644: server disconnect 3.173.21.63:443
+127.0.0.1:55654: client connect
+127.0.0.1:55654: server connect 36.110.225.218:443
+127.0.0.1:55660: client connect
+127.0.0.1:55654: Client TLS handshake failed. The client does not trust the proxy's certificate for fp-it.fengkongcloud.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55654: client disconnect
+127.0.0.1:55654: server disconnect 36.110.225.218:443
+127.0.0.1:55660: server connect 43.179.174.38:443
+127.0.0.1:55674: client connect
+127.0.0.1:55674: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:55674: CONNECT 2600:9000:2715:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:55674: client disconnect
+127.0.0.1:55680: client connect
+127.0.0.1:55680: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:55680: CONNECT 2600:9000:2716:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:55680: client disconnect
+127.0.0.1:55696: client connect
+127.0.0.1:55696: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:55696: CONNECT 2600:9000:2717:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:55696: client disconnect
+127.0.0.1:55660: Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for log-auth.zztfly.com, this may indicate that the client does not trust the proxy's certificate.
+127.0.0.1:55556: Client TLS handshake failed. The client disconnected during the handshake. If this happens consistently for cdn-api-auth.zztfly.com, this may indicate that the client does not trust the proxy's certificate.
+127.0.0.1:55660: client disconnect
+127.0.0.1:55556: client disconnect
+127.0.0.1:55660: server disconnect 43.179.174.38:443
+127.0.0.1:55556: server disconnect 111.48.108.100:443
+127.0.0.1:35474: client connect
+127.0.0.1:35474: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35474: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35474: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35474: client disconnect
+127.0.0.1:35478: client connect
+127.0.0.1:35478: server connect 142.251.151.119:443
+127.0.0.1:35478: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35478: client disconnect
+127.0.0.1:35478: server disconnect 142.251.151.119:443
+127.0.0.1:35490: client connect
+127.0.0.1:35490: server connect www.google.com:80 (142.251.157.119:80)
+127.0.0.1:35490: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:35490: server disconnect www.google.com:80 (142.251.157.119:80)
+127.0.0.1:35490: client disconnect
+127.0.0.1:35504: client connect
+127.0.0.1:35504: server connect 172.217.118.4:443
+127.0.0.1:35504: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35504: client disconnect
+127.0.0.1:35504: server disconnect 172.217.118.4:443
+127.0.0.1:35520: client connect
+127.0.0.1:35520: server connect 172.217.113.4:443
+127.0.0.1:35520: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35520: client disconnect
+127.0.0.1:35534: client connect
+127.0.0.1:35520: server disconnect 172.217.113.4:443
+127.0.0.1:35534: server connect 172.217.112.4:443
+127.0.0.1:35538: client connect
+127.0.0.1:35538: server connect 192.179.25.188:5228
+127.0.0.1:35534: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35534: client disconnect
+127.0.0.1:35534: server disconnect 172.217.112.4:443
+127.0.0.1:35552: client connect
+127.0.0.1:35538: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35538: client disconnect
+127.0.0.1:35560: client connect
+127.0.0.1:35538: server disconnect 192.179.25.188:5228
+127.0.0.1:35560: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35560: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:35552: server connect 172.217.119.4:443
+127.0.0.1:35560: client disconnect
+127.0.0.1:35552: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35552: client disconnect
+127.0.0.1:35552: server disconnect 172.217.119.4:443
+127.0.0.1:35566: client connect
+127.0.0.1:35566: server connect 172.217.116.4:443
+127.0.0.1:35566: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35566: client disconnect
+127.0.0.1:35578: client connect
+127.0.0.1:35566: server disconnect 172.217.116.4:443
+127.0.0.1:35578: server connect 172.217.115.4:443
+127.0.0.1:35580: client connect
+127.0.0.1:35578: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35578: client disconnect
+127.0.0.1:35578: server disconnect 172.217.115.4:443
+127.0.0.1:35582: client connect
+127.0.0.1:35582: server connect 172.217.117.4:443
+127.0.0.1:35580: server connect 74.125.197.188:5228
+127.0.0.1:35582: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35580: Client TLS handshake failed. The client does not trust the proxy's certificate for alt8-mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35582: client disconnect
+127.0.0.1:35580: client disconnect
+127.0.0.1:35596: client connect
+127.0.0.1:35582: server disconnect 172.217.117.4:443
+127.0.0.1:35580: server disconnect 74.125.197.188:5228
+127.0.0.1:35596: server connect 172.217.114.4:443
+127.0.0.1:35596: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35596: client disconnect
+127.0.0.1:35596: server disconnect 172.217.114.4:443
+127.0.0.1:35612: client connect
+127.0.0.1:35612: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35612: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:35612: client disconnect
+127.0.0.1:35618: client connect
+127.0.0.1:35618: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35618: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:35618: client disconnect
+127.0.0.1:35620: client connect
+127.0.0.1:35620: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35620: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:35620: client disconnect
+127.0.0.1:35630: client connect
+127.0.0.1:35630: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35630: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:35630: client disconnect
+127.0.0.1:35638: client connect
+127.0.0.1:35638: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35638: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:35638: client disconnect
+127.0.0.1:35646: client connect
+127.0.0.1:35646: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35646: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:35646: client disconnect
+127.0.0.1:35652: client connect
+127.0.0.1:35652: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35652: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:35652: client disconnect
+127.0.0.1:35662: client connect
+127.0.0.1:35662: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35662: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:35662: client disconnect
+127.0.0.1:35666: client connect
+127.0.0.1:35666: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35666: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35666: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35666: client disconnect
+127.0.0.1:35676: client connect
+127.0.0.1:35676: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:35676: CONNECT 2001:4860:482c:7700:::443
+              << 502 Bad Gateway 81b
+127.0.0.1:35676: client disconnect
+127.0.0.1:35684: client connect
+127.0.0.1:35684: server connect 142.251.152.119:443
+127.0.0.1:35684: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:35684: client disconnect
+127.0.0.1:35684: server disconnect 142.251.152.119:443
+127.0.0.1:35696: client connect
+127.0.0.1:35696: server connect play.googleapis.com:80 (172.217.115.4:80)
+127.0.0.1:35696: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:35696: server disconnect play.googleapis.com:80 (172.217.115.4:80)
+127.0.0.1:35696: client disconnect
+127.0.0.1:35524: error establishing server connection: [Errno 110] Connect call failed ('10.0.2.3', 853)
+127.0.0.1:35524: CONNECT 10.0.2.3:853
+              << 502 Bad Gateway 81b
+127.0.0.1:35524: client disconnect
+127.0.0.1:55218: client connect
+127.0.0.1:55218: server connect 192.179.25.188:5228
+127.0.0.1:55218: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55218: client disconnect
+127.0.0.1:55218: server disconnect 192.179.25.188:5228
+127.0.0.1:55228: client connect
+127.0.0.1:55228: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:55228: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:55228: client disconnect
+127.0.0.1:55230: client connect
+127.0.0.1:55230: server connect 172.217.114.4:443
+127.0.0.1:55230: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55230: client disconnect
+127.0.0.1:55230: server disconnect 172.217.114.4:443
+127.0.0.1:55246: client connect
+127.0.0.1:55246: server connect 172.217.114.4:443
+127.0.0.1:55262: client connect
+127.0.0.1:55246: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55246: client disconnect
+127.0.0.1:55246: server disconnect 172.217.114.4:443
+127.0.0.1:55262: server connect 172.217.114.4:443
+127.0.0.1:55262: Client TLS handshake failed. The client does not trust the proxy's certificate for youtubei.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:55262: client disconnect
+127.0.0.1:55262: server disconnect 172.217.114.4:443
+127.0.0.1:56008: client connect
+127.0.0.1:56008: server connect 192.179.25.188:5228
+127.0.0.1:56008: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56008: client disconnect
+127.0.0.1:56008: server disconnect 192.179.25.188:5228
+127.0.0.1:56010: client connect
+127.0.0.1:56010: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:56010: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:56010: client disconnect
+127.0.0.1:40544: client connect
+127.0.0.1:40544: server connect 192.179.25.188:5228
+127.0.0.1:40544: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:40544: client disconnect
+127.0.0.1:40544: server disconnect 192.179.25.188:5228
+127.0.0.1:40558: client connect
+127.0.0.1:40558: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:40558: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:40558: client disconnect
+127.0.0.1:52202: client connect
+127.0.0.1:52204: client connect
+127.0.0.1:52204: server connect 111.174.4.109:443
+127.0.0.1:52212: client connect
+127.0.0.1:52212: server connect 3.173.21.63:443
+127.0.0.1:52212: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:52212: client disconnect
+127.0.0.1:52212: server disconnect 3.173.21.63:443
+127.0.0.1:52202: server connect 43.179.174.38:443
+127.0.0.1:52218: client connect
+127.0.0.1:52218: server connect 3.173.21.63:443
+127.0.0.1:52218: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:52218: client disconnect
+127.0.0.1:52218: server disconnect 3.173.21.63:443
+127.0.0.1:52202: Client TLS handshake failed. The client does not trust the proxy's certificate for cfgc.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:52202: client disconnect
+127.0.0.1:52202: server disconnect 43.179.174.38:443
+127.0.0.1:52230: client connect
+127.0.0.1:52230: server connect 3.173.21.63:443
+127.0.0.1:52230: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:52230: client disconnect
+127.0.0.1:52230: server disconnect 3.173.21.63:443
+127.0.0.1:52232: client connect
+127.0.0.1:52232: server connect 3.173.21.63:443
+127.0.0.1:52232: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:52232: client disconnect
+127.0.0.1:52232: server disconnect 3.173.21.63:443
+127.0.0.1:34794: client connect
+127.0.0.1:34794: server connect 3.173.21.63:443
+127.0.0.1:34794: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34794: client disconnect
+127.0.0.1:34794: server disconnect 3.173.21.63:443
+127.0.0.1:34810: client connect
+127.0.0.1:34818: client connect
+127.0.0.1:34818: server connect 3.173.21.63:443
+127.0.0.1:34818: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34818: client disconnect
+127.0.0.1:34818: server disconnect 3.173.21.63:443
+127.0.0.1:34830: client connect
+127.0.0.1:34844: client connect
+127.0.0.1:34848: client connect
+127.0.0.1:34830: server connect 3.173.21.63:443
+127.0.0.1:34844: server connect 3.173.21.63:443
+127.0.0.1:34848: server connect 3.173.21.63:443
+127.0.0.1:34830: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34830: client disconnect
+127.0.0.1:34830: server disconnect 3.173.21.63:443
+127.0.0.1:34844: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34844: client disconnect
+127.0.0.1:34844: server disconnect 3.173.21.63:443
+127.0.0.1:34848: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34848: client disconnect
+127.0.0.1:34848: server disconnect 3.173.21.63:443
+127.0.0.1:34864: client connect
+127.0.0.1:34864: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:34864: CONNECT 2600:9000:2716:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:34878: client connect
+127.0.0.1:34864: client disconnect
+127.0.0.1:34880: client connect
+127.0.0.1:34880: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:34880: CONNECT 2600:9000:2717:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:34878: server connect 3.173.21.63:443
+127.0.0.1:34880: client disconnect
+127.0.0.1:34886: client connect
+127.0.0.1:34886: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:34886: CONNECT 2600:9000:2715:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:34886: client disconnect
+127.0.0.1:34810: server connect 116.162.51.191:443
+127.0.0.1:34878: Client TLS handshake failed. The client does not trust the proxy's certificate for hif-leim.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34878: client disconnect
+127.0.0.1:34878: server disconnect 3.173.21.63:443
+127.0.0.1:34892: client connect
+127.0.0.1:34810: Client TLS handshake failed. The client does not trust the proxy's certificate for cdn-api-auth.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34810: client disconnect
+127.0.0.1:34810: server disconnect 116.162.51.191:443
+127.0.0.1:34892: server connect 152.136.248.158:443
+127.0.0.1:34898: client connect
+127.0.0.1:34898: server connect 43.179.174.38:443
+127.0.0.1:34898: Client TLS handshake failed. The client does not trust the proxy's certificate for log-auth.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34898: client disconnect
+127.0.0.1:34898: server disconnect 43.179.174.38:443
+127.0.0.1:34906: client connect
+127.0.0.1:34908: client connect
+127.0.0.1:34908: server connect 155.102.176.84:443
+127.0.0.1:34906: server connect 155.102.176.84:443
+127.0.0.1:34924: client connect
+127.0.0.1:34926: client connect
+127.0.0.1:34930: client connect
+127.0.0.1:34926: server connect 3.173.21.63:443
+127.0.0.1:34930: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:34930: CONNECT 2600:9000:2716:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:34908: Client TLS handshake failed. The client does not trust the proxy's certificate for apmplus.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34908: client disconnect
+127.0.0.1:34938: client connect
+127.0.0.1:34930: client disconnect
+127.0.0.1:34908: server disconnect 155.102.176.84:443
+127.0.0.1:34948: client connect
+127.0.0.1:34924: server connect 163.181.246.194:443
+127.0.0.1:34948: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:34948: CONNECT 2600:9000:2717:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:34906: Client TLS handshake failed. The client does not trust the proxy's certificate for apmplus.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34906: client disconnect
+127.0.0.1:34948: client disconnect
+127.0.0.1:34950: client connect
+127.0.0.1:34906: server disconnect 155.102.176.84:443
+127.0.0.1:34926: Client TLS handshake failed. The client does not trust the proxy's certificate for hif-leim.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34950: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:34950: CONNECT 2600:9000:2715:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:34926: client disconnect
+127.0.0.1:34926: server disconnect 3.173.21.63:443
+127.0.0.1:34950: client disconnect
+127.0.0.1:34938: server connect 155.102.176.84:443
+127.0.0.1:34924: Client TLS handshake failed. The client does not trust the proxy's certificate for gator.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34924: client disconnect
+127.0.0.1:34924: server disconnect 163.181.246.194:443
+127.0.0.1:34938: Client TLS handshake failed. The client does not trust the proxy's certificate for apmplus.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:34938: client disconnect
+127.0.0.1:34938: server disconnect 155.102.176.84:443
+127.0.0.1:34962: client connect
+127.0.0.1:34962: server connect 155.102.176.84:443
+127.0.0.1:34962: client disconnect
+127.0.0.1:34962: server disconnect 155.102.176.84:443
+127.0.0.1:34892: client disconnect
+127.0.0.1:34892: server disconnect 152.136.248.158:443
+127.0.0.1:58182: client connect
+127.0.0.1:58182: server connect 192.179.25.188:5228
+127.0.0.1:58182: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58182: client disconnect
+127.0.0.1:58182: server disconnect 192.179.25.188:5228
+127.0.0.1:58198: client connect
+127.0.0.1:58198: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58198: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:58198: client disconnect
+127.0.0.1:58206: client connect
+127.0.0.1:58206: server connect 172.217.118.4:443
+127.0.0.1:58206: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58206: client disconnect
+127.0.0.1:58206: server disconnect 172.217.118.4:443
+127.0.0.1:58210: client connect
+127.0.0.1:58210: server connect 172.217.113.4:443
+127.0.0.1:58210: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58210: client disconnect
+127.0.0.1:58210: server disconnect 172.217.113.4:443
+127.0.0.1:58212: client connect
+127.0.0.1:58212: server connect 172.217.112.4:443
+127.0.0.1:58212: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58212: client disconnect
+127.0.0.1:58212: server disconnect 172.217.112.4:443
+127.0.0.1:58220: client connect
+127.0.0.1:58220: server connect 172.217.119.4:443
+127.0.0.1:58220: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58220: client disconnect
+127.0.0.1:58220: server disconnect 172.217.119.4:443
+127.0.0.1:58222: client connect
+127.0.0.1:58222: server connect 172.217.116.4:443
+127.0.0.1:58222: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58222: client disconnect
+127.0.0.1:58222: server disconnect 172.217.116.4:443
+127.0.0.1:58238: client connect
+127.0.0.1:58238: server connect 172.217.115.4:443
+127.0.0.1:58238: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58238: client disconnect
+127.0.0.1:58238: server disconnect 172.217.115.4:443
+127.0.0.1:58244: client connect
+127.0.0.1:58244: server connect 172.217.117.4:443
+127.0.0.1:58244: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58244: client disconnect
+127.0.0.1:58244: server disconnect 172.217.117.4:443
+127.0.0.1:58250: client connect
+127.0.0.1:58250: server connect 172.217.114.4:443
+127.0.0.1:58250: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58250: client disconnect
+127.0.0.1:58250: server disconnect 172.217.114.4:443
+127.0.0.1:58264: client connect
+127.0.0.1:58264: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58264: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:58264: client disconnect
+127.0.0.1:58278: client connect
+127.0.0.1:58278: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58278: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:58278: client disconnect
+127.0.0.1:58286: client connect
+127.0.0.1:58286: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58286: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:58286: client disconnect
+127.0.0.1:58296: client connect
+127.0.0.1:58296: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58296: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:58296: client disconnect
+127.0.0.1:58300: client connect
+127.0.0.1:58300: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58300: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:58300: client disconnect
+127.0.0.1:58314: client connect
+127.0.0.1:58314: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58314: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:58314: client disconnect
+127.0.0.1:58322: client connect
+127.0.0.1:58322: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58322: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:58322: client disconnect
+127.0.0.1:58328: client connect
+127.0.0.1:58328: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:58328: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:58328: client disconnect
+127.0.0.1:58334: client connect
+127.0.0.1:58334: server connect 142.251.214.67:443
+127.0.0.1:58334: Client TLS handshake failed. The client does not trust the proxy's certificate for fonts.gstatic.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:58334: client disconnect
+127.0.0.1:58334: server disconnect 142.251.214.67:443
+127.0.0.1:56258: client connect
+127.0.0.1:56268: client connect
+127.0.0.1:56268: server connect 43.179.174.38:443
+127.0.0.1:56258: server connect 111.174.4.109:443
+127.0.0.1:56258: Client TLS handshake failed. The client does not trust the proxy's certificate for cdn-api-auth.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56258: client disconnect
+127.0.0.1:56258: server disconnect 111.174.4.109:443
+127.0.0.1:56270: client connect
+127.0.0.1:56270: server connect 3.173.21.63:443
+127.0.0.1:56270: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56270: client disconnect
+127.0.0.1:56270: server disconnect 3.173.21.63:443
+127.0.0.1:56276: client connect
+127.0.0.1:56276: server connect 43.179.174.38:443
+127.0.0.1:56276: Client TLS handshake failed. The client does not trust the proxy's certificate for api-auth.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56276: client disconnect
+127.0.0.1:56276: server disconnect 43.179.174.38:443
+127.0.0.1:56268: Client TLS handshake failed. The client does not trust the proxy's certificate for cfgc.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56268: client disconnect
+127.0.0.1:56268: server disconnect 43.179.174.38:443
+127.0.0.1:56282: client connect
+127.0.0.1:56282: server connect 3.173.21.63:443
+127.0.0.1:56282: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56282: client disconnect
+127.0.0.1:56282: server disconnect 3.173.21.63:443
+127.0.0.1:56286: client connect
+127.0.0.1:56286: server connect 43.179.174.38:443
+127.0.0.1:56286: Client TLS handshake failed. The client does not trust the proxy's certificate for log-auth.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56286: client disconnect
+127.0.0.1:56286: server disconnect 43.179.174.38:443
+127.0.0.1:56292: client connect
+127.0.0.1:56292: server connect 3.173.21.63:443
+127.0.0.1:56292: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56292: client disconnect
+127.0.0.1:56292: server disconnect 3.173.21.63:443
+127.0.0.1:56298: client connect
+127.0.0.1:56298: server connect 3.173.21.63:443
+127.0.0.1:56298: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56298: client disconnect
+127.0.0.1:56298: server disconnect 3.173.21.63:443
+127.0.0.1:56312: client connect
+127.0.0.1:56312: server connect 3.173.21.63:443
+127.0.0.1:56312: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56312: client disconnect
+127.0.0.1:56312: server disconnect 3.173.21.63:443
+127.0.0.1:56318: client connect
+127.0.0.1:56318: server connect 3.173.21.63:443
+127.0.0.1:56328: client connect
+127.0.0.1:56338: client connect
+127.0.0.1:56340: client connect
+127.0.0.1:56344: client connect
+127.0.0.1:56356: client connect
+127.0.0.1:56328: server connect 3.173.21.63:443
+127.0.0.1:56318: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56364: client connect
+127.0.0.1:56338: server connect 3.173.21.63:443
+127.0.0.1:56356: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:56356: CONNECT 2600:9000:2716:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:56318: client disconnect
+127.0.0.1:56340: server connect 3.173.21.63:443
+127.0.0.1:56318: server disconnect 3.173.21.63:443
+127.0.0.1:56344: server connect 3.173.21.63:443
+127.0.0.1:56356: client disconnect
+127.0.0.1:56366: client connect
+127.0.0.1:56366: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:56366: CONNECT 2600:9000:2717:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:56366: client disconnect
+127.0.0.1:56328: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56380: client connect
+127.0.0.1:56328: client disconnect
+127.0.0.1:56380: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:56380: CONNECT 2600:9000:2715:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:56328: server disconnect 3.173.21.63:443
+127.0.0.1:56380: client disconnect
+127.0.0.1:56344: Client TLS handshake failed. The client does not trust the proxy's certificate for hif-leim.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56344: client disconnect
+127.0.0.1:56344: server disconnect 3.173.21.63:443
+127.0.0.1:56338: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56338: client disconnect
+127.0.0.1:56338: server disconnect 3.173.21.63:443
+127.0.0.1:56340: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56340: client disconnect
+127.0.0.1:56340: server disconnect 3.173.21.63:443
+127.0.0.1:56364: server connect 152.136.248.158:443
+127.0.0.1:38372: client connect
+127.0.0.1:38372: server connect 163.181.246.194:443
+127.0.0.1:38376: client connect
+127.0.0.1:38372: Client TLS handshake failed. The client does not trust the proxy's certificate for gator.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38372: client disconnect
+127.0.0.1:38372: server disconnect 163.181.246.194:443
+127.0.0.1:38380: client connect
+127.0.0.1:38380: server connect 155.102.176.84:443
+127.0.0.1:38380: Client TLS handshake failed. The client does not trust the proxy's certificate for apmplus.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38380: client disconnect
+127.0.0.1:38380: server disconnect 155.102.176.84:443
+127.0.0.1:38396: client connect
+127.0.0.1:38396: server connect 155.102.176.84:443
+127.0.0.1:38396: Client TLS handshake failed. The client does not trust the proxy's certificate for apmplus.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38396: client disconnect
+127.0.0.1:38396: server disconnect 155.102.176.84:443
+127.0.0.1:38410: client connect
+127.0.0.1:38410: server connect 155.102.176.84:443
+127.0.0.1:38418: client connect
+127.0.0.1:38410: Client TLS handshake failed. The client does not trust the proxy's certificate for apmplus.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38410: client disconnect
+127.0.0.1:38410: server disconnect 155.102.176.84:443
+127.0.0.1:38418: server connect 155.102.176.84:443
+127.0.0.1:56364: Client TLS handshake failed. The client does not trust the proxy's certificate for fp-it.fengkongcloud.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56364: client disconnect
+127.0.0.1:56364: server disconnect 152.136.248.158:443
+127.0.0.1:38376: server connect 43.179.174.38:443
+127.0.0.1:38418: Client TLS handshake failed. The client does not trust the proxy's certificate for apmplus.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38418: client disconnect
+127.0.0.1:38418: server disconnect 155.102.176.84:443
+127.0.0.1:38430: client connect
+127.0.0.1:38430: server connect 155.102.176.84:443
+127.0.0.1:38430: Client TLS handshake failed. The client does not trust the proxy's certificate for apmplus.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38430: client disconnect
+127.0.0.1:38430: server disconnect 155.102.176.84:443
+127.0.0.1:38440: client connect
+127.0.0.1:38440: server connect 155.102.176.84:443
+127.0.0.1:38440: Client TLS handshake failed. The client does not trust the proxy's certificate for apmplus.volces.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38440: client disconnect
+127.0.0.1:38440: server disconnect 155.102.176.84:443
+127.0.0.1:38444: client connect
+127.0.0.1:38450: client connect
+127.0.0.1:38450: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:38450: CONNECT 2600:9000:2716:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:38450: client disconnect
+127.0.0.1:38444: server connect 3.173.21.63:443
+127.0.0.1:38460: client connect
+127.0.0.1:38460: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:38460: CONNECT 2600:9000:2717:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:38376: Client TLS handshake failed. The client does not trust the proxy's certificate for log-auth.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38376: client disconnect
+127.0.0.1:38460: client disconnect
+127.0.0.1:38376: server disconnect 43.179.174.38:443
+127.0.0.1:38462: client connect
+127.0.0.1:38462: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:38462: CONNECT 2600:9000:2715:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:38462: client disconnect
+127.0.0.1:38444: Client TLS handshake failed. The client does not trust the proxy's certificate for hif-leim.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38444: client disconnect
+127.0.0.1:38444: server disconnect 3.173.21.63:443
+127.0.0.1:38472: client connect
+127.0.0.1:38472: server connect 172.217.114.4:443
+127.0.0.1:38472: Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:38472: client disconnect
+127.0.0.1:38472: server disconnect 172.217.114.4:443
+127.0.0.1:56504: client connect
+127.0.0.1:56520: client connect
+127.0.0.1:56504: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:56504: CONNECT 2001:4860:482c:7700:::443
+              << 502 Bad Gateway 81b
+127.0.0.1:56504: client disconnect
+127.0.0.1:56534: client connect
+127.0.0.1:56520: server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:56534: server connect 142.251.150.119:443
+127.0.0.1:56520: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+127.0.0.1:56520: server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:56520: client disconnect
+127.0.0.1:56534: Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:56534: client disconnect
+127.0.0.1:56534: server disconnect 142.251.150.119:443
+127.0.0.1:56536: client connect
+127.0.0.1:56536: server connect www.google.com:80 (142.251.152.119:80)
+127.0.0.1:56536: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+127.0.0.1:56536: server disconnect www.google.com:80 (142.251.152.119:80)
+127.0.0.1:56536: client disconnect
+127.0.0.1:51962: client connect
+127.0.0.1:51962: server connect 192.179.25.188:5228
+127.0.0.1:51962: Client TLS handshake failed. The client does not trust the proxy's certificate for mtalk.google.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:51962: client disconnect
+127.0.0.1:51962: server disconnect 192.179.25.188:5228
+127.0.0.1:51972: client connect
+127.0.0.1:51972: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:51972: CONNECT 2607:f8b0:4023:3c03::bc:5228
+              << 502 Bad Gateway 84b
+127.0.0.1:51972: client disconnect
+127.0.0.1:47896: client connect
+127.0.0.1:47896: server connect 172.217.113.4:443
+127.0.0.1:47896: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:47896: client disconnect
+127.0.0.1:47896: server disconnect 172.217.113.4:443
+127.0.0.1:47906: client connect
+127.0.0.1:47906: server connect 172.217.112.4:443
+127.0.0.1:47906: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:47906: client disconnect
+127.0.0.1:47906: server disconnect 172.217.112.4:443
+127.0.0.1:47908: client connect
+127.0.0.1:47908: server connect 172.217.119.4:443
+127.0.0.1:47908: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:47908: client disconnect
+127.0.0.1:47908: server disconnect 172.217.119.4:443
+127.0.0.1:47912: client connect
+127.0.0.1:47912: server connect 172.217.116.4:443
+127.0.0.1:47912: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:47912: client disconnect
+127.0.0.1:47912: server disconnect 172.217.116.4:443
+127.0.0.1:47928: client connect
+127.0.0.1:47928: server connect 172.217.118.4:443
+127.0.0.1:47928: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:47928: client disconnect
+127.0.0.1:47928: server disconnect 172.217.118.4:443
+127.0.0.1:47938: client connect
+127.0.0.1:47938: server connect 172.217.115.4:443
+127.0.0.1:47938: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:47938: client disconnect
+127.0.0.1:47938: server disconnect 172.217.115.4:443
+127.0.0.1:47948: client connect
+127.0.0.1:47948: server connect 172.217.114.4:443
+127.0.0.1:47948: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:47948: client disconnect
+127.0.0.1:47948: server disconnect 172.217.114.4:443
+127.0.0.1:47958: client connect
+127.0.0.1:47958: server connect 172.217.117.4:443
+127.0.0.1:47958: Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:47958: client disconnect
+127.0.0.1:47958: server disconnect 172.217.117.4:443
+127.0.0.1:47970: client connect
+127.0.0.1:47970: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:47970: CONNECT 2001:4860:4841:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:47970: client disconnect
+127.0.0.1:47974: client connect
+127.0.0.1:47974: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:47974: CONNECT 2001:4860:4844:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:47974: client disconnect
+127.0.0.1:47988: client connect
+127.0.0.1:47988: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:47988: CONNECT 2001:4860:4843:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:47988: client disconnect
+127.0.0.1:47990: client connect
+127.0.0.1:47990: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:47990: CONNECT 2001:4860:4840:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:47990: client disconnect
+127.0.0.1:47998: client connect
+127.0.0.1:47998: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:47998: CONNECT 2001:4860:4847:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:47998: client disconnect
+127.0.0.1:48012: client connect
+127.0.0.1:48012: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48012: CONNECT 2001:4860:4842:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48012: client disconnect
+127.0.0.1:48014: client connect
+127.0.0.1:48014: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48014: CONNECT 2001:4860:4845:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48014: client disconnect
+127.0.0.1:48028: client connect
+127.0.0.1:48028: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:48028: CONNECT 2001:4860:4846:400:::443
+              << 502 Bad Gateway 80b
+127.0.0.1:48028: client disconnect
+127.0.0.1:48034: client connect
+127.0.0.1:48034: server connect 223.76.176.141:443
+127.0.0.1:48036: client connect
+127.0.0.1:48044: client connect
+127.0.0.1:48044: server connect 3.173.21.63:443
+127.0.0.1:48044: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48044: client disconnect
+127.0.0.1:48044: server disconnect 3.173.21.63:443
+127.0.0.1:48036: server connect 43.179.210.37:443
+127.0.0.1:48036: Client TLS handshake failed. The client does not trust the proxy's certificate for cfgc.zztfly.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48036: client disconnect
+127.0.0.1:48036: server disconnect 43.179.210.37:443
+127.0.0.1:48054: client connect
+127.0.0.1:48054: server connect 3.173.21.63:443
+127.0.0.1:48054: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:48054: client disconnect
+127.0.0.1:48054: server disconnect 3.173.21.63:443
+127.0.0.1:44260: client connect
+127.0.0.1:44260: server connect 3.173.21.63:443
+127.0.0.1:44260: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:44260: client disconnect
+127.0.0.1:44260: server disconnect 3.173.21.63:443
+127.0.0.1:44266: client connect
+127.0.0.1:44266: server connect 3.173.21.63:443
+127.0.0.1:44266: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:44266: client disconnect
+127.0.0.1:44266: server disconnect 3.173.21.63:443
+127.0.0.1:44268: client connect
+127.0.0.1:44268: server connect 3.173.21.63:443
+127.0.0.1:44268: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:44268: client disconnect
+127.0.0.1:44268: server disconnect 3.173.21.63:443
+127.0.0.1:44280: client connect
+127.0.0.1:44290: client connect
+127.0.0.1:44290: server connect 3.173.21.63:443
+127.0.0.1:44290: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:44290: client disconnect
+127.0.0.1:44290: server disconnect 3.173.21.63:443
+127.0.0.1:44296: client connect
+127.0.0.1:44302: client connect
+127.0.0.1:44314: client connect
+127.0.0.1:44314: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:44314: CONNECT 2600:9000:2716:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:44296: server connect 3.173.21.63:443
+127.0.0.1:44324: client connect
+127.0.0.1:44302: server connect 3.173.21.63:443
+127.0.0.1:44314: client disconnect
+127.0.0.1:44334: client connect
+127.0.0.1:44334: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:44334: CONNECT 2600:9000:2717:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:44324: server connect 3.173.21.63:443
+127.0.0.1:44334: client disconnect
+127.0.0.1:44336: client connect
+127.0.0.1:44296: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:44336: error establishing server connection: [Errno 101] Network is unreachable
+127.0.0.1:44336: CONNECT 2600:9000:2715:0:3d00:c8:4:9d02:443
+              << 502 Bad Gateway 91b
+127.0.0.1:44296: client disconnect
+127.0.0.1:44296: server disconnect 3.173.21.63:443
+127.0.0.1:44336: client disconnect
+127.0.0.1:44324: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:44324: client disconnect
+127.0.0.1:44324: server disconnect 3.173.21.63:443
+127.0.0.1:44302: Client TLS handshake failed. The client does not trust the proxy's certificate for chat.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:44302: client disconnect
+127.0.0.1:44302: server disconnect 3.173.21.63:443
+127.0.0.1:44352: client connect
+127.0.0.1:44352: server connect 3.173.21.63:443
+127.0.0.1:44362: client connect
+127.0.0.1:44352: Client TLS handshake failed. The client does not trust the proxy's certificate for hif-leim.deepseek.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:44352: client disconnect
+127.0.0.1:44352: server disconnect 3.173.21.63:443
+127.0.0.1:44362: server connect 152.136.248.239:443
+127.0.0.1:44362: Client TLS handshake failed. The client does not trust the proxy's certificate for fp-it.fengkongcloud.com (OpenSSL Error([('SSL routines', '', 'ssl/tls alert certificate unknown')]))
+127.0.0.1:44362: client disconnect
+127.0.0.1:44362: server disconnect 152.136.248.239:443
+127.0.0.1:44280: server connect 1.194.217.10:443
+127.0.0.1:44280: client disconnect
+127.0.0.1:44280: server disconnect 1.194.217.10:443
+127.0.0.1:49728: Server TLS handshake failed. connection closed
+127.0.0.1:48034: Server TLS handshake failed. connection closed
+127.0.0.1:52204: Server TLS handshake failed. connection closed
+127.0.0.1:49728: Unable to establish TLS connection with server (connection closed). Trying to establish TLS with client anyway.
+127.0.0.1:48034: Unable to establish TLS connection with server (connection closed). Trying to establish TLS with client anyway.
+127.0.0.1:52204: Unable to establish TLS connection with server (connection closed). Trying to establish TLS with client anyway.
