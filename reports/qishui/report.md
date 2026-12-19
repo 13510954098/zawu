@@ -4,8 +4,8 @@
 ## 身份
 - 包名 `com.luna.music`，v22.1.0（versionCode 100221030）
 - minSdk 21 / targetSdk 30 / compileSdk 34
-- 大小 120.11 MB，SHA-256 `2dc3e6e5faf39c718296d8c471c2a1d5fb10a019ca421df19a7cd9aadff90fef`
-- MD5 `12ec1ea0dd438ffc232a533e56053220`
+- 大小 125.49 MB，SHA-256 `4ebab12053d710b3c7ec6262441f9cfd1238f0c92b9626c98181ea5eaea9ee2e`
+- MD5 `c5a7c846e784ce7d5f4f51a8c88a1fec`
 
 ### 签名
 - 主体：`C=CN, ST=Sh, L=Sh, O=Luna, OU=Luna, CN=Luna`
@@ -17,8 +17,8 @@
 - DEX 合计 221.2 MB，类描述符约 180128 个
 - Flutter：未发现（flutter_assets=False, libflutter.so=False, libapp.so=False）
 - 其他运行时特征：RN=False, Hermes=False, Unity=False, TBS/X5=False
-- 原生库 150 个：`libaudioeffect.so`(5220KB)、`libsscronet.so`(3529KB)、`libbmf_hydra.so`(3377KB)、`liblynx.so`(2819KB)、`libttffmpeg.so`(2785KB)、`libttquic.so`(2774KB)、`libmetasec_ml.so`(2579KB)、`libbytenn.so`(2221KB)、`libbdbadger.so`(2068KB)、`libbmf_hydra_lite.so`(2006KB)、`libttmplayer.so`(1987KB)、`libavmdlv2.so`(1805KB)、`libpreload.so`(1725KB)、`liblivestrategy.so`(1657KB)
-- ABI：armeabi-v7a
+- 原生库 155 个：`libaudioeffect.so`(7541KB)、`libsscronet.so`(6012KB)、`liblynx.so`(4399KB)、`libbmf_hydra.so`(4282KB)、`libttquic.so`(4046KB)、`libttffmpeg.so`(3689KB)、`libmetasec_ml.so`(3576KB)、`libbytenn.so`(3074KB)、`libbdbadger.so`(3063KB)、`libttmplayer.so`(2950KB)、`libavmdlv2.so`(2658KB)、`libmali_gpu_perf_counter.so`(2530KB)、`liblivestrategy.so`(2466KB)、`libpreload.so`(2417KB)
+- ABI：arm64-v8a
 
 ## 第三方 SDK / 基础库（按类数）
 | 名称 | 类数 |
@@ -134,10 +134,11 @@
 - `appid`×711、`accesskey`×311、`app_id`×243、`secretkey`×202、`appkey`×79、`access_key`×78、`hmackey`×51、`aeskey`×23、`app_key`×20、`secret_key`×16、`appsecret`×9、`app-id`×5
 
 ## 加固指纹（apkid）
-- 加固壳（packer）: DexGuard ×1
-- 保护器/SDK 特征（protector）: Xiaomi Security Open Service Client SDK ×1
-- 反虚拟机（anti_vm）: Build.MANUFACTURER check ×18、SIM operator check ×10、Build.MODEL check ×9、Build.FINGERPRINT check ×8、Build.BOARD check ×7、possible Build.SERIAL check ×7、network operator name check ×7、Build.PRODUCT check ×5、ro.kernel.qemu check ×2、subscriber ID check ×2
-- 编译器（compiler）: r8 ×21
+- packer: DexGuard ×1
+- protector: Xiaomi Security Open Service Client SDK ×1
+- anti_vm: Build.MANUFACTURER check ×18、SIM operator check ×10、Build.MODEL check ×9、Build.FINGERPRINT check ×8、Build.BOARD check ×7、network operator name check ×7、possible Build.SERIAL check ×7、Build.PRODUCT check ×5、subscriber ID check ×2、ro.kernel.qemu check ×2
+- anti_hook: syscalls ×7
+- compiler: r8 ×21
 
 ## 局限
 - 静态结论；运行期行为需设备或抓包证据。签名仅做 v2/v3 块与证书主体提取，未做密码学验签。

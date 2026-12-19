@@ -1,8 +1,8 @@
 {
   "apk": {
-    "bytes": 125943236,
-    "sha256": "2dc3e6e5faf39c718296d8c471c2a1d5fb10a019ca421df19a7cd9aadff90fef",
-    "md5": "12ec1ea0dd438ffc232a533e56053220"
+    "bytes": 131583562,
+    "sha256": "4ebab12053d710b3c7ec6262441f9cfd1238f0c92b9626c98181ea5eaea9ee2e",
+    "md5": "c5a7c846e784ce7d5f4f51a8c88a1fec"
   },
   "manifest": {
     "permissions": [
@@ -4421,7 +4421,7 @@
     "app_class": "com.luna.biz.main.application.MainApplication"
   },
   "dex": {
-    "bytes": 231920404,
+    "bytes": 231920412,
     "class_count": 180128,
     "top_p2": [
       [
@@ -4671,903 +4671,933 @@
   "native_libs": {
     "libtttext_lite.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 222968
+      "bytes": 313720
     },
     "liblivestrategy.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 1697468
+      "bytes": 2525304
+    },
+    "libnpth_fp_unw.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 6112
     },
     "libsysoptimizer_early.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 38840
+      "bytes": 68120
     },
     "libanimax_bytevc1.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 22060
+      "bytes": 51216
     },
     "libvcbasekit.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 194292
+      "bytes": 264328
     },
     "libyuv.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 165664
+      "bytes": 215112
     },
     "libvctfo.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 13904
+      "bytes": 18184
     },
     "libpangleflipped.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 9756
+      "bytes": 10064
     },
     "libavmdlbase.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 30296
+      "bytes": 34568
+    },
+    "libsysoptimizer_qape.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 51408
     },
     "libgodzilla-sysopt.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 99988
+      "bytes": 34616
     },
     "libnativelog.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 616720
+      "bytes": 986240
     },
     "libbytehook.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 42692
+      "bytes": 57760
     },
     "libttheif_dec.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 354088
+      "bytes": 543000
     },
     "libmaparmor.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 9600
+      "bytes": 5824
     },
     "libserval_svg.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 76480
+      "bytes": 135296
     },
     "libttmaudioprocess.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 743236
+      "bytes": 1165536
     },
     "libnpth_unw.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 21004
+      "bytes": 26016
     },
     "libnative-filters.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 13944
+      "bytes": 34824
     },
     "libnpth_xasan.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 2852
+      "bytes": 40984
     },
     "libliveplayer.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 644888
+      "bytes": 1034504
     },
     "libnative_badger_log.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 178616
+      "bytes": 314616
     },
     "libworker.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 157248
+      "bytes": 313400
     },
     "libpanglearmor.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 153072
+      "bytes": 251120
     },
     "libttcrypto.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 829688
+      "bytes": 1240008
     },
     "libttquic.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 2840856
+      "bytes": 4143840
     },
     "libtt_ugen_layout.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 222336
+      "bytes": 360968
     },
     "libkryptonaudioeffect.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 34400
+      "bytes": 36848
     },
     "libfile_hook.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 162132
+      "bytes": 276248
     },
     "libwhisper.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 46620
+      "bytes": 38584
     },
     "lib_jbmf.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 91684
+      "bytes": 149560
     },
     "libnpth_dl.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 24312
+      "bytes": 27352
     },
     "libbdsword.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 63472
+      "bytes": 59760
     },
     "libluna-native-express.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 223056
+      "bytes": 374896
     },
     "libnpth_tls_monitor.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 11840
+      "bytes": 15904
     },
     "libc++_shared.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 554808
+      "bytes": 911696
     },
     "libalog.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 38768
+      "bytes": 55720
     },
     "libbmf_hydra.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 3458744
+      "bytes": 4385064
     },
     "librelaxui.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 71304
+      "bytes": 133144
     },
     "libttboringssl.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 247788
+      "bytes": 380208
     },
     "liblynx_text_service.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 38524
+      "bytes": 84048
     },
     "libquick.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 420228
+      "bytes": 1935848
     },
     "libnpth_bt.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 5312
+      "bytes": 7344
     },
     "libsoloader.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 38720
+      "bytes": 67736
     },
     "libCtaApiLib.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 556460
+      "bytes": 939544
     },
     "libnpth.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 110092
+      "bytes": 182784
     },
     "libvideodec.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 38552
+      "bytes": 51224
     },
     "libvcnverifylite.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 13860
+      "bytes": 34640
     },
     "libbmf_module_sdk.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 243384
+      "bytes": 411784
     },
     "liblynx_service_api.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 22112
+      "bytes": 51216
     },
     "libaudio_effect_bridge.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 18008
+      "bytes": 34848
     },
     "libmannorarmor.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 48108
+      "bytes": 72528
     },
     "libkryptonaurum.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 128696
+      "bytes": 198896
     },
     "libapplog_rust.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 365900
+      "bytes": 525352
     },
     "libanimax.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 448260
+      "bytes": 690520
     },
     "libflipped.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 5180
+      "bytes": 7384
     },
     "libbmf_mods.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 104024
+      "bytes": 133152
     },
     "liblynxtrace.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 346616
+      "bytes": 577128
     },
     "libbdbadger.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 2118556
+      "bytes": 3136640
     },
     "libnative_classloader.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 18008
+      "bytes": 22464
     },
     "libbdmpg123.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 137056
+      "bytes": 150136
     },
     "liblynxsecurity.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 38536
+      "bytes": 51144
     },
     "libisecgm.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 349812
+      "bytes": 509936
     },
     "libgeckox_bspatch.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 74360
+      "bytes": 119768
     },
     "libutils_ext.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 5800
+      "bytes": 18360
     },
     "libnpth_vm_monitor.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 35424
+      "bytes": 55968
+    },
+    "libmali_gpu_perf_counter.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 2590736
+    },
+    "libsnapdragon_services_qape.qti.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 520576
     },
     "libbmf_hydra_lite.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 2055140
+      "bytes": 2440616
     },
     "libshadowhook_nothing.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 704
+      "bytes": 1112
     },
     "libByteVC1_dec.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 478180
+      "bytes": 478608
     },
     "libTuringYuvUtils.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 5820
+      "bytes": 8264
     },
     "liblynx.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 2887448
+      "bytes": 4505488
     },
     "libnapi.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 149076
+      "bytes": 280672
     },
     "libnpth_logcat.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 15788
+      "bytes": 16856
     },
     "libsharewind.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 21988
+      "bytes": 67608
     },
     "liblynx_v8_bridge.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 63140
+      "bytes": 117040
     },
     "libttmplayer.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 2035688
+      "bytes": 3020904
     },
     "libshadowhook.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 79276
+      "bytes": 102128
     },
     "libEncryptor.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 79480
+      "bytes": 75744
     },
     "libwcdb.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 607904
+      "bytes": 976832
     },
     "libkrypton.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 1186064
+      "bytes": 1723616
     },
     "libbdheif.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 63960
+      "bytes": 101920
     },
     "libjarvis-experience-metric.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 38692
+      "bytes": 51432
     },
     "libnpth_fd_tracker.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 25900
+      "bytes": 39472
     },
     "libanimax_textra.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 34348
+      "bytes": 83984
     },
     "libnpth_dumper.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 73428
+      "bytes": 106280
     },
     "libbyteVC2dec.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 441356
+      "bytes": 527752
     },
     "libkeva.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 153604
+      "bytes": 215680
     },
     "libtobEmbedEncrypt.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 18352
+      "bytes": 10504
     },
     "libimagepipeline.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 165584
+      "bytes": 264328
     },
     "libandroidx.graphics.path.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 7252
+      "bytes": 10096
     },
     "libvcn.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 145036
+      "bytes": 247728
     },
     "libwatson.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 26200
+      "bytes": 26448
     },
     "libsliver.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 87720
+      "bytes": 83984
     },
     "libbdzstd.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 181836
+      "bytes": 227152
     },
     "librelax.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 973436
+      "bytes": 1527536
     },
     "libbytenn.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 2275004
+      "bytes": 3147800
     },
     "libnpth_ref_monitor.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 19960
+      "bytes": 28040
     },
     "libavmdlv2.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 1849324
+      "bytes": 2722400
     },
     "libspeechengine.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 908352
+      "bytes": 983872
     },
     "libanimax_napi.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 34468
+      "bytes": 84104
     },
     "libstatic-webp.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 534612
+      "bytes": 592848
     },
     "liblynxbase.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 149596
+      "bytes": 232224
     },
     "libpreload.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 1767044
+      "bytes": 2475976
     },
     "libttmpaflns.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 42688
+      "bytes": 67576
     },
     "libliveplayer2.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 1560844
+      "bytes": 2022160
     },
     "libnpth_repair.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 21004
+      "bytes": 27896
     },
     "libBYTE_AUDIO_TUNER_CAPI_LITE.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 599732
+      "bytes": 632728
     },
     "libweibosdkcore.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 21752
+      "bytes": 26136
     },
     "libgkfs.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 108204
+      "bytes": 215160
     },
     "libaudio_fingerprint_sdk.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 292380
+      "bytes": 374728
     },
     "libgecko_encrypt.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 13948
+      "bytes": 10008
     },
     "libhotfix-opt.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 26324
+      "bytes": 22600
     },
     "libjato.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 614016
+      "bytes": 1218408
     },
     "libdelta.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 22144
+      "bytes": 34656
     },
     "libttffmpeg.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 2852636
+      "bytes": 3777848
     },
     "libvcnverify.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 9720
+      "bytes": 18184
     },
     "libwasm.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 1140400
+      "bytes": 1067160
     },
     "libiesapplogger.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 42584
+      "bytes": 67616
     },
     "libmedecrypter.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 120544
+      "bytes": 194792
     },
     "lib_jhmp.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 71204
+      "bytes": 116784
     },
     "libsysoptimizer.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 559432
+      "bytes": 675008
     },
     "libzstd-jni-decompress.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 65428
+      "bytes": 88536
     },
     "libnpth_heap_tracker.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 39612
+      "bytes": 67048
     },
     "libskity.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 1042084
+      "bytes": 1558808
     },
     "libturbo.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 30472
+      "bytes": 51312
     },
     "libPglbizssdk_ml.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 552820
+      "bytes": 866464
     },
     "libart_sym.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 126224
+      "bytes": 179736
     },
     "libnpth_unwind.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 150588
+      "bytes": 221960
     },
     "libprofiler.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 275364
+      "bytes": 471424
     },
     "liblynxservice.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 13920
+      "bytes": 51224
     },
     "libbuffer.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 18000
+      "bytes": 18184
+    },
+    "libsnapdragon_services_adk.qti.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 415264
     },
     "libttmplayer_lite.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 1161536
+      "bytes": 1502480
     },
     "libbdvideouploader.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 694092
+      "bytes": 1149296
     },
     "libhdiffpatch.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 100128
+      "bytes": 125232
     },
     "libttmverifylite.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 13920
+      "bytes": 34736
     },
     "liblynx_krypton.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 30304
+      "bytes": 51144
     },
     "libttmverify.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 9720
+      "bytes": 18184
     },
     "libTTWebViewSdkFlipped.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 6780
+      "bytes": 8744
     },
     "libCoreCpt.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 290360
+      "bytes": 476856
     },
     "libaudioeffect.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 5345968
+      "bytes": 7722648
     },
     "libavmdl_lite.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 423536
+      "bytes": 747584
     },
     "libtexturerender_native.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 46680
+      "bytes": 67480
     },
     "libcoversong_sdk.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 91732
+      "bytes": 108584
     },
     "libhmp.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 227872
+      "bytes": 363776
     },
     "libmetasec_ml.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 2640896
+      "bytes": 3661928
     },
     "libsscronet.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 3614100
+      "bytes": 6156984
     },
     "libsafe-mode-native-lib.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 13904
+      "bytes": 10064
     },
     "libinterstellar.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 8628
+      "bytes": 12016
     },
     "libmonitorcollector-lib.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 182120
+      "bytes": 313744
     },
     "libart_method_ext.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 9996
+      "bytes": 18560
     },
     "libgifimage.so": {
       "abis": [
-        "armeabi-v7a"
+        "arm64-v8a"
       ],
-      "bytes": 26496
+      "bytes": 51696
     }
   },
   "sdks": [
@@ -6155,7 +6185,7 @@
     "notes": [],
     "cert_issuer": "C=CN, ST=Sh, L=Sh, O=Luna, OU=Luna, CN=Luna",
     "cert_serial": "6F53017F",
-    "entries": 6467
+    "entries": 6472
   },
   "apkid": {
     "packer": [
@@ -6170,17 +6200,20 @@
       "Build.MODEL check ×9",
       "Build.FINGERPRINT check ×8",
       "Build.BOARD check ×7",
-      "possible Build.SERIAL check ×7",
       "network operator name check ×7",
+      "possible Build.SERIAL check ×7",
       "Build.PRODUCT check ×5",
-      "ro.kernel.qemu check ×2",
       "subscriber ID check ×2",
-      "network interface name check ×1",
+      "ro.kernel.qemu check ×2",
       "Build.HARDWARE check ×1",
       "Build.TAGS check ×1",
       "device ID check ×1",
       "ro.product.device check ×1",
-      "emulator file check ×1"
+      "emulator file check ×1",
+      "network interface name check ×1"
+    ],
+    "anti_hook": [
+      "syscalls ×7"
     ],
     "compiler": [
       "r8 ×21"
