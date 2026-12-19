@@ -1,0 +1,248 @@
+name: RE-音乐App 反编译矩阵（汽水音乐 × 酷狗概念版）
+
+# 全部重活都在 GitHub Actions runner（ubuntu-latest，4C/16GB）上跑，本地/云主机不做反编译：
+#   下载 APK -> apktool 解包 -> jadx 全量反编译 -> 静态首轮报告 / 摘要 / 深扫 -> 推回本分支 reports/<app>/
+# 矩阵：两个 App 并行（fail-fast=false，互不影响）；Flutter/Dart(blutter) 仅在检出 libapp.so 时自动启用。
+# 进度用 /tmp/hb.sh 心跳提交到本分支（同一分支两个 job 各自写自己的 reports/<app>/，rebase 重试防冲突）。
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/re-music-matrix.yml'
+      - 're/qishui-kugou/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: re-music-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  decompile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - app: qishui
+            title: 汽水音乐
+            pkg: com.luna.music
+            url: 'https://server-m.pp.cn/download/apk?ch=jrtt_direct_dl&ch_src=wdj_web&productId=2011&custom=0&fr=android&appId=8330567'
+          - app: kugou-lite
+            title: 酷狗概念版
+            pkg: com.kugou.android.lite
+            url: 'https://server-m.pp.cn/download/apk?ch=jrtt_direct_dl&ch_src=wdj_web&productId=2011&custom=0&fr=android&appId=8074843'
+    env:
+      APP: ${{ matrix.app }}
+      TITLE: ${{ matrix.title }}
+      PKG: ${{ matrix.pkg }}
+      APK_URL: ${{ matrix.url }}
+    steps:
+      - name: Checkout（全历史，便于 rebase 重试）
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 0. Bootstrap（分支 + 心跳脚本）
+        run: |
+          set -e
+          export BRANCH="${GITHUB_REF_NAME}"
+          git checkout -B "$BRANCH" >/dev/null 2>&1 || true
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          echo "BRANCH=$BRANCH" >> "$GITHUB_ENV"
+          mkdir -p "reports/$APP" work
+          cat > /tmp/hb.sh <<'HB'
+          #!/usr/bin/env bash
+          cd "$GITHUB_WORKSPACE" || exit 0
+          APP="$1"; shift
+          echo "[$(date -u +%H:%M:%S)] $*" >> "reports/$APP/progress.log"
+          for i in 1 2 3 4 5 6; do
+            git add -A "reports/$APP" 2>/dev/null || true
+            git commit -q -m "hb($APP): $*" 2>/dev/null || true
+            git fetch -q origin "$BRANCH" 2>/dev/null || true
+            git rebase -q "origin/$BRANCH" >/dev/null 2>&1 || { git rebase --abort >/dev/null 2>&1; sleep 2; continue; }
+            if git push -q origin "HEAD:refs/heads/$BRANCH" 2>/dev/null; then exit 0; fi
+            sleep 3
+          done
+          HB
+          chmod +x /tmp/hb.sh
+          /tmp/hb.sh "$APP" "bootstrap $(date -u +%FT%TZ) cpu=$(nproc) mem=$(free -g | awk '/Mem:/{print $2}')G"
+
+      - name: Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: 1. 工具链（apktool 3.0.3 / jadx 1.5.7 / apkid，固定版本 + SHA256 校验）
+        run: |
+          set -e
+          sudo apt-get update -qq || true
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq unzip curl openssl >/dev/null
+          curl -fsSL --retry 3 -o /tmp/apktool.jar https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar
+          echo 'dbf930b076c6b9be08d57c449cacefc3bdd6b71ebd59b3066fc0e1f5b14f9423  /tmp/apktool.jar' | sha256sum -c -
+          sudo mv /tmp/apktool.jar /opt/apktool.jar
+          printf '#!/bin/sh\nexec java -Xmx2g -jar /opt/apktool.jar "$@"\n' | sudo tee /usr/local/bin/apktool >/dev/null
+          sudo chmod +x /usr/local/bin/apktool
+          curl -fsSL --retry 3 -o /tmp/jadx.zip https://github.com/skylot/jadx/releases/download/v1.5.7/jadx-1.5.7.zip
+          echo '1755e4242ade71a077438723689f404079592ec7764a3a0572f98fef94ebcbf3  /tmp/jadx.zip' | sha256sum -c -
+          sudo rm -rf /opt/jadx && sudo mkdir -p /opt/jadx && sudo unzip -q /tmp/jadx.zip -d /opt/jadx
+          sudo ln -sf /opt/jadx/bin/jadx /usr/local/bin/jadx
+          pip3 install --break-system-packages -q apkid pyelftools || true
+          java -version 2>&1 | head -1
+          apktool --version 2>&1 | head -1
+          jadx --version 2>&1 | head -1
+          /tmp/hb.sh "$APP" toolchain-ready
+
+      - name: 2. 下载 APK 并记录哈希
+        run: |
+          set -e
+          curl -fsSL --retry 3 --max-time 900 -o work/app.apk "$APK_URL"
+          ls -lh work/app.apk | tee -a "reports/$APP/progress.log"
+          { sha256sum work/app.apk; md5sum work/app.apk; } | tee "reports/$APP/sha256.txt"
+          /tmp/hb.sh "$APP" downloaded
+
+      - name: 3. apktool 解包 + apkid 加固指纹 + 包名校验
+        run: |
+          set -e
+          apktool d -f -s -o work/decoded work/app.apk > work/apktool.log 2>&1
+          apkid -j work/app.apk > work/apkid.json 2>/dev/null || echo '{}' > work/apkid.json
+          python3 - <<'PY'
+          import re, os, sys
+          x = open('work/decoded/AndroidManifest.xml', encoding='utf-8', errors='ignore').read(4000)
+          m = re.search(r'package="([^"]+)"', x)
+          pkg = m.group(1) if m else ''
+          print('decoded package =', pkg, '| expect =', os.environ.get('PKG'))
+          sys.exit(0 if pkg == os.environ.get('PKG') else 1)
+          PY
+          /tmp/hb.sh "$APP" apktool-done
+
+      - name: 4. jadx 全量反编译（后台跑 + 60s 心跳）
+        run: |
+          export JAVA_OPTS='-Xmx12g'
+          ( timeout 4200 jadx -d work/jadx --no-res --show-bad-code -j "$(nproc)" work/app.apk > work/jadx.log 2>&1; echo "jadx_exit=$?" > work/jadx.status ) &
+          JPID=$!
+          while kill -0 "$JPID" 2>/dev/null; do sleep 60; /tmp/hb.sh "$APP" jadx-running; done
+          wait "$JPID" || true
+          cat work/jadx.status || true
+          echo "java_files=$(find work/jadx/sources -name '*.java' 2>/dev/null | wc -l)" | tee -a "reports/$APP/progress.log"
+          tail -3 work/jadx.log 2>/dev/null || true
+          /tmp/hb.sh "$APP" jadx-done
+
+      - name: 5. Dart AOT 深挖（仅当检出 libapp.so；blutter 尽力而为）
+        if: hashFiles('work/decoded/lib/arm64-v8a/libapp.so') != ''
+        continue-on-error: true
+        run: |
+          set +e
+          python3 re/qishui-kugou/dart_strings.py --decoded work/decoded --outdir work 2>&1 | tail -2
+          git clone --depth 1 https://github.com/worawit/blutter /opt/blutter
+          mkdir -p work/blutter
+          ( cd /opt/blutter && timeout 2400 python3 blutter.py "$GITHUB_WORKSPACE/work/decoded/lib/arm64-v8a" "$GITHUB_WORKSPACE/work/blutter" ) > work/blutter.log 2>&1
+          echo "blutter_exit=$?" | tee work/blutter.status
+          [ -f work/blutter/pp.txt ] && python3 re/qishui-kugou/dart_deep.py --pp work/blutter/pp.txt --blutter-log work/blutter.log --outdir work
+          [ -d work/blutter/asm ] && python3 re/qishui-kugou/dart_hot.py --blutter work/blutter --outdir work
+          /tmp/hb.sh "$APP" dart-done
+          exit 0
+
+      - name: 6. 静态首轮报告 + 摘要 + 深扫
+        run: |
+          set +e
+          python3 re/qishui-kugou/analyze_apk.py --apk work/app.apk --decoded work/decoded --apkid work/apkid.json --outdir work
+          echo "analyze_apk_exit=$?"
+          python3 re/qishui-kugou/static_summary.py work/decoded work/jadx/sources work/static-summary.md work/api-paths.txt
+          echo "static_summary_exit=$?"
+          python3 re/qishui-kugou/deep_scan.py --src work/jadx/sources --outdir work
+          echo "deep_scan_exit=$?"
+          /tmp/hb.sh "$APP" analysis-done
+
+      - name: 7. 归档到 reports/<app>/（含高价值源码摘录）
+        if: always()
+        run: |
+          set +e
+          D="reports/$APP"
+          mkdir -p "$D"
+          for f in report.md static-summary.md deep-findings.md facts.json domains.txt api-paths.txt apkid.json \
+                   jadx.status apktool.log blutter.log blutter.status dart-findings.md dart-deep.md dart-hot.md \
+                   dart-strings.txt highlights.txt; do
+            [ -f "work/$f" ] && cp "work/$f" "$D/$f"
+          done
+          [ -f work/sha256.txt ] && cp work/sha256.txt "$D/sha256.txt"
+          [ -f work/decoded/AndroidManifest.xml ] && cp work/decoded/AndroidManifest.xml "$D/AndroidManifest.xml"
+          [ -f work/jadx.log ] && tail -c 150000 work/jadx.log > "$D/jadx.log"
+          if [ -f work/highlights.txt ]; then
+            head -60 work/highlights.txt | while IFS= read -r rel; do
+              src="work/jadx/sources/$rel"
+              [ -f "$src" ] || continue
+              sz=$(stat -c%s "$src" 2>/dev/null || echo 9999999)
+              [ "$sz" -le 400000 ] || continue
+              dst="$D/src-highlights/$rel"
+              mkdir -p "$(dirname "$dst")"
+              cp "$src" "$dst"
+            done
+          fi
+          /tmp/hb.sh "$APP" report-collected
+
+      - name: 8. 上传产物（artifact，7 天）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: re-${{ matrix.app }}-${{ github.run_number }}
+          path: |
+            reports/${{ matrix.app }}
+            work/report.md
+            work/static-summary.md
+            work/deep-findings.md
+            work/facts.json
+            work/api-paths.txt
+            work/domains.txt
+            work/highlights.txt
+            work/apkid.json
+            work/blutter.log
+            work/jadx/sources
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: 9. Job Summary
+        if: always()
+        run: |
+          {
+            echo "### ${TITLE}（${APP}）静态反编译"
+            echo ""
+            head -c 60000 "reports/$APP/report.md" 2>/dev/null || true
+            echo ""
+            echo '---'
+            echo "分支：${BRANCH} ｜ 报告目录：reports/${APP}"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  digest:
+    needs: decompile
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 汇总两个 App 的总览 reports/README.md
+        run: |
+          set -e
+          export BRANCH="${GITHUB_REF_NAME}"
+          git checkout -B "$BRANCH" >/dev/null 2>&1 || true
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          python3 re/qishui-kugou/digest.py
+          git add reports/README.md
+          git commit -q -m "re(music): 汇总总览 reports/README.md" || true
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "$BRANCH" || true
+            git rebase -q "origin/$BRANCH" >/dev/null 2>&1 || git rebase --abort >/dev/null 2>&1 || true
+            if git push -q origin "HEAD:refs/heads/$BRANCH"; then break; fi
+            sleep 3
+          done
+      - name: Job Summary
+        if: always()
+        run: cat reports/README.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
