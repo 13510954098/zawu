@@ -7,14 +7,14 @@
 | 包名 | com.luna.music | com.kugou.android.lite |
 | 版本 | 22.1.0 | 5.3.4 |
 | versionCode | 100221030 | 11640 |
-| 大小 | 120.11 MB | 112.66 MB |
-| SHA-256 | 2dc3e6e5faf39c718296d8c471c2a1d5fb10a019ca421df19a7cd9aadff90fef | 801fc2ea4791c2f1dcb73f9ae21bd72161e2d2de4c243749b9587f501dbf9040 |
-| MD5 | 12ec1ea0dd438ffc232a533e56053220 | d9f4ea36baea4b3554d3b5fc5912e381 |
+| 大小 | 125.49 MB | 112.66 MB |
+| SHA-256 | 4ebab12053d710b3c7ec6262441f9cfd1238f0c92b9626c98181ea5eaea9ee2e | 801fc2ea4791c2f1dcb73f9ae21bd72161e2d2de4c243749b9587f501dbf9040 |
+| MD5 | c5a7c846e784ce7d5f4f51a8c88a1fec | d9f4ea36baea4b3554d3b5fc5912e381 |
 | DEX(MB) | 221.2 | 111.6 |
 | 类数 | 180128 | 103671 |
 | Flutter | False | False |
-| 原生库数 | 150 | 108 |
-| 加固/反调试(apkid) | packer:DexGuard; protector:Xiaomi Security Open Service Client SDK | obfuscator:Obfuscator-LLVM version 9.x; anti_debug:Debug.isDebuggerConnected() check; anti_hook:syscalls |
+| 原生库数 | 155 | 108 |
+| 加固/反调试(apkid) | packer:DexGuard; protector:Xiaomi Security Open Service Client SDK; anti_hook:syscalls | obfuscator:Obfuscator-LLVM version 9.x; anti_debug:Debug.isDebuggerConnected() check; anti_hook:syscalls |
 | 组件数 | 686 | 456 |
 | 导出组件数 | 75 | 51 |
 | 权限数 | 219 | 104 |
