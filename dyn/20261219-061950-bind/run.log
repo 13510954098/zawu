@@ -22,3 +22,10 @@ emu_pid=3745
 [06:21:34] emulator-up
 boot_ok_loop=2
 [06:21:47] boot-ok
+ca_hash=c8750f0d mode=bind
+Enforcing
+Permissive
+/tmp/c8750f0d.0: 1 file pushed, 0 skipped. 57.2 MB/s (4261 bytes in 0.000s)
+bind_exit=0
+-rw-r--r-- 1 root root 4261 2026-12-19 06:21 /system/etc/security/cacerts/c8750f0d.0
+[06:21:54] ca-push-ok
