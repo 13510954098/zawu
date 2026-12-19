@@ -32,3 +32,6 @@ OK: killing emulator, bye bye
 OK
 verity 重启后未回正
 [06:08:32] ca-reboot-timeout
+install_exit=1
+adb: device offline
+[06:08:36] install-failed
