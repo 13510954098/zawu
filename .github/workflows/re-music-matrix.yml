@@ -106,10 +106,24 @@ jobs:
           { sha256sum work/app.apk; md5sum work/app.apk; } | tee "reports/$APP/sha256.txt"
           /tmp/hb.sh "$APP" downloaded
 
-      - name: 3. apktool 解包 + apkid 加固指纹 + 包名校验
+      - name: 3. apktool 解包（3.0.3 → 失败则回退 2.12.1 / 跳过资源）+ apkid 加固指纹 + 包名校验
         run: |
           set -e
-          apktool d -f -s -o work/decoded work/app.apk > work/apktool.log 2>&1
+          DECODE_OK=0
+          apktool d -f -s -o work/decoded work/app.apk > work/apktool.log 2>&1 || DECODE_OK=$?
+          if [ "$DECODE_OK" != "0" ]; then
+            echo "=== apktool 3.0.3 失败（exit $DECODE_OK），改用 2.12.1 重试 ===" >> work/apktool.log
+            rm -rf work/decoded
+            curl -fsSL --retry 3 -o /tmp/apktool2.jar https://github.com/iBotPeaches/Apktool/releases/download/v2.12.1/apktool_2.12.1.jar
+            echo '66cf4524a4a45a7f56567d08b2c9b6ec237bcdd78cee69fd4a59c8a0243aeafa  /tmp/apktool2.jar' | sha256sum -c -
+            java -Xmx2g -jar /tmp/apktool2.jar d -f -s -o work/decoded work/app.apk >> work/apktool.log 2>&1 || true
+          fi
+          if [ ! -f work/decoded/AndroidManifest.xml ] || ! head -c 200 work/decoded/AndroidManifest.xml 2>/dev/null | grep -q '<'; then
+            echo "=== 仍无明文 Manifest，改用 2.12.1 -r（跳过资源）再试 ===" >> work/apktool.log
+            rm -rf work/decoded
+            java -Xmx2g -jar /tmp/apktool2.jar d -f -s -r -o work/decoded work/app.apk >> work/apktool.log 2>&1 || true
+          fi
+          ls work/decoded | head -30 >> work/apktool.log || true
           apkid -j work/app.apk > work/apkid.json 2>/dev/null || echo '{}' > work/apkid.json
           python3 - <<'PY'
           import re, os, sys
