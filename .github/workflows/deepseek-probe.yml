@@ -296,8 +296,14 @@ jobs:
           cat "dyn/$TS/install.log" >> "dyn/$TS/run.log" 2>/dev/null || true
           [ $RC -eq 0 ] || { /tmp/hb.sh "$TS" install-failed; exit 1; }
           timeout 30 adb shell pm list packages 2>/dev/null | grep -F "$PKG" >> "dyn/$TS/run.log" 2>/dev/null || true
-          timeout 60 adb shell am start -n "$PKG/.MainActivity" >> "dyn/$TS/run.log" 2>&1 || true
-          sleep 25
+          # ARM 转译下 shumei 原生线程偶发 SIGSEGV（libndk_translation JNI 蹦床里崩），活着就继续，死了就重拉最多 3 次
+          for attempt in 1 2 3; do
+            timeout 60 adb shell am start -n "$PKG/.MainActivity" >> "dyn/$TS/run.log" 2>&1 || true
+            sleep 25
+            PIDNOW=$(timeout 15 adb shell pidof "$PKG" 2>/dev/null | tr -d '\r')
+            echo "launch_attempt=$attempt pid=$PIDNOW" >> "dyn/$TS/run.log"
+            [ -n "$PIDNOW" ] && break
+          done
           timeout 30 adb exec-out screencap -p > "dyn/$TS/screen-launch.png" 2>/dev/null || true
           timeout 60 adb shell dumpsys activity activities 2>/dev/null | head -60 > "dyn/$TS/activity-top.txt" || true
           timeout 30 adb shell "uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; cat /sdcard/ui.xml" > "dyn/$TS/ui-launch.xml" 2>/dev/null || true
@@ -347,6 +353,12 @@ jobs:
           sys.exit(2)
           PY
           for i in $(seq 1 "$DUR"); do
+            # 进程如果没了（转译 SIGSEGV 等）就重拉一次
+            if [ -z "$(timeout 15 adb shell pidof $PKG 2>/dev/null | tr -d '\r')" ]; then
+              echo "relaunch@${i}m" >> "dyn/$TS/run.log"
+              timeout 60 adb shell am start -n "$PKG/.MainActivity" >> "dyn/$TS/run.log" 2>&1 || true
+              sleep 10
+            fi
             timeout 30 adb exec-out screencap -p > "dyn/$TS/screen-${i}m.png" 2>/dev/null || true
             timeout 30 adb shell "uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; cat /sdcard/ui.xml" > "dyn/$TS/ui-${i}m.xml" 2>/dev/null || true
             if [ "$i" = "1" ]; then
