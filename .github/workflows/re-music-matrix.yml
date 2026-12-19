@@ -101,7 +101,13 @@ jobs:
       - name: 2. 下载 APK 并记录哈希
         run: |
           set -e
-          curl -fsSL --retry 3 --max-time 900 -o work/app.apk "$APK_URL"
+          sudo apt-get install -y -qq aria2 >/dev/null 2>&1 || true
+          if command -v aria2c >/dev/null 2>&1; then
+            aria2c -x 16 -s 16 -k 1M --file-allocation=none --max-tries=5 --timeout=60 --dir=work --out=app.apk "$APK_URL" \
+              || curl -fsSL --retry 3 --max-time 900 -o work/app.apk "$APK_URL"
+          else
+            curl -fsSL --retry 3 --max-time 900 -o work/app.apk "$APK_URL"
+          fi
           ls -lh work/app.apk | tee -a "reports/$APP/progress.log"
           { sha256sum work/app.apk; md5sum work/app.apk; } | tee "reports/$APP/sha256.txt"
           /tmp/hb.sh "$APP" downloaded
