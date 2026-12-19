@@ -1,0 +1,12 @@
+AndroidManifest.xml
+META-INF
+apktool.yml
+assets
+classes.dex
+classes2.dex
+classes3.dex
+kotlin
+lib
+original
+res
+unknown
