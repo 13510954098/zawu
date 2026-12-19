@@ -196,6 +196,13 @@ jobs:
           echo "deep_scan_exit=$?"
           /tmp/hb.sh "$APP" analysis-done
 
+      - name: 6b. 试听 / 高音质相关源码扫描
+        if: always()
+        run: |
+          set +e
+          python3 re/qishui-kugou/quality_scan.py --src work/jadx/sources --outdir work
+          echo "quality_scan_exit=$?"
+
       - name: 7. 归档到 reports/<app>/（含高价值源码摘录）
         if: always()
         run: |
@@ -204,9 +211,10 @@ jobs:
           mkdir -p "$D"
           for f in report.md static-summary.md deep-findings.md facts.json domains.txt api-paths.txt apkid.json \
                    jadx.status apktool.log blutter.log blutter.status dart-findings.md dart-deep.md dart-hot.md \
-                   dart-strings.txt highlights.txt; do
+                   dart-strings.txt highlights.txt quality-hits.md; do
             [ -f "work/$f" ] && cp "work/$f" "$D/$f"
           done
+          [ -d work/quality-src ] && rm -rf "$D/quality-src" && cp -a work/quality-src "$D/quality-src"
           [ -f work/sha256.txt ] && cp work/sha256.txt "$D/sha256.txt"
           [ -f work/decoded/AndroidManifest.xml ] && cp work/decoded/AndroidManifest.xml "$D/AndroidManifest.xml"
           [ -f work/jadx.log ] && tail -c 150000 work/jadx.log > "$D/jadx.log"
