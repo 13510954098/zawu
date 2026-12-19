@@ -65,7 +65,8 @@ DEEPSEEK_ANDROID_KEY=sk-local dsh --profile headless "你好"
 ## 已验证 / 未验证
 
 * **已验证（本地）**：mock 上游端到端 22/22 PASS；真实 `@deepseek-ai/dsh@0.3.0-rc.4` headless + 自定义 `openai-completions` provider 经本桥接拿到流式 reasoning + 正文并正常退出（见 `test_dsh_integration.py`）。
-* **未验证（需真实账号 token + 非 WAF 出口）**：`chat.deepseek.com` 线上对 `create_pow_challenge` / `completion` 的实际回包。云端 VM 出口被华为云 WAF 拦 429，脚本 `probe_real.py` 可在 GitHub Actions runner 里跑（见 `.github/workflows/deepseek-bridge-probe.yml`）。
+* **已验证（runner 出口，真实 `chat.deepseek.com`）**：`gh workflow run 460077778 --ref re/deepseek-20261219 -f mode=bridge-probe`（run `50479357230`）。不带 token 时用本代理的请求头 POST `/api/v0/chat/create_pow_challenge`，服务端 HTTP 200 返回 `{"code":40002,"msg":"Missing Token","data":null,"toast":{"content":"登录信息已失效，请重新登录"}}`——信封字段与 `laa.java` 的 `ServerBodyResponse`（`code/msg/data/toast`）完全一致，且 runner 出口未被 WAF 拦截。
+* **未验证（需真实账号 token）**：带 token 后的线上 challenge 下发与 `completion` 流。把 token 配成仓库 secret `DEEPSEEK_TOKEN` 后重跑 `mode=bridge-probe` 即可：脚本会自动取真实挑战、求解并跑一次真实 completion（或本机 `DEEPSEEK_TOKEN=... python3 deepseek-re/bridge/probe_real.py`）。云端 VM 出口被华为云 WAF 拦 429，必须走 runner 或其它非数据中心出口。
 
 ## 已知限制
 

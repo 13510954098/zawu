@@ -134,7 +134,11 @@ class DeepSeekClient:
             raise UpstreamError(f"响应类型异常: {type(top).__name__}", status=502)
         code = top.get("code")
         if code not in (0, None):
-            raise UpstreamError(f"服务端 code={code} msg={top.get('msg')!r}", status=401 if code == 40003 else 502,
+            toast = top.get("toast")
+            toast_msg = toast.get("content") if isinstance(toast, dict) else None
+            extra = f" toast={toast_msg!r}" if toast_msg else ""
+            raise UpstreamError(f"服务端 code={code} msg={top.get('msg')!r}{extra}",
+                                status=401 if code in (40002, 40003) else 502,
                                 code="deepseek_error")
         data = top.get("data")
         if isinstance(data, dict) and ("biz_code" in data or "biz_data" in data):
@@ -592,7 +596,8 @@ class Handler(BaseHTTPRequestHandler):
         try:
             upstream = STATE.client.open_completion(prompt, thinking, token=token)
         except UpstreamError as e:
-            self._error(e.status, str(e), etype="upstream_error", code=e.code)
+            etype = "authentication_error" if e.status == 401 else "upstream_error"
+            self._error(e.status, str(e), etype=etype, code=e.code)
             return
         except Exception as e:  # noqa: BLE001
             self._error(502, f"上游异常: {e}", etype="upstream_error")
