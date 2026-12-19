@@ -7,3 +7,9 @@ size=22552990 expect=22552990
 sha=64cc85172161d1f0a2964d0222f726f530af7c0aa21b7d78451047cf8a05a82f
 expect_sha=64cc85172161d1f0a2964d0222f726f530af7c0aa21b7d78451047cf8a05a82f
 [07:19:59] downloaded
+crw-rw---- 1 root kvm 10, 232 Dec 19 07:19 /dev/kvm
+tshark=/usr/bin/tshark tcpdump=/usr/bin/tcpdump
+mitmdump=/usr/bin/mitmdump
+sdk_exit=0
+adb=Android Debug Bridge version 1.0.41
+[07:21:00] toolchain-ready
