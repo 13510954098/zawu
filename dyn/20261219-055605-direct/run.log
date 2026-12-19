@@ -50,3 +50,9 @@ logcat_lines=33005
 adbd is already running as root
 tar_bytes=449024
 [06:03:27] datadir-done
+OK: killing emulator, bye bye
+OK
+api_flows=172
+flows_bytes=0
+pcap_bytes=70461490
+[06:03:46] parsed
