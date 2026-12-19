@@ -23,3 +23,14 @@ emu_pid=3725
 [05:37:30] wait-boot-6
 boot_ok_loop=9
 [05:38:03] boot-ok
+ca_hash=c8750f0d
+restarting adbd as root
+Successfully disabled verity. Reboot the device for changes to take effect.
+verity is already disabled
+using overlayfs
+Now reboot your device for settings to take effect
+reboot_ok_loop=4
+restarting adbd as root
+remount succeeded
+/tmp/c8750f0d.0: 1 file pushed, 0 skipped. 43.8 MB/s (4261 bytes in 0.000s)
+[05:39:04] ca-push-ok
