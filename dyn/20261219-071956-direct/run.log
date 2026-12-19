@@ -45,3 +45,6 @@ relaunch@5m
 Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
 logcat_lines=34161
 [07:27:29] observe-done
+restarting adbd as root
+tar_bytes=1063424
+[07:27:38] datadir-done
