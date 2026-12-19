@@ -30,3 +30,9 @@ package:com.deepseek.chat
 Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
 launch_attempt=1 pid=4730
 [07:22:35] installed-launched
+MATCH Agree 'Agree' -> 729 1457
+NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
+relaunch@2m
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
+[07:24:03] tick-2m
