@@ -49,3 +49,8 @@ relaunch@2m
 Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
 NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
 [07:25:08] tick-2m
+relaunch@3m
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+relaunch@4m
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+[07:27:01] tick-4m
