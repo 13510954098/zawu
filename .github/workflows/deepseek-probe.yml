@@ -37,7 +37,7 @@ jobs:
       matrix:
         # 两条路线并行：direct=adb root 后直接 remount（-writable-system 的 overlayfs）；
         # verity=disable-verity 后杀掉并重启模拟器进程（不依赖 adb reboot，API 30 镜像上 adb reboot 会卡死）。
-        mode: [bind, verity]
+        mode: [bind, direct]
     env:
       MODE: ${{ matrix.mode }}
     steps:
@@ -152,6 +152,11 @@ jobs:
           SENS = ("authorization", "x-auth-token", "cookie", "set-cookie", "x-request-encryption-key")
           def _h(h):
               return {k: ("<masked>" if k.lower() in SENS else v[:300]) for k, v in h.items()}
+          def request(flow: http.HTTPFlow):
+              # 数美风控 SDK 的 native 线程拿到 HTTPS 响应后会在 ndk_translation 的 JNI 蹦床里 SIGSEGV（File.exists -> getFilesDir），
+              # 这里直接回 403 让 SDK 走失败分支，不再触发该路径
+              if "fengkongcloud" in (flow.request.host or ""):
+                  flow.response = http.Response.make(403, b"", {"content-type": "text/plain"})
           def response(flow: http.HTTPFlow):
               try:
                   req = flow.request
@@ -233,10 +238,11 @@ jobs:
           timeout 30 adb shell "getprop ro.build.version.sdk; getprop ro.product.cpu.abilist" > "dyn/$TS/device.txt" 2>&1 || true
           /tmp/hb.sh "$TS" boot-ok
 
-      - name: 5b. 注入 mitmproxy 系统 CA（失败不阻断）
+      - name: 5b. 注入 mitmproxy 系统 CA（bind 路线）
         run: |
           export PATH=/usr/local/lib/android/sdk/platform-tools:$PATH
           export ANDROID_AVD_HOME="$AVD_HOME"
+          if [ "$MODE" != "bind" ]; then echo "mode=$MODE: 跳过 CA 注入" >> "dyn/$TS/run.log"; exit 0; fi
           CA="$HOME/.mitmproxy/mitmproxy-ca-cert.pem"
           HASH=$(openssl x509 -in "$CA" -noout -subject_hash_old 2>/dev/null || echo none)
           echo "ca_hash=$HASH mode=$MODE" >> "dyn/$TS/run.log"
@@ -246,44 +252,10 @@ jobs:
           timeout 60 adb root >> "dyn/$TS/run.log" 2>&1 || true
           sleep 5
           timeout 30 adb wait-for-device >> "dyn/$TS/run.log" 2>&1 || true
-          if [ "$MODE" = "bind" ]; then
-            timeout 30 adb shell "getenforce; setenforce 0; getenforce" >> "dyn/$TS/run.log" 2>&1 || true
-            timeout 60 adb shell "rm -rf /data/local/tmp/cacerts; mkdir -p /data/local/tmp/cacerts && cp /system/etc/security/cacerts/* /data/local/tmp/cacerts/ 2>/dev/null; chmod 755 /data/local/tmp/cacerts; chmod 644 /data/local/tmp/cacerts/* 2>/dev/null" >> "dyn/$TS/run.log" 2>&1 || true
-            timeout 60 adb push "/tmp/$HASH.0" "/data/local/tmp/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
-            timeout 60 adb shell "chmod 644 /data/local/tmp/cacerts/$HASH.0; mount --bind /data/local/tmp/cacerts /system/etc/security/cacerts; echo bind_exit=\$?; ls -l /system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
-            /tmp/hb.sh "$TS" ca-push-ok
-            exit 0
-          fi
-          timeout 60 adb shell avbctl disable-verity >> "dyn/$TS/run.log" 2>&1 || echo "avbctl 不可用" >> "dyn/$TS/run.log"
-          timeout 60 adb disable-verity >> "dyn/$TS/run.log" 2>&1 || true
-          sleep 3
-          timeout 30 adb emu kill >> "dyn/$TS/run.log" 2>&1 || true
-          sleep 5
-          pkill -f qemu-system-x86_64 2>/dev/null || true
-          sleep 5
-          rm -rf "$AVD_HOME/$AVD_NAME.avd"/*.lock 2>/dev/null || true
-          EMU=/usr/local/lib/android/sdk/emulator/emulator
-          OPTS="-avd $AVD_NAME -no-window -no-audio -no-boot-anim -no-snapshot -gpu swiftshader_indirect -camera-back none -camera-front none -writable-system -http-proxy http://127.0.0.1:8080"
-          cp "dyn/$TS/emulator.log" "dyn/$TS/emulator-first.log" 2>/dev/null || true
-          nohup $EMU $OPTS -accel ${ACCEL:-on} > "dyn/$TS/emulator.log" 2>&1 &
-          EMU_PID=$!
-          echo "EMU_PID=$EMU_PID" >> "$GITHUB_ENV"
-          sleep 5
-          kill -0 "$EMU_PID" 2>/dev/null || { echo "模拟器重启失败(立即退出)" >> "dyn/$TS/run.log"; tail -20 "dyn/$TS/emulator.log" >> "dyn/$TS/run.log" 2>/dev/null || true; /tmp/hb.sh "$TS" ca-restart-died; exit 0; }
-          BOOTED=0
-          for i in $(seq 1 45); do
-            sleep 10
-            B=$(timeout 15 adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
-            if [ "$B" = "1" ]; then BOOTED=1; echo "reboot_ok_loop=$i" >> "dyn/$TS/run.log"; break; fi
-          done
-          [ "$BOOTED" = "1" ] || { echo "verity 重启后未回正" >> "dyn/$TS/run.log"; tail -15 "dyn/$TS/emulator.log" >> "dyn/$TS/run.log" 2>/dev/null || true; /tmp/hb.sh "$TS" ca-reboot-timeout; exit 0; }
-          timeout 60 adb root >> "dyn/$TS/run.log" 2>&1 || true
-          sleep 5
-          timeout 30 adb wait-for-device >> "dyn/$TS/run.log" 2>&1 || true
-          timeout 120 adb remount >> "dyn/$TS/run.log" 2>&1 || { echo "remount 失败" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-remount-failed; exit 0; }
-          timeout 60 adb push "/tmp/$HASH.0" "/system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 \
-            || { echo "CA push 失败" >> "dyn/$TS/run.log"; /tmp/hb.sh "$TS" ca-push-failed; exit 0; }
-          timeout 30 adb shell "chmod 644 /system/etc/security/cacerts/$HASH.0; ls -l /system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
+          timeout 30 adb shell "getenforce; setenforce 0; getenforce" >> "dyn/$TS/run.log" 2>&1 || true
+          timeout 60 adb shell "rm -rf /data/local/tmp/cacerts; mkdir -p /data/local/tmp/cacerts && cp /system/etc/security/cacerts/* /data/local/tmp/cacerts/ 2>/dev/null; chmod 755 /data/local/tmp/cacerts; chmod 644 /data/local/tmp/cacerts/* 2>/dev/null" >> "dyn/$TS/run.log" 2>&1 || true
+          timeout 60 adb push "/tmp/$HASH.0" "/data/local/tmp/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
+          timeout 60 adb shell "chmod 644 /data/local/tmp/cacerts/$HASH.0; mount --bind /data/local/tmp/cacerts /system/etc/security/cacerts; echo bind_exit=\$?; ls -l /system/etc/security/cacerts/$HASH.0" >> "dyn/$TS/run.log" 2>&1 || true
           /tmp/hb.sh "$TS" ca-push-ok
 
       - name: 6. 安装 APK 并启动 App
