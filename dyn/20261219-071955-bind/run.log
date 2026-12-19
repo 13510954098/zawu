@@ -41,3 +41,11 @@ launch_attempt=2 pid=
 Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
 launch_attempt=3 pid=
 [07:23:31] installed-launched
+relaunch@1m
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
+NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
+relaunch@2m
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
+[07:25:08] tick-2m
