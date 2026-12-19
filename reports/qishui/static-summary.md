@@ -1,0 +1,553 @@
+# 汽水音乐 APK 静态摘要（runner 复算）
+
+## DEX
+- 合计 classes=199462
+- classes.dex: 13.60 MB, classes=9343, methods=65497, strings=64799
+- classes10.dex: 9.82 MB, classes=8970, methods=65285, strings=66720
+- classes11.dex: 13.08 MB, classes=9563, methods=65444, strings=97889
+- classes12.dex: 10.14 MB, classes=7920, methods=65451, strings=69809
+- classes13.dex: 10.15 MB, classes=8953, methods=63276, strings=65476
+- classes14.dex: 9.95 MB, classes=9651, methods=63286, strings=58745
+- classes15.dex: 12.59 MB, classes=10053, methods=65433, strings=72337
+- classes16.dex: 10.40 MB, classes=10135, methods=65514, strings=59944
+- classes17.dex: 10.49 MB, classes=9996, methods=65483, strings=90843
+- classes18.dex: 10.98 MB, classes=9070, methods=65534, strings=77808
+- classes19.dex: 10.70 MB, classes=10542, methods=65458, strings=72326
+- classes2.dex: 9.26 MB, classes=9700, methods=65479, strings=52466
+- classes20.dex: 10.57 MB, classes=10348, methods=65453, strings=61823
+- classes21.dex: 9.70 MB, classes=9962, methods=65416, strings=61159
+- classes3.dex: 8.63 MB, classes=9382, methods=65506, strings=56334
+- classes4.dex: 11.65 MB, classes=9502, methods=65374, strings=60324
+- classes5.dex: 12.48 MB, classes=10320, methods=65504, strings=60434
+- classes6.dex: 12.00 MB, classes=9587, methods=65505, strings=59400
+- classes7.dex: 11.82 MB, classes=8182, methods=65511, strings=60170
+- classes8.dex: 11.69 MB, classes=9244, methods=65476, strings=55922
+- classes9.dex: 12.22 MB, classes=9039, methods=65486, strings=68311
+
+## Manifest
+- package=com.luna.music app=com.luna.biz.main.application.MainApplication
+- permissions(47): INTERNET, SET_WALLPAPER, CHANGE_WIFI_STATE, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, FOREGROUND_SERVICE, CAMERA, VIBRATE, WAKE_LOCK, REQUEST_INSTALL_PACKAGES, CHANGE_NETWORK_STATE, BLUETOOTH, READ_EXTERNAL_STORAGE, WRITE_CALENDAR, SYSTEM_OVERLAY_WINDOW, SYSTEM_ALERT_WINDOW, WRITE_EXTERNAL_STORAGE, MODIFY_AUDIO_SETTINGS, FOREGROUND_SERVICE_MEDIA_PLAYBACK, REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, RECORD_AUDIO, FOREGROUND_SERVICE_MICROPHONE, DETECT_SCREEN_CAPTURE, REORDER_TASKS, INSTALL_SHORTCUT, UNINSTALL_SHORTCUT, WRITE_SETTINGS, NFC, QUERY_ALL_PACKAGES, ACCESS_COARSE_LOCATION, READ_MEDIA_VISUAL_USER_SELECTED, HIGH_SAMPLING_RATE_SENSORS, ACCESS_FINE_LOCATION, BLUETOOTH_SCAN, BLUETOOTH_CONNECT, BLUETOOTH_ADMIN, POST_NOTIFICATIONS, USE_FINGERPRINT, DETECT_SCREEN_RECORDING, USE_BIOMETRIC, FLASHLIGHT, HIDE_OVERLAY_WINDOWS, BROADCAST_STICKY, READ_APP_BADGE, UPDATE_APP_BADGE, ACCELEROMETER, GYROSCOPE
+- exported 组件:
+  - [activity] com.luna.biz.main.main.SchemeActivity :: actions=VIEW ;; actions=VIEW; data=scheme=http|scheme=https|host=m.luna.app ;; actions=VIEW; data=scheme=http|scheme=https|host=h5.luna.app ;; actions=VIEW; data=scheme=luna ;; actions=VIEW; data=host=z-qishui.activity04.com|scheme=http|scheme=https ;; actions=VIEW; data=host=z-qishui.douyin.com|scheme=http|scheme=https
+  - [activity] com.luna.music.wxapi.WXEntryActivity :: 
+  - [activity] com.luna.music.douyinapi.DouYinEntryActivity :: 
+  - [activity] com.minix.ShortcutProxyActivity :: 
+  - [activity] com.minix.game.ShortcutProxyActivity :: 
+  - [activity] com.luna.biz.profile.impl.account.DouyinEntryActivity :: 
+  - [activity] com.luna.music.wxapi.WXPayEntryActivity :: 
+  - [activity] com.bytedance.ug.sdk.luckydog.tokenunion.dataunion.DataUnionActivity :: actions=DataUnionActivity
+  - [activity] com.alipay.sdk.app.AlipayResultActivity :: actions=VIEW; data=scheme=cj_pay_alipay_sign
+  - [activity] com.bytedance.caijing.sdk.infra.base.impl.alipay.CJPayAlipaySignReturnActivity :: actions=VIEW; data=host=com.luna.music,scheme=cjsign
+  - [activity] com.bytedance.account.sdk.login.entry.DouyinEntryActivity :: 
+  - [activity] com.bytedance.account.sdk.login.entry.TTEntryActivity :: 
+  - [activity] com.bytedance.push.notification.PushActivity :: actions=action
+  - [activity] com.bytedance.push.alliance.partner.Activity21 :: 
+  - [activity] com.bytedance.push.alliance.partner.Activity22 :: 
+  - [activity] com.bytedance.push.alliance.partner.Activity23 :: 
+  - [activity] com.ss.android.account.group_onekey.AccountGroupAuthCallbackActivity :: 
+  - [activity] com.ss.android.account.share.data.write.activity.ShareDataActivity :: 
+  - [activity] com.bytedance.sdk.open.douyin.impl.openapp.startapp.DouYinSDKEntryActivity :: 
+  - [activity] com.alipay.sdk.app.PayResultActivity :: 
+  - [activity] com.xiaomi.mipush.sdk.NotificationClickedActivity :: 
+  - [activity-alias] com.luna.music.auth.AccountGroupAuthCallbackActivity :: 
+  - [service] com.ss.android.message.NotifyService :: actions=PUSH_SERVICE
+  - [service] com.heytap.msp.push.service.DataMessageCallbackService :: actions=RECEIVE_MCS_MESSAGE|RECEIVE_MCS_MESSAGE
+  - [service] com.xiaomi.mipush.sdk.PushMessageHandler :: 
+  - [service] com.xiaomi.mipush.sdk.WidgetProviderPushMessageHandler :: 
+  - [service] com.luna.biz.playing.player.PlayerService :: actions=MEDIA_BUTTON|MediaBrowserService ;; actions=service
+  - [service] com.bytedance.ug.sdk.luckydog.task.CrossoverService :: actions=token
+  - [service] com.ss.android.newmedia.redbadge.RedbadgeHandler :: actions=message
+  - [service] com.bytedance.push.alliance.partner.Service1 :: actions=ALLIANCE_SERVICE
+  - [service] com.bytedance.push.alliance.partner.MrService :: actions=MediaRoute2ProviderService
+  - [service] com.bytedance.push.alliance.partner.MdService :: actions=MidiDeviceService
+  - [service] com.bytedance.push.alliance.partner.Service2 :: 
+  - [service] com.bytedance.push.alliance.partner.Service3 :: 
+  - [service] com.a.a.XmFgService21 :: 
+  - [service] com.a.a.XmFgService22 :: 
+  - [service] com.a.a.XmFgService23 :: 
+  - [service] com.bytedance.push.alliance.partner.RemoteViewsService1 :: 
+  - [service] com.bytedance.push.alliance.partner.MainRemoteViewsService1 :: 
+  - [service] com.bytedance.push.HwSmartFenceService :: actions=geofence
+  - [service] com.xiaomi.mipush.sdk.SmpPushMessageHandler :: 
+  - [service] com.heytap.msp.push.service.CompatibleDataMessageCallbackService :: actions=RECEIVE_MCS_MESSAGE
+  - [service] com.heytap.msp.push.service.SmpDataMessageCallbackService :: actions=RECEIVE_MCS_MESSAGE|RECEIVE_MCS_MESSAGE
+  - [service] com.heytap.msp.push.service.SmpCompatibleDataMessageCallbackService :: actions=RECEIVE_MCS_MESSAGE
+  - [service] com.vivo.push.sdk.service.CommandClientService :: 
+  - [service] com.vivo.push.sdk.service.MainCommandClientService :: 
+  - [service] com.huawei.hms.support.api.push.service.HmsMsgService :: actions=NOTIFY_MSG|PASSBY_MSG
+  - [receiver] com.luna.biz.playing.desktopwidget.PlayingDesktopWidget2x2Provider :: actions=APPWIDGET_UPDATE
+  - [receiver] com.luna.biz.playing.desktopwidget.PlayingDesktopWidget4x2Provider :: actions=APPWIDGET_UPDATE
+  - [receiver] com.luna.biz.playing.desktopwidget.PlayingDesktopWidget4x4Provider :: actions=APPWIDGET_UPDATE
+  - [receiver] com.luna.biz.playing.widget.feedmode.FeedMode2x2WidgetProvider :: actions=APPWIDGET_UPDATE|APPWIDGET_DELETED|APPWIDGET_DISABLED|APPWIDGET_ENABLED
+  - [receiver] com.luna.biz.playing.widget.feedmode.FeedMode4x2WidgetProvider :: actions=APPWIDGET_UPDATE|APPWIDGET_DELETED|APPWIDGET_DISABLED|APPWIDGET_ENABLED
+  - [receiver] com.luna.biz.lucky.impl.widget.CoinDesktopWidgetProvider :: actions=APPWIDGET_UPDATE|APPWIDGET_DELETED|APPWIDGET_DISABLED|APPWIDGET_ENABLED
+  - [receiver] com.bytedance.push.event.sync.SmpSignalReceiver :: 
+  - [receiver] com.a.b.SmpReceiver1 :: 
+  - [receiver] com.a.b.SmpReceiver2 :: 
+  - [receiver] com.a.b.SmpReceiver3 :: 
+  - [receiver] com.xiaomi.push.service.receivers.MIPushMessageHandler :: actions=RECEIVE_MESSAGE ;; actions=MESSAGE_ARRIVED ;; actions=ERROR
+  - [receiver] com.xiaomi.push.service.receivers.SmpMIPushMessageHandler :: actions=RECEIVE_MESSAGE ;; actions=MESSAGE_ARRIVED ;; actions=ERROR
+  - [receiver] com.xiaomi.push.service.receivers.WidgetProviderMIPushMessageHandler :: actions=RECEIVE_MESSAGE ;; actions=MESSAGE_ARRIVED ;; actions=ERROR
+  - [receiver] com.huawei.hms.support.api.push.PushMsgReceiver :: actions=PUSH_DELAY_NOTIFY|PUSH
+  - [receiver] com.huawei.hms.support.api.push.PushReceiver :: actions=REGISTRATION|RECEIVE
+  - [provider] com.ss.android.downloadlib.addownload.TTDownloaderProvider :: 
+  - [provider] com.bytedance.push.alliance.partner.Provider1 :: 
+  - [provider] com.bytedance.push.alliance.partner.Provider2 :: 
+  - [provider] com.bytedance.push.alliance.partner.Provider3 :: 
+  - [provider] com.bytedance.push.alliance.partner.Provider4 :: 
+  - [provider] com.bytedance.push.alliance.partner.MainProvider1 :: 
+  - [provider] com.bytedance.push.alliance.partner.MainProvider2 :: 
+  - [provider] com.bytedance.push.alliance.partner.MainProvider3 :: 
+  - [provider] com.ss.android.account.share.data.write.provider.SecShareDataProvider :: 
+  - [provider] com.huawei.hms.support.api.push.PushProvider :: 
+- meta-data(48): VERSION_NAME, RELEASE_BUILD, VERSION_CODE, UPDATE_VERSION_CODE, SS_VERSION_NAME, SS_VERSION_CODE, UPDATE_VERSION_CODE, design_width, design_height, meta_channel, support_vivo_musicwidgetmix_value, support_vivo_musicwidgetmix_token, support_vivo_musicwidgetmix_logo_color, com.amap.api.v2.apikey, com.huawei.hms.client.appid, APPKEY, com.vivo.push.app_id, com.vivo.push.api_key, com.hihonor.push.app_id, com.alliance.sdk.version.name, com.alliance.sdk.version.code, com.alliance.sdk.update.version.code, com.depths.sdk.support.mr, com.depths.sdk.support.md, com.xiaomi.security.xsof.client.version, com.bytedance.org.chromium.content.browser.SANDBOXED_SERVICES_NAME, com.bytedance.org.chromium.content.browser.NUM_SANDBOXED_SERVICES, com.bytedance.org.chromium.content.browser.PRIVILEGED_SERVICES_NAME, com.bytedance.org.chromium.content.browser.NUM_PRIVILEGED_SERVICES, org.chromium.content.browser.SANDBOXED_SERVICES_NAME, org.chromium.content.browser.NUM_SANDBOXED_SERVICES, ZEUS_PLUGIN_PANGLE, ZEUS_PLUGIN_com.byted.csj.ext, com.huawei.hms.client.service.name:push, com.huawei.hms.min_api_level:push:push, MIPUSH_SDK_VERSION_CODE, MIPUSH_SDK_VERSION_NAME, sdkVersion, sdk_version_vivo, local_iv, com.vivo.push.support_monitor, com.hihonor.push.mapi_sdk_version, com.hihonor.push.sdk_version, com.huawei.hms.client.service.name:opendevice, com.huawei.hms.min_api_level:opendevice:push, com.huawei.hms.client.service.name:base, com.huawei.hms.min_api_level:base:hmscore, availableLoaded
+
+## native libs
+- libBYTE_AUDIO_TUNER_CAPI_LITE.so (0.60 MB)
+- libByteVC1_dec.so (0.48 MB)
+- libCoreCpt.so (0.29 MB)
+- libCtaApiLib.so (0.56 MB)
+- libEncryptor.so (0.08 MB)
+- libPglbizssdk_ml.so (0.55 MB)
+- libTTWebViewSdkFlipped.so (0.01 MB)
+- libTuringYuvUtils.so (0.01 MB)
+- lib_jbmf.so (0.09 MB)
+- lib_jhmp.so (0.07 MB)
+- libalog.so (0.04 MB)
+- libandroidx.graphics.path.so (0.01 MB)
+- libanimax.so (0.45 MB)
+- libanimax_bytevc1.so (0.02 MB)
+- libanimax_napi.so (0.03 MB)
+- libanimax_textra.so (0.03 MB)
+- libapplog_rust.so (0.37 MB)
+- libart_method_ext.so (0.01 MB)
+- libart_sym.so (0.13 MB)
+- libaudio_effect_bridge.so (0.02 MB)
+- libaudio_fingerprint_sdk.so (0.29 MB)
+- libaudioeffect.so (5.35 MB)
+- libavmdl_lite.so (0.42 MB)
+- libavmdlbase.so (0.03 MB)
+- libavmdlv2.so (1.85 MB)
+- libbdbadger.so (2.12 MB)
+- libbdheif.so (0.06 MB)
+- libbdmpg123.so (0.14 MB)
+- libbdsword.so (0.06 MB)
+- libbdvideouploader.so (0.69 MB)
+- libbdzstd.so (0.18 MB)
+- libbmf_hydra.so (3.46 MB)
+- libbmf_hydra_lite.so (2.06 MB)
+- libbmf_mods.so (0.10 MB)
+- libbmf_module_sdk.so (0.24 MB)
+- libbuffer.so (0.02 MB)
+- libbyteVC2dec.so (0.44 MB)
+- libbytehook.so (0.04 MB)
+- libbytenn.so (2.28 MB)
+- libc++_shared.so (0.55 MB)
+- libcoversong_sdk.so (0.09 MB)
+- libdelta.so (0.02 MB)
+- libfile_hook.so (0.16 MB)
+- libflipped.so (0.01 MB)
+- libgecko_encrypt.so (0.01 MB)
+- libgeckox_bspatch.so (0.07 MB)
+- libgifimage.so (0.03 MB)
+- libgkfs.so (0.11 MB)
+- libgodzilla-sysopt.so (0.10 MB)
+- libhdiffpatch.so (0.10 MB)
+- libhmp.so (0.23 MB)
+- libhotfix-opt.so (0.03 MB)
+- libiesapplogger.so (0.04 MB)
+- libimagepipeline.so (0.17 MB)
+- libinterstellar.so (0.01 MB)
+- libisecgm.so (0.35 MB)
+- libjarvis-experience-metric.so (0.04 MB)
+- libjato.so (0.61 MB)
+- libkeva.so (0.15 MB)
+- libkrypton.so (1.19 MB)
+- libkryptonaudioeffect.so (0.03 MB)
+- libkryptonaurum.so (0.13 MB)
+- libliveplayer.so (0.64 MB)
+- libliveplayer2.so (1.56 MB)
+- liblivestrategy.so (1.70 MB)
+- libluna-native-express.so (0.22 MB)
+- liblynx.so (2.89 MB)
+- liblynx_krypton.so (0.03 MB)
+- liblynx_service_api.so (0.02 MB)
+- liblynx_text_service.so (0.04 MB)
+- liblynx_v8_bridge.so (0.06 MB)
+- liblynxbase.so (0.15 MB)
+- liblynxsecurity.so (0.04 MB)
+- liblynxservice.so (0.01 MB)
+- liblynxtrace.so (0.35 MB)
+- libmannorarmor.so (0.05 MB)
+- libmaparmor.so (0.01 MB)
+- libmedecrypter.so (0.12 MB)
+- libmetasec_ml.so (2.64 MB)
+- libmonitorcollector-lib.so (0.18 MB)
+- libnapi.so (0.15 MB)
+- libnative-filters.so (0.01 MB)
+- libnative_badger_log.so (0.18 MB)
+- libnative_classloader.so (0.02 MB)
+- libnativelog.so (0.62 MB)
+- libnpth.so (0.11 MB)
+- libnpth_bt.so (0.01 MB)
+- libnpth_dl.so (0.02 MB)
+- libnpth_dumper.so (0.07 MB)
+- libnpth_fd_tracker.so (0.03 MB)
+- libnpth_heap_tracker.so (0.04 MB)
+- libnpth_logcat.so (0.02 MB)
+- libnpth_ref_monitor.so (0.02 MB)
+- libnpth_repair.so (0.02 MB)
+- libnpth_tls_monitor.so (0.01 MB)
+- libnpth_unw.so (0.02 MB)
+- libnpth_unwind.so (0.15 MB)
+- libnpth_vm_monitor.so (0.04 MB)
+- libnpth_xasan.so (0.00 MB)
+- libpanglearmor.so (0.15 MB)
+- libpangleflipped.so (0.01 MB)
+- libpreload.so (1.77 MB)
+- libprofiler.so (0.28 MB)
+- libquick.so (0.42 MB)
+- librelax.so (0.97 MB)
+- librelaxui.so (0.07 MB)
+- libsafe-mode-native-lib.so (0.01 MB)
+- libserval_svg.so (0.08 MB)
+- libshadowhook.so (0.08 MB)
+- libshadowhook_nothing.so (0.00 MB)
+- libsharewind.so (0.02 MB)
+- libskity.so (1.04 MB)
+- libsliver.so (0.09 MB)
+- libsoloader.so (0.04 MB)
+- libspeechengine.so (0.91 MB)
+- libsscronet.so (3.61 MB)
+- libstatic-webp.so (0.53 MB)
+- libsysoptimizer.so (0.56 MB)
+- libsysoptimizer_early.so (0.04 MB)
+- libtexturerender_native.so (0.05 MB)
+- libtobEmbedEncrypt.so (0.02 MB)
+- libtt_ugen_layout.so (0.22 MB)
+- libttboringssl.so (0.25 MB)
+- libttcrypto.so (0.83 MB)
+- libttffmpeg.so (2.85 MB)
+- libttheif_dec.so (0.35 MB)
+- libttmaudioprocess.so (0.74 MB)
+- libttmpaflns.so (0.04 MB)
+- libttmplayer.so (2.04 MB)
+- libttmplayer_lite.so (1.16 MB)
+- libttmverify.so (0.01 MB)
+- libttmverifylite.so (0.01 MB)
+- libttquic.so (2.84 MB)
+- libtttext_lite.so (0.22 MB)
+- libturbo.so (0.03 MB)
+- libutils_ext.so (0.01 MB)
+- libvcbasekit.so (0.19 MB)
+- libvcn.so (0.15 MB)
+- libvcnverify.so (0.01 MB)
+- libvcnverifylite.so (0.01 MB)
+- libvctfo.so (0.01 MB)
+- libvideodec.so (0.04 MB)
+- libwasm.so (1.14 MB)
+- libwatson.so (0.03 MB)
+- libwcdb.so (0.61 MB)
+- libweibosdkcore.so (0.02 MB)
+- libwhisper.so (0.05 MB)
+- libworker.so (0.16 MB)
+- libyuv.so (0.17 MB)
+- libzstd-jni-decompress.so (0.07 MB)
+
+## Java 源文件（jadx）: 92594
+
+## API 路径 (671)
+- /api/ad/preload_ad/v2/  [AdPreloadManagerV2.java]
+- /api/ad/preload_ad/v3/  [AdPreloadManagerV2.java]
+- /api/ad/repeatable_reward/v1/can_reward_more  [ExcitingVideoSdk.java]
+- /api/ad/splash/  [SplashAdUtils.java]
+- /api/ad/splash/aweme/v14/  [TokenFullPathSignConfig.java]
+- /api/ad/splash/aweme/v15/  [TokenFullPathSignConfig.java]
+- /api/ad/splash/realtime/aweme/v14/  [SplashAdUtils.java]
+- /api/ad/splash/stat/ack/v1/  [SplashAdUtils.java]
+- /api/ad/splash/stock/realtime/v14/  [SplashAdUtils.java]
+- /api/ad/union/dislike_event/  [xi.java]
+- /api/ad/union/mediation/config  [o.java]
+- /api/ad/union/mediation/config/  [o.java]
+- /api/ad/union/mediation/exchange  [o.java]
+- /api/ad/union/mediation/exchange/  [o.java]
+- /api/ad/union/mediation/reward_video/reward/  [o.java]
+- /api/ad/union/ping  [o.java]
+- /api/ad/union/sdk/apply_coupon/v2  [xi.java]
+- /api/ad/union/sdk/callstack/batch/  [v.java]
+- /api/ad/union/sdk/device_score  [v.java]
+- /api/ad/union/sdk/get_ads/  [x.java,xi.java]
+- /api/ad/union/sdk/material/check/  [xi.java]
+- /api/ad/union/sdk/material/check_ads/  [xi.java]
+- /api/ad/union/sdk/reward_video/live_room/reward  [xi.java]
+- /api/ad/union/sdk/reward_video/reward/  [xi.java]
+- /api/ad/union/sdk/settings/  [jn.java]
+- /api/ad/union/sdk/settings/plugins  [v.java]
+- /api/ad/union/sdk/stats/batch/  [v.java]
+- /api/ad/union/sdk/upload/app_info/  [o.java]
+- /api/ad/union/server_bidding/get_materials/  [xi.java]
+- /api/ad/union/server_bidding/pre_cache/  [xi.java]
+- /api/ad/union/server_bidding/pre_fetch/  [xi.java]
+- /api/ad/v1/dislike/  [AdDislikeApi.java]
+- /api/ad/v1/inspire/  [TicketGuardSettings.java]
+- /api/ad/v1/preload/  [AdWebViewPreloadRuntime.java]
+- /api/ad/v1/recall_ads/banner/  [BaseRequest.java]
+- /api/ad/v1/recall_ads/draw/  [BaseRequest.java]
+- /api/ad/v1/scheme/query/  [TokenFullPathSignConfig.java]
+- /api/ad/v1/scheme/report/  [TokenFullPathSignConfig.java]
+- /api/ad/v1/search/is_brand_word  [TokenFullPathSignConfig.java]
+- /api/ad/v1/splash/stock/  [SplashAdUtils.java,TokenFullPathSignConfig.java]
+- /api/ad/v2/ack/splash/  [SplashAdUtils.java]
+- /api/analysis/v1/get_screenshot_authorize_pop_quota  [BdpNetVoucherStrategy.java]
+- /api/analysis/v1/upload_screenshot_indicator  [BdpNetVoucherStrategy.java]
+- /api/apps/BatchMeta  [AbsMetaRequester.java]
+- /api/apps/desktop_app/get_desktop_app  [OpenApi.java]
+- /api/apps/history  [OpenApi.java]
+- /api/apps/live_meta  [AbsMetaRequester.java]
+- /api/apps/location/user  [OpenApiFlavor.java]
+- /api/apps/user/openid  [OpenApi.java]
+- /api/apps/v3/meta  [AbsMetaRequester.java,TokenFullPathSignConfig.java]
+- /api/apps/xconfig_meta  [TokenFullPathSignConfig.java]
+- /api/checkLogSensitiveWords/  [NetworkConfig.java]
+- /api/douyin/v1/client_event/upload_event/  [OpenNetworkManager.java]
+- /api/general/getSmartStrategyLitePlayInfo20220101  [SmartUrlFetcher.java]
+- /api/neptune/v3/sdk/PackLiveSDK  [TokenFullPathSignConfig.java,VeLSNetworkManagerImpl.java]
+- /api/plugin/config/v2/  [TokenFullPathSignConfig.java]
+- /api/plugin/config/v3/  [TokenFullPathSignConfig.java]
+- /api/suggest_words/  [TokenFullPathSignConfig.java]
+- /api/timon_config_proxy/config/get  [TMNetworkService.java]
+- /api/tracker-manage/report  [TokenFullPathSignConfig.java]
+- /api/v2/resource/asset-sdk/  [TicketGuardSettings.java]
+- /api/v3/device/judge/  [TokenFullPathSignConfig.java]
+- /api/v3/sauc/v2  [LunaSpeechEngine.java]
+- /api/v4/pitaya/distribute  [TokenFullPathSignConfig.java]
+- /api/verify/v1  [CheckUrlSecManager.java]
+- /app-service.js  [DefaultLogicExecutor.java]
+- /appbeta/check_version/public/check_beta/  [TicketGuardSettings.java]
+- /applog_priority_db  [PriorityWrapper.java]
+- /aweme/200x200/  [TokenFullPathSignConfig.java]
+- /aweme/growth/get_customs_certs/  [TicketGuardSettings.java]
+- /aweme/homepage/combine/  [TokenFullPathSignConfig.java]
+- /aweme/homepage/component/  [TokenFullPathSignConfig.java]
+- /aweme/homepage/render/  [TokenFullPathSignConfig.java]
+- /aweme/homepage/report/  [TokenFullPathSignConfig.java]
+- /aweme/inner_reach/data  [TokenFullPathSignConfig.java]
+- /aweme/janus/im/voip/cold_pull/v1/  [TokenFullPathSignConfig.java]
+- /aweme/music/rn/api/contract/v2/signing-status/query  [SongAuthorizationApi.java]
+- /aweme/music/rn/api/contract/v2/song-authorization/confirm  [SongAuthorizationApi.java]
+- /aweme/ug/  [TokenUnionDepend.java]
+- /aweme/ug/flower/  [TokenUnionDepend.java]
+- /aweme/ug/general/cold_start  [TokenFullPathSignConfig.java]
+- /aweme/ug/task/  [TokenUnionDepend.java]
+- /aweme/ug/task/do_action  [DoActionManager.java,LuckyDogFeedbackInterceptor.java]
+- /aweme/ughun/  [TokenUnionDepend.java]
+- /aweme/ughun/incentive/task_done/  [TicketGuardSettings.java]
+- /aweme/v1/addiction/info/  [TokenFullPathSignConfig.java]
+- /aweme/v1/ai/portrait/profile/model/  [TokenFullPathSignConfig.java]
+- /aweme/v1/anchor/list/  [TokenFullPathSignConfig.java]
+- /aweme/v1/anchor/publish/alllist/  [TokenFullPathSignConfig.java]
+- /aweme/v1/app/data/access/  [TokenFullPathSignConfig.java]
+- /aweme/v1/aweme/post/  [TicketGuardSettings.java]
+- /aweme/v1/aweme/stats/  [AwemeStatsApi.java,TicketGuardSettings.java,TokenFullPathSignConfig.java]
+- /aweme/v1/check/in/  [TokenFullPathSignConfig.java]
+- /aweme/v1/comment/list/reply/  [TicketGuardSettings.java]
+- /aweme/v1/commerce/order/counter/  [TokenFullPathSignConfig.java]
+- /aweme/v1/commit/item/digg/  [TicketGuardSettings.java]
+- /aweme/v1/danmaku/activity/get/  [TicketGuardSettings.java]
+- /aweme/v1/danmaku/conf/get/  [TokenFullPathSignConfig.java]
+- /aweme/v1/danmaku/get_v2/  [TokenFullPathSignConfig.java]
+- /aweme/v1/efficiency_nearline_info/  [TicketGuardSettings.java]
+- /aweme/v1/familiar/inapp_push/list/  [TokenFullPathSignConfig.java]
+- /aweme/v1/feed/  [TokenFullPathSignConfig.java]
+- /aweme/v1/flashmob/bind/  [TokenFullPathSignConfig.java]
+- /aweme/v1/hot/search/list/  [TokenFullPathSignConfig.java]
+- /aweme/v1/hotspot/aladdin/item/list/  [TokenFullPathSignConfig.java]
+- /aweme/v1/im/  [XNetworkRequestImpl.java]
+- /aweme/v1/im/config/  [TokenFullPathSignConfig.java]
+- /aweme/v1/im/conversation/floating_bar/configs/  [TicketGuardSettings.java]
+- /aweme/v1/im/conversation/info/other  [TokenFullPathSignConfig.java]
+- /aweme/v1/im/growth/share/list/  [TicketGuardSettings.java]
+- /aweme/v1/im/reboot/misc/  [TokenFullPathSignConfig.java]
+- /aweme/v1/im/resources/emoticon/search/  [TokenFullPathSignConfig.java]
+- /aweme/v1/im/resources/list/aggregation/  [TicketGuardSettings.java]
+- /aweme/v1/im/service/config/global/  [TokenFullPathSignConfig.java]
+- /aweme/v1/im/service/enter_chat/  [TicketGuardSettings.java]
+- /aweme/v1/im/strategy/config/  [TokenFullPathSignConfig.java]
+- /aweme/v1/im/user/active/status/  [TokenFullPathSignConfig.java]
+- /aweme/v1/im/user/active/update/  [TokenFullPathSignConfig.java]
+- /aweme/v1/im/user/friend/recommend/  [TicketGuardSettings.java]
+- /aweme/v1/im_communication/misc/  [TokenFullPathSignConfig.java]
+- /aweme/v1/life/mall/impression/  [TicketGuardSettings.java]
+- /aweme/v1/life/reach/feed/card  [TicketGuardSettings.java,TokenFullPathSignConfig.java]
+- /aweme/v1/life/reach/feed/card/  [TicketGuardSettings.java]
+- /aweme/v1/local/user/list/  [TokenFullPathSignConfig.java]
+- /aweme/v1/mix/list/  [TokenFullPathSignConfig.java]
+- /aweme/v1/mix/watch/record/  [TokenFullPathSignConfig.java]
+- /aweme/v1/multi/aweme/detail  [TicketGuardSettings.java,TokenFullPathSignConfig.java]
+- /aweme/v1/multi/aweme/detail/  [TicketGuardSettings.java]
+- /aweme/v1/multicast/query/  [TicketGuardSettings.java]
+- /aweme/v1/music/detail/  [TokenFullPathSignConfig.java]
+- /aweme/v1/music/recommend/by/video/  [TokenFullPathSignConfig.java]
+- /aweme/v1/music/recommend/effect/  [TokenFullPathSignConfig.java]
+- /aweme/v1/music/upload/  [JsbMusicUploadTask.java]
+- /aweme/v1/notice/count/  [TokenFullPathSignConfig.java]
+- /aweme/v1/notice/multi/  [TokenFullPathSignConfig.java]
+- /aweme/v1/past_memory/entrance/  [TokenFullPathSignConfig.java]
+- /aweme/v1/pitaya/flashmob/settings/  [TokenFullPathSignConfig.java]
+- /aweme/v1/play/  [TokenFullPathSignConfig.java]
+- /aweme/v1/play/dash/  [TicketGuardSettings.java]
+- /aweme/v1/preload/aweme/detail/  [TicketGuardSettings.java]
+- /aweme/v1/profile/data/group/  [TokenFullPathSignConfig.java]
+- /aweme/v1/profile/record/  [TokenFullPathSignConfig.java]
+- /aweme/v1/saiyan/  [XNetworkRequestImpl.java]
+- /aweme/v1/search/dynamic_tab_v2/  [TokenFullPathSignConfig.java]
+- /aweme/v1/search/historyliving/word/  [TokenFullPathSignConfig.java]
+- /aweme/v1/search/sug/  [TicketGuardSettings.java,TokenFullPathSignConfig.java]
+- /aweme/v1/search/vtag/  [TicketGuardSettings.java]
+- /aweme/v1/series/aweme/  [TicketGuardSettings.java]
+- /aweme/v1/series/list/  [TicketGuardSettings.java]
+- /aweme/v1/series/watch/record/  [TicketGuardSettings.java]
+- /aweme/v1/social/count/  [TokenFullPathSignConfig.java]
+- /aweme/v1/spotlight/relation/  [TokenFullPathSignConfig.java]
+- /aweme/v1/upload/authkey/  [TokenFullPathSignConfig.java]
+- /aweme/v1/upload/image/  [TTUploadImageApi.java]
+- /aweme/v1/user/music/collect/  [TokenFullPathSignConfig.java]
+- /aweme/v1/user/profile/other/  [TicketGuardSettings.java]
+- /aweme/v1/user/profile/scene/  [TokenFullPathSignConfig.java]
+- /aweme/v2/activity/settings/  [TicketGuardSettings.java]
+- /aweme/v2/comment/list/  [TicketGuardSettings.java]
+- /aweme/v2/comment/list/stream/  [TicketGuardSettings.java]
+- /aweme/v2/commerce/activity/list/impression  [ImpressAPI.java]
+- /aweme/v2/commerce/bff/homepage  [ECMallChunkedApiConfig.java]
+- /aweme/v2/commerce/bff/homepage/  [ECMallChunkedApiConfig.java]
+- /aweme/v2/commerce/bubble/trigger  [TokenFullPathSignConfig.java]
+- /aweme/v2/commerce/negfeedback/style  [TokenFullPathSignConfig.java]
+- /aweme/v2/feed/  [TokenFullPathSignConfig.java]
+- /aweme/v2/live/feed/  [TicketGuardSettings.java]
+- /aweme/v2/microapp/caption/get/  [TokenFullPathSignConfig.java]
+- /aweme/v2/new/recommend/user/count/  [TokenFullPathSignConfig.java]
+- /aweme/v2/preview/feed/  [TokenFullPathSignConfig.java]
+- /aweme/v2/search/general/stream/  [TicketGuardSettings.java,TokenFullPathSignConfig.java]
+- /aweme/v2/startup/popups/  [TokenFullPathSignConfig.java]
+- /aweme/v2/undertaking/settings/  [TokenFullPathSignConfig.java]
+- /aweme/v2/user/center/get/  [TicketGuardSettings.java]
+- /aweme/v2/user/center/plan  [TokenFullPathSignConfig.java]
+- /aweme/v2/user/center/sync/  [TicketGuardSettings.java]
+- /aweme/v2/user/center/sync/msgs/  [TokenFullPathSignConfig.java]
+- /aweme/v2/user/recommend/  [TokenFullPathSignConfig.java]
+- /aweme/v2/video/safety/check/  [TokenFullPathSignConfig.java]
+- /aweme/v3/user/profile/prompt/  [ProfilePromptApi.java]
+- /gateway-bytepay-saas/  [CJSaasInterceptor.java]
+- /gateway-bytepay/  [CJSaasInterceptor.java]
+- /gateway-bytepay/bytepay/agreement_auth/load_home_sign_page  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/agreement_auth/load_login_sign_page  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/agreement_auth/sign_confirm  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/  [DynamicEventDescMap.java]
+- /gateway-bytepay/bytepay/cashdesk/get_verify_info  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/growth_decision  [CJPayRetainDialogNetworkManger.java,CancelRetainHttpApiKt.java]
+- /gateway-bytepay/bytepay/cashdesk/out_pre_trade_info_query_pb  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/outer_pre_trade_info_query  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/pay_new_card  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/pre_trade  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/query_pay_order_info  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/query_pay_type  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/query_withdraw_fee  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/trade_confirm  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/trade_create_again  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/trade_query  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/user_verify  [CJServerApiMonitor.java]
+- /gateway-bytepay/bytepay/cashdesk/verify_and_one_key_pay  [CJServerApiMonitor.java]
+- …其余 471 条见 api-paths.txt
+
+## 源码中出现的 HTTPS 域名 Top60
+-  139 sf3-fe-tos.pglstatp-toutiao.com
+-   70 api-access.pangolin-sdk-toutiao.com
+-   51 bytedance.feishu.cn
+-   41 polaris.zijieapi.com
+-   38 lf3-static.bytednsdoc.com
+-   38 lf1-webcastcdn-tos.douyinstatic.com
+-   33 lf-webcast-gr-sourcecdn.bytegecko.com
+-   31 lf3-webcastcdn-tos.douyinstatic.com
+-   25 webcast.amemv.com
+-   18 p3-ecop-imagex.byteimg.com
+-   17 mon.zijieapi.com
+-   17 ad.zijieapi.com
+-   15 www.w3.org
+-   14 mon.snssdk.com
+-   14 apps.bytesfield.com
+-   13 tp-pay.snssdk.com
+-   13 i.snssdk.com
+-   12 aweme.snssdk.com
+-   10 openmobile.qq.com
+-   10 log.snssdk.com
+-   10 lf-ecom-gr-sourcecdn.bytegecko.com
+-   10 mclient.alipay.com
+-    9 ib.snssdk.com
+-    9 wap.cmpassport.com
+-    9 p3-luna.douyinpic.com
+-    8 login.imgcache.qq.com
+-    8 schemas.android.com
+-    8 is.snssdk.com
+-    8 127.0.0.1
+-    8 xmlpull.org
+-    8 tosv.byted.org
+-    8 log.zijieapi.com
+-    8 lf-sourcecdn-tos.bytegecko.com
+-    8 restsdk.amap.com
+-    7 ma.zijieapi.com
+-    7 bytedance.larkoffice.com
+-    7 scc.bytedance.com
+-    7 lf3-cdn-tos.draftstatic.com
+-    6 lf-webcast-sourcecdn-tos.bytegecko.com
+-    6 monsetting.toutiao.com
+-    6 zlink.toutiao.com
+-    6 wappaygw.alipay.com
+-    5 cashier.ulpay.com
+-    5 praisewindow.ugsdk.cn
+-    5 link.wtturl.cn
+-    5 unpkg.byted-static.com
+-    5 api.qishui.com
+-    5 abroad.apilocate.amap.com
+-    4 h.online-metrix.net
+-    4 localhost
+-    4 site.bytedance.net
+-    4 p1-webcast.douyinpic.com
+-    4 p3-webcast.douyinpic.com
+-    4 p9.douyinpic.com
+-    4 toblog.ctobsnssdk.com
+-    4 rmc.bytedance.com
+-    4 verify.zijieapi.com
+-    4 boe-verify.bytedance.net
+-    4 verify.snssdk.com
+-    4 ichannel.snssdk.com
+
+## 自定义 x-* 头 (312)
+- x-accept-engine-version, x-ad-sdk-version, x-alpha-video, x-amz-date, x-amz-security-token, x-android, x-android-selected-transport, x-apikey, x-app-id, x-apple-aspen-config, x-argus, x-audio, x-audio-ng, x-audio-tt, x-bb-data, x-bb-scene, x-bb-signal, x-bd-client-key, x-bd-content-encoding, x-bd-kmsv, x-bd-lanusk, x-bd-lanusv, x-bdcdn-cache-status, x-bdms-cj, x-bdms-ctrl, x-bdms-dy, x-bdms-dy-sw, x-bdms-payload, x-bdn-client-timestamp, x-bdn-env, x-bdn-timestamp, x-bindtap, x-block-touch, x-blur-view, x-bounce-view, x-bridge, x-bytelink-cursor, x-bytelink-internalext, x-bytelink-persistcursor, x-bytepay-samplehit, x-bytesync-flag, x-bzip2, x-cache, x-cache-lookup, x-cache-new, x-cache-status, x-canon-crw, x-cdn-request-id, x-cjpay-sdk-info, x-comment-inputview-card, x-content-length, x-content-security-policy, x-content-security-policy-report-only, x-content-type-options, x-crop-rs, x-device-id, x-dns-prefetch-control, x-do-not-track, x-expires, x-flv, x-foldview, x-foldview-header, x-foldview-header-ng, x-foldview-header-pro, x-foldview-ng, x-foldview-pro, x-foldview-slot-drag-ng, x-foldview-slot-ng, x-foldview-toolbar, x-foldview-toolbar-ng, x-foldview-toolbar-pro, x-forest-injected-ua, x-forest-preload, x-forest-preload-from, x-forwarded-for, x-forwarded-host, x-forwarded-port, x-forwarded-proto, x-frame-options, x-from, x-gecko-probe, x-gecko-proxy-logid, x-gecko-proxy-pkgid, x-gecko-proxy-tvid, x-gecko-tt-env, x-given-ips, x-gw-type, x-gzip, x-hydrate-url, x-imagex-blurhash, x-imagex-extra, x-info, x-inline-image, x-inline-text, x-inline-truncation, x-input, x-input-ng, x-key-token, x-length, x-link-via, x-live-ng, x-lottie, x-luna-api-version, x-luna-aweme-encrypted-did, x-luna-aweme-sec-uid, x-luna-base-mode, x-luna-decoration-page, x-luna-is-android-pad, x-luna-is-background-req, x-luna-is-login, x-luna-personal-recommend-status, x-luna-teen-mode, x-luna-test-user-tier-mode, x-lynx-ssr-accept-type, x-mannor-view, x-markdown, x-mars-date, x-md5, x-media-engine, x-metasec, x-metasec-bypass-api-log, x-metasec-bypass-mssdk, x-metasec-bypass-okhttp-cookie, x-metasec-bypass-ttnet-features, x-metasec-content-encoding, x-metasec-mode, x-metasec-ok-bypass-downgrade-cookie, x-ms-wax, x-ms-wma, x-ms-wmv, x-nacl, x-native-devinfo, x-nested-scroll-view, x-nx-chunk, x-overlay, x-overlay-ng, x-pcdn-frange-sec, x-pcdn-frange-size, x-pglcypher, x-pia-degrade, x-pia-max-age, x-pia-snapshot, x-pia-ssr-fallback, x-pia-version, x-picker, x-picker-view, x-picker-view-column, x-plugin-version, x-pnacl, x-powered-by, x-refresh-footer, x-refresh-header, x-refresh-view, x-request-ip, x-requested-with, x-response-cache, x-scroll-view, x-se-token, x-security-argus, x-session-id, x-settings-hash, x-shockwave-flash, x-signature, x-siren, x-speedtest-timeinternal, x-ss-canary, x-ss-cookie, x-ss-etag, x-ss-no-cookie, x-ss-queries, x-ss-req-ticket, x-ss-set-cookie, x-ss-sign, x-ss-stub, x-stop, x-support-ack, x-support-qos2, x-svg, x-swiper, x-swiper-item, x-tabbar, x-tabbar-item, x-tabbar-item-pro, x-tabbar-pro, x-tar, x-text, x-textarea, x-textarea-ng, x-tlb-probe, x-tos-request-id, x-tos-version-id, x-tt-, x-tt-app-init-region, x-tt-bdturing-retry, x-tt-bp-rs, x-tt-bypass-bdturing, x-tt-bypass-dp, x-tt-bypass-retry-by-, x-tt-bypass-retry-for-account, x-tt-bypass-rw-cookie, x-tt-cdn, x-tt-cipher-version, x-tt-content-encoding, x-tt-dataflow-id, x-tt-device-dtrait, x-tt-device-dtrait-token, x-tt-deviceid, x-tt-dt, x-tt-encrypt-info, x-tt-encrypt-queries, x-tt-env, x-tt-fapi, x-tt-get-cookie-source, x-tt-groupid, x-tt-identity-zt-err, x-tt-logid, x-tt-multi-sids, x-tt-multi-sids-sec, x-tt-oec-opaque-enable, x-tt-passport-auth-state, x-tt-passport-csrf-token, x-tt-passport-device-transfer-decision, x-tt-passport-ip-match-result, x-tt-passport-mfa-retry-params, x-tt-passport-mfa-retry-tag, x-tt-passport-mfa-token, x-tt-passport-session-id, x-tt-passport-tlb-tag-result, x-tt-passport-trace-id, x-tt-passport-verify-portrait, x-tt-passport-verify-portrait-outer, x-tt-pns-dt-pass-id, x-tt-request-tag, x-tt-retry-by-, x-tt-retry-for-account, x-tt-sass-auth, x-tt-session-sign, x-tt-store-region, x-tt-store-region-src, x-tt-store-sec-uid, x-tt-subtag, x-tt-tag, x-tt-tnc-abtest, x-tt-tnc-attr, x-tt-tnc-config, x-tt-tnc-control, x-tt-tnc-query-region, x-tt-tnc-summary, x-tt-token, x-tt-token-last, x-tt-token-sign, x-tt-token-supplement, x-tt-token-timestamp, x-tt-trace-host, x-tt-trace-id, x-tt-trace-log, x-tt-trace-tag, x-tt-traceid, x-tt-vdpio, x-tt-verify-id, x-tt-verify-passport-decision, x-tt-visitor-session-id, x-tt-with-tnc, x-ttnet-bypass-cookie, x-ttnet-bypass-delegate, x-ttnet-bypass-to, x-ttnet-ctl-use-cronet-kt, x-ttnet-dns-config, x-ttnet-http-proto-type, x-ttnet-httpdns-auth-id, x-ttnet-httpdns-auth-key, x-ttnet-httpdns-enable, x-ttnet-httpdns-micro-app-id, x-ttnet-httpdns-micro-scene, x-ttnet-isolation-info, x-ttnet-protocol-handler, x-ttnet-req-biz-id, x-ttnet-req-biz-ver, x-ttsdk-qi, x-ttweb-control-extra-header-obj-id, x-ttweb-control-final-url, x-ttweb-control-handle-id, x-ttweb-control-loader-type, x-ttweb-control-offline-params, x-ttweb-control-offline-response-header, x-ttweb-control-request-header, x-ttweb-control-response-header-extra, x-ttweb-control-ttnet-params, x-ttwebview-response-update-time, x-uc-bypass-token, x-uc-sec-uid, x-use-boe, x-use-ppe, x-user-ip, x-vc-bdturing-sdk-version, x-via-ucdn, x-video, x-video-engine, x-video-pro, x-videomodel-fsize, x-viewpager, x-viewpager-item, x-viewpager-item-ng, x-viewpager-item-pro, x-viewpager-ng, x-viewpager-pro, x-webcast-sdk-version, x-webkit-csp, x-webkit-csp-report-only, x-webview, x-www-form-urlencoded, x-xss-protection
+
+## 关键字命中的 Java 文件数（粗筛）
+- sign: 4333
+- mid: 2988
+- rsa: 1760
+- encrypt: 1009
+- signature: 751
+- md5: 573
+- turing: 325
+- decrypt: 292
+- aes: 224
+- sha256: 188
+- xposed: 149
+- hmac: 119
+- nonce: 99
+- checksum: 83
+- isroot: 49
+- trustmanager: 38
+- x-tt-token: 24
+- x_sign: 7
+- frida: 7
+- certificatepinner: 6
+- kg_sig: 3
+- kgsig: 2
+- x-sign: 2
+- x-ss-stub: 2
+- x-argus: 1
+- x-vc-bdturing: 1

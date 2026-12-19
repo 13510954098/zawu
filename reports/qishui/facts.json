@@ -1,0 +1,6184 @@
+{
+  "apk": {
+    "bytes": 125943236,
+    "sha256": "2dc3e6e5faf39c718296d8c471c2a1d5fb10a019ca421df19a7cd9aadff90fef",
+    "md5": "12ec1ea0dd438ffc232a533e56053220"
+  },
+  "manifest": {
+    "permissions": [
+      "android.permission.INTERNET",
+      "android.permission.SET_WALLPAPER",
+      "android.permission.CHANGE_WIFI_STATE",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.CAMERA",
+      "android.permission.VIBRATE",
+      "android.permission.WAKE_LOCK",
+      "android.permission.REQUEST_INSTALL_PACKAGES",
+      "android.permission.CHANGE_NETWORK_STATE",
+      "android.permission.BLUETOOTH",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "android.permission.WRITE_CALENDAR",
+      "com.luna.music.openadsdk.permission.TT_PANGOLIN",
+      "android.permission.SYSTEM_OVERLAY_WINDOW",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+      "android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS",
+      "android.permission.RECORD_AUDIO",
+      "android.permission.FOREGROUND_SERVICE_MICROPHONE",
+      "android.permission.DETECT_SCREEN_CAPTURE",
+      "com.luna.music.permission.MINIAPP_PROCESS_COMMUNICATION",
+      "android.permission.REORDER_TASKS",
+      "android.permission.INSTALL_SHORTCUT",
+      "android.permission.UNINSTALL_SHORTCUT",
+      "com.android.launcher.permission.READ_SETTINGS",
+      "com.htc.launcher.permission.READ_SETTINGS",
+      "com.htc.launcher.permission.UPDATE_SHORTCUT",
+      "com.anddoes.launcher.permission.UPDATE_COUNT",
+      "com.aliyun.homeshell.permission.WRITE_SETTINGS",
+      "com.aliyun.homeshell.permission.READ_SETTINGS",
+      "com.lenovo.launcher.permission.READ_SETTINGS",
+      "com.lenovo.launcher.permission.WRITE_SETTINGS",
+      "com.iLoong.permission.WRITE_SETTINGS",
+      "com.iLoong.permission.READ_SETTINGS",
+      "cn.nubia.launcher.permission.WRITE_SETTINGS",
+      "cn.nubia.launcher.permission.READ_SETTINGS",
+      "com.smartisanos.launcher.WRITE_DATABASE",
+      "com.smartisanos.launcher.READ_DATABASE",
+      "com.smartisanos.launcher.data.ExportDataProvider",
+      "com.teslacoilsw.launcher.permission.WRITE_SETTINGS",
+      "com.teslacoilsw.launcher.permission.READ_SETTINGS",
+      "com.meizu.flyme.launcher.permission.READ_SETTINGS",
+      "com.meizu.flyme.launcher.permission.WRITE_SETTINGS",
+      "com.ztemt.launcher.permission.WRITE_SETTINGS",
+      "com.ztemt.launcher.permission.READ_SETTINGS",
+      "com.zte.lqsoft.launcher.permission.READ_SETTINGS",
+      "com.zte.lqsoft.launcher.permission.WRITE_SETTINGS",
+      "com.baoruan.launcher2.permission.WRITE_SETTINGS",
+      "com.baoruan.launcher2.permission.READ_SETTINGS",
+      "com.fineos.launcher.permission.READ_SETTINGS",
+      "com.fineos.launcher.permission.WRITE_SETTINGS",
+      "com.ibingo.launcher.permission.WRITE_SETTINGS",
+      "com.ibingo.launcher.permission.READ_SETTINGS",
+      "com.zui.launcher.permission.WRITE_SETTINGS",
+      "com.zui.launcher.permission.READ_SETTINGS",
+      "com.zte.mifavor.launcher.permission.WRITE_SETTINGS",
+      "com.zte.mifavor.launcher.permission.READ_SETTINGS",
+      "com.lo.launcher.permission.READ_SETTINGS",
+      "com.lo.launcher.permission.WRITE_SETTINGS",
+      "com.android.tpwlauncher2.permission.WRITE_SETTINGS",
+      "com.android.tpwlauncher2.permission.READ_SETTINGS",
+      "com.android.sprdlauncher1.permission.READ_SETTINGS",
+      "com.android.sprdlauncher1.permission.WRITE_SETTINGS",
+      "com.s.launcher.permission.WRITE_SETTINGS",
+      "com.s.launcher.permission.READ_SETTINGS",
+      "com.zte.mobile.ZteLauncher3D.permission.READ_SETTINGS",
+      "com.zte.mobile.ZteLauncher3D.permission.WRITE_SETTINGS",
+      "com.android.launcher23.permission.READ_SETTINGS",
+      "com.android.launcher23.permission.WRITE_SETTINGS",
+      "com.mgyun.permission.READ_SETTINGS",
+      "com.mgyun.permission.WRITE_SETTINGS",
+      "com.asus.launcher3.permission.READ_SETTINGS",
+      "com.asus.launcher3.permission.WRITE_SETTINGS",
+      "com.hola.launcher.permission.READ_SETTINGS",
+      "com.hola.launcher.permission.WRITE_SETTINGS",
+      "com.qihoo360.home.permission.WRITE_SETTINGS",
+      "com.qihoo360.home.permission.READ_SETTINGS",
+      "com.slim.slimlauncher.permission.READ_SETTINGS",
+      "com.slim.slimlauncher.permission.WRITE_SETTINGS",
+      "com.huaqin.launcherEx.permission.WRITE_SETTINGS",
+      "com.huaqin.launcherEx.permission.READ_SETTINGS",
+      "com.epic.launcher.tw.permission.WRITE_SETTINGS",
+      "com.epic.launcher.tw.permission.READ_SETTINGS",
+      "com.android.lewalauncher.permission.READ_SETTINGS",
+      "com.android.lewalauncher.permission.WRITE_SETTINGS",
+      "com.Dean.launcher.permission.READ_SETTINGS",
+      "com.Dean.launcher.permission.WRITE_SETTINGS",
+      "app.cobo.launcher.permission.WRITE_SETTINGS",
+      "app.cobo.launcher.permission.READ_SETTINGS",
+      "com.alphalp.launcher.permission.WRITE_SETTINGS",
+      "com.alphalp.launcher.permission.READ_SETTINGS",
+      "com.lollipop.launcher.permission.READ_SETTINGS",
+      "com.lollipop.launcher.permission.WRITE_SETTINGS",
+      "com.l.launcher.permission.READ_SETTINGS",
+      "com.l.launcher.permission.WRITE_SETTINGS",
+      "com.dlto.atom.launcher.permission.READ_SETTINGS",
+      "com.dlto.atom.launcher.permission.WRITE_SETTINGS",
+      "com.android.sprdlauncher2.permission.WRITE_SETTINGS",
+      "com.android.sprdlauncher2.permission.READ_SETTINGS",
+      "com.konka.launcher2.permission.READ_SETTINGS",
+      "com.konka.launcher2.permission.WRITE_SETTINGS",
+      "com.mycheering.launcher.permission.WRITE_SETTINGS",
+      "com.mycheering.launcher.permission.READ_SETTINGS",
+      "com.microsoft.launcher.permission.READ_SETTINGS",
+      "com.microsoft.launcher.permission.WRITE_SETTINGS",
+      "com.nicelauncher.lolauncher.permission.READ_SETTINGS",
+      "com.nicelauncher.lolauncher.permission.WRITE_SETTINGS",
+      "com.jui.launcher3.permission.READ_SETTINGS",
+      "com.jui.launcher3.permission.WRITE_SETTINGS",
+      "com.android.launcher2.permission.READ_SETTINGS",
+      "com.android.launcher2.permission.WRITE_SETTINGS",
+      "com.qihoo360.launcher.permission.READ_SETTINGS",
+      "com.qihoo360.launcher.permission.WRITE_SETTINGS",
+      "com.lge.launcher.permission.READ_SETTINGS",
+      "com.lge.launcher.permission.WRITE_SETTINGS",
+      "net.qihoo.launcher.permission.READ_SETTINGS",
+      "net.qihoo.launcher.permission.WRITE_SETTINGS",
+      "org.adw.launcher_donut.permission.READ_SETTINGS",
+      "org.adw.launcher_donut.permission.WRITE_SETTINGS",
+      "com.huawei.launcher3.permission.READ_SETTINGS",
+      "com.huawei.launcher3.permission.WRITE_SETTINGS",
+      "com.sec.android.app.twlauncher.settings.READ_SETTINGS",
+      "com.sec.android.app.twlauncher.settings.WRITE_SETTINGS",
+      "com.anddoes.launcher.permission.READ_SETTINGS",
+      "com.anddoes.launcher.permission.WRITE_SETTINGS",
+      "com.tencent.qqlauncher.permission.READ_SETTINGS",
+      "com.tencent.qqlauncher.permission.WRITE_SETTINGS",
+      "com.huawei.launcher2.permission.READ_SETTINGS",
+      "com.huawei.launcher2.permission.WRITE_SETTINGS",
+      "com.ebproductions.android.launcher.permission.READ_SETTINGS",
+      "com.ebproductions.android.launcher.permission.WRITE_SETTINGS",
+      "telecom.mdesk.permission.READ_SETTINGS",
+      "telecom.mdesk.permission.WRITE_SETTINGS",
+      "com.modaco.android.launchergb.permission.READ_SETTINGS",
+      "com.modaco.android.launchergb.permission.WRITE_SETTINGS",
+      "com.sec.android.app.launcher.permission.READ_SETTINGS",
+      "com.sec.android.app.launcher.permission.WRITE_SETTINGS",
+      "com.bbk.launcher2.permission.READ_SETTINGS",
+      "com.bbk.launcher2.permission.WRITE_SETTINGS",
+      "com.android.launcher.permission.WRITE_SETTINGS",
+      "com.htc.launcher.permission.WRITE_SETTINGS",
+      "com.sec.android.app.twlauncher.WRITE_SETTINGS",
+      "com.sec.android.app.twlauncher.READ_SETTINGS",
+      "org.adw.launcher.permission.READ_SETTINGS",
+      "org.adw.launcher.permission.WRITE_SETTINGS",
+      "org.adwfreak.launcher.permission.READ_SETTINGS",
+      "org.adwfreak.launcher.permission.WRITE_SETTINGS",
+      "com.gau.go.launcherex.permission.READ_SETTINGS",
+      "com.gau.go.launcherex.permission.WRITE_SETTINGS",
+      "com.fede.launcher.permission.READ_SETTINGS",
+      "com.fede.launcher.permission.WRITE_SETTINGS",
+      "com.oppo.launcher.permission.READ_SETTINGS",
+      "com.oppo.launcher.permission.WRITE_SETTINGS",
+      "com.nd.android.launcher.permission.READ_SETTINGS",
+      "com.nd.android.launcher.permission.WRITE_SETTINGS",
+      "com.android.mylauncher.permission.READ_SETTINGS",
+      "com.android.mylauncher.permission.WRITE_SETTINGS",
+      "com.huawei.android.launcher.permission.READ_SETTINGS",
+      "com.huawei.android.launcher.permission.WRITE_SETTINGS",
+      "com.huawei.launcher.permission.READ_SETTINGS",
+      "com.huawei.launcher.permission.WRITE_SETTINGS",
+      "com.mx.launcher.permission.READ_SETTINGS",
+      "com.mx.launcher.permission.WRITE_SETTINGS",
+      "com.android.launcher3.permission.READ_SETTINGS",
+      "com.android.launcher3.permission.WRITE_SETTINGS",
+      "com.google.android.launcher.permission.READ_SETTINGS",
+      "com.google.android.launcher.permission.WRITE_SETTINGS",
+      "android.permission.WRITE_SETTINGS",
+      "android.permission.NFC",
+      "android.permission.QUERY_ALL_PACKAGES",
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.READ_MEDIA_VISUAL_USER_SELECTED",
+      "android.permission.HIGH_SAMPLING_RATE_SENSORS",
+      "com.android.launcher.permission.INSTALL_SHORTCUT",
+      "com.android.launcher.permission.UNINSTALL_SHORTCUT",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.BLUETOOTH_SCAN",
+      "android.permission.BLUETOOTH_CONNECT",
+      "android.permission.BLUETOOTH_ADMIN",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.USE_FINGERPRINT",
+      "android.permission.DETECT_SCREEN_RECORDING",
+      "android.permission.USE_BIOMETRIC",
+      "android.permission.FLASHLIGHT",
+      "android.permission.HIDE_OVERLAY_WINDOWS",
+      "com.luna.music.permission.cjpay.multi.process",
+      "android.permission.BROADCAST_STICKY",
+      "com.luna.music.permission.timon.MY_BROADCAST_PERMISSION",
+      "com.sec.android.provider.badge.permission.READ",
+      "com.sec.android.provider.badge.permission.WRITE",
+      "com.sonyericsson.home.permission.BROADCAST_BADGE",
+      "com.sonymobile.home.permission.PROVIDER_INSERT_BADGE",
+      "com.majeur.launcher.permission.UPDATE_BADGE",
+      "com.huawei.android.launcher.permission.CHANGE_BADGE",
+      "com.hihonor.android.launcher.permission.CHANGE_BADGE",
+      "android.permission.READ_APP_BADGE",
+      "me.everything.badger.permission.BADGE_COUNT_READ",
+      "me.everything.badger.permission.BADGE_COUNT_WRITE",
+      "android.permission.UPDATE_APP_BADGE",
+      "com.vivo.notification.permission.BADGE_ICON",
+      "com.vivo.abe.permission.launcher.notification.num",
+      "com.huawei.permission.ACCESS_HW_KEYSTORE",
+      "com.hihonor.security.permission.ACCESS_THREAT_DETECTION",
+      "com.asus.msa.SupplementaryDID.ACCESS",
+      "com.luna.music.permission.MIPUSH_RECEIVE",
+      "com.soter.permission.ACCESS_SOTER_KEYSTORE",
+      "android.permission.ACCELEROMETER",
+      "android.permission.GYROSCOPE",
+      "com.xiaomi.security.permission.ACCESS_XSOF",
+      "com.luna.music.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+      "miui.permission.READ_STEPS",
+      "com.luna.music.permission.PROCESS_PUSH_MSG",
+      "com.luna.music.permission.PUSH_PROVIDER",
+      "com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO"
+    ],
+    "components": [
+      {
+        "type": "activity",
+        "name": "com.luna.biz.main.main.MainActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.main.main.navigation.separate.SeparateNavActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.main.main.SchemeActivity",
+        "exported": "true",
+        "filters": 6
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.music.wxapi.WXEntryActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.music.douyinapi.DouYinEntryActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minix.ShortcutProxyActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minix.game.ShortcutProxyActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.playing.lockscreen.LockScreenActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.playing.landscape.LandscapeFeedActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.ad.view.container.AdActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.excitingvideo.ExcitingVideoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.ad.adns.dsp.landing.AdLandingBrowserActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.ad.adns.luna.LunaRewardActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.share.executor.ShareOverMiniAppActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.account.sdk.login.ui.XAccountHostActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.profile.impl.account.NewAccountLoginActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.profile.impl.account.DouyinEntryActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.profile.impl.account.NewUserProfileActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.lucky.impl.widget.CoinDesktopWidgetClickActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.hybrid.activity.HybridActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.hybrid.protocol.ProtocolHybridActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.hybrid.activity.LunaBulletActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.anniex.container.ui.AnnieXDefaultActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.hybrid.activity.HybridMediaPickerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.minix.impl.pay.BdpTransferActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.music.wxapi.WXPayEntryActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.gallery.main.GalleryActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.gallery.preview.v2.ImagePreviewV2Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.biz.gallery.crop.CropActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.luna.common.arch.acp.AcpActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.sif.container.SifContainerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.sif.container.prerender.SifPreRenderActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.sif.container.upload.SifImageChooseUploadActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.sif.container.xscreen.SifXScreenVideoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.ad.sdk.impl.ipc.AdIpcMainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckydog.window.dialog.LuckyDogFlexibleDialog",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckydog.window.dialog.LuckyDogLowUpdateDialog",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckydog.tokenunion.dataunion.DataUnionActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckycat.impl.browser.LuckyCatBrowserActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckycat.lynx.impl.project.ProjectActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckycat.lynx.impl.view.JumpKllkActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckycat.impl.project.ProjectActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckycat.impl.view.JumpKllkActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckycat.impl.lynx.LuckyCatLynxActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckycat.impl.lynx.LuckyCatLynxTransparentActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckycat.container.impl.project.ProjectActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ug.sdk.luckycat.container.impl.view.JumpKllkActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.ec.hybrid.card.scan.ECLynxCardDebugActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.ies.bullet.base.ui.SimpleBulletContainerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.appbase.locate.map.BdpMapActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.appbase.view.ViewWindowActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.appbase.media.chooser.BdpMediaPickActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.bdpplatform.service.image.PreviewImageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostStackActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostStackActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostFloatStyleActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostFloatStyleActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostFloatStyleActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppHostFloatStyleActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTranslucentActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTranslucentActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTranslucentActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTranslucentActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsInHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsInHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsInHostStackActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsInHostStackActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTransInHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTransInHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTransInHostStackActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsTransInHostStackActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXFloatStyleActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXFloatStyleActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXHostStackFloatActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXHostStackFloatActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractHostProcessActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractHostProcessActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractHostProcessFloatActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractHostProcessFloatActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractHostStackProcessActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractHostStackProcessActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractHostStackProcessFloatActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractHostStackProcessFloatActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractFARActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.base.file.document.AppbrandOpenDocumentActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.map.AppbrandMapActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.map.AppbrandChooseLocationActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.permission.PermissionSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.permission.subpage.BaseSubPermissionSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.permission.subpage.LifeServicePermissionSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.permission.subpage.microapk.MicroApkSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.debug.ProjectSettingsActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.debug.NetworkToolboxActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.debug.SecurityDebugActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.feedback.entrance.FAQActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.permission.PrivacyAgreementActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.backuppage.BackupPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.about.AboutActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.about.MicroAppSubjectInfoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.feedback.FeedbackRecordActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.activity.OpenSchemaRelayActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.activity.OpenSchemaHostStackRelayActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.business.extra.launchapp.LaunchAppMiddleActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.activity.MoveHostFrontActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.facialverify.FacialVerifyProtocolActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.activity.KeepActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.facialverify.OnePixelFacialVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.business.pay.OnePixelPayActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapphost.ad.ipc.AdIpcActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.activity.TTWebViewLoadingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.component.nativeview.rtc.MiniAppRtcActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.debug.push.PushRoomDebugActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tt.miniapp.trust.TrustTransferActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.se.easteregg.EasterEggActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameActivity4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleActivity4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameInHostStackActivity4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentInHostStackActivity4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameTransparentLandscapeInHostStackActivity4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameFloatStyleHostStackActivity4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessFloatStyleActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessFloatStyleActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessFloatStyleHostStackActivity0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniGameHostProcessFloatStyleHostStackActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.chooser.PickerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.chooser.PreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.document.AppbrandOpenDocumentActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.map.AppbrandMapActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.map.AppbrandChooseLocationActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.permission.PermissionSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.settings.ProjectSettingsActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.feedback.entrance.FAQActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.about.AboutActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.feedback.FeedbackRecordActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.activity.OpenSchemaRelayActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.activity.OpenSchemaHostStackRelayActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.business.extra.launchapp.LaunchAppMiddleActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.activity.MoveHostFrontActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.facialverify.FacialVerifyProtocolActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.subscribe.SubscriptionSettingsActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.activity.KeepActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.facialverify.OnePixelFacialVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.business.pay.OnePixelPayActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapphost.ad.ipc.AdIpcActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.minigame.bdpplatform.service.image.PreviewImageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.minigame.appbase.view.ViewWindowActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.minigame.appbase.media.chooser.BdpMediaPickActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.minigame.merge.miniapp.debugv2.push.PushRoomDebugActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.epicgames.ue4.SplashActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.stark.StarkPlayerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.unitycontainer.download.StarkNotification",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdp.app.miniapp.lynx.view.ui.MiniAppBulletContainerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.minigame.merge.appbase.media.chooser.BdpMediaPickActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.AlipayResultActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.caijing.sdk.infra.base.impl.alipay.CJPayAlipaySignReturnActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.verify.activity.DyVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.verify.activity.DyStepUpIFrameActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.voiceprint.ui.VoicePrintActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.integrated.counter.activity.IntegratedCounterActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.integrated.counter.activity.CJPayCounterActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.ttcjpayactivity.TTCJPayTransActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.multiprocess.CJPayMainProcessActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.base.auth.activity.CJPayRealNameAuthActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.base.container.ui.PayFullActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.caijing.cjpay.env.permission.PermissionHandlerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.base.h5.CJPayH5Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.kmp.unify_counter.ui.UnifyCounterActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.kmp.demo.CJKmpDemoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.kmp.demo.CJKmpDialogDemoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.kmp.transport.ui.CJTransportContainerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.kmp.demo.CJTransportDemoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.base.annie.CJPayBankSignH5Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.base.h5.CJPayChooseMediaCallBackActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.ocr.activity.CJPayOCRIDCardActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.ocr.activity.CJPayOCRIDCardOptActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.ocr.activity.CJPayOCRBankCardActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.ocr.activity.CJPayOCRIdentityActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.ocr.activity.CJPayOCRPassportActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.largeamount.ui.CJPayLargeAmountActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.base.ui.dialog.CJPayLynxStandardKeepActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.agreement.activity.CJPayAgreementActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.balancerecharge.activity.CJPayRechargeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.balancewithdraw.activity.CJPayWithdrawActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.activity.CJPayLimitErrorActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.activity.CJPayH5ActivateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.base.ui.SetPwdActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.base.pay.CJPayNewCardActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.base.ui.CJPaySmsCodeCheckActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.base.ui.activity.AllBankSelectActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.cardlist.activity.CJPayFrontCardListMethodActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.mybankcard.activity.CJPayBankCardActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.mybankcard.activity.CJPayBankCardDetailActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.mybankcard.activity.CJPayAllBankCardActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.bindcard.normal.ui.activity.CJPayCardBinActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.bindcard.normal.ui.activity.CJPayFourElementsSafeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.bindcard.normal.ui.activity.CJPayIDSelectorActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.bindcard.normal.ui.activity.CJPayIndependentMainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.quickbind.ui.SelectBankCardType2Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.quickbind.ui.TwoElementAuth3Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.quickbind.ui.SmsFullPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.unionpay.ui.UnionPayTwoElementsActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.unionpay.ui.UnionPayAuthActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bindcard.unionpay.ui.UnionPayBindCardActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.counter.activity.CJPayCheckoutCounterActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.counter.outer.CJPayOuterCounterActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.counter.outer.NewOuterCounterActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.facelive.view.CJPayFaceLiveSignActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.facelive.view.CJPayFaceGuideActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.facelive.view.CJPayFaceTransferActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.fingerprint.CJPayInputPasswordActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.counter.activity.CJPayFrontETCounterActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.counter.activity.CJPayFrontStandardCounterActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.counter.activity.CJPayIncomeLynxOpenAccountActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.counter.dypay.activity.DyPayETActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.counter.dypay.activity.DyPayStandardActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.outer.authorize.ui.activity.CJPayOuterAuthorizeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.front.counter.directbank.DirectBankActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.paymentmethod.ui.PaymentMethodActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.paymentmethod.std.ui.StdPaymentMethodActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.security.loading.view.CJPaySecurityLoadingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.bdpay.sign.view.SignOnlyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.supplementarysign.activity.CJPaySSUpdateCardInfoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.supplementarysign.activity.CJPaySSSmsVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.thirdparty.supplementarysign.activity.CJPaySSAgreementActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.fastpay.activity.FastPayActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.superpay.SuperPayVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.superpay.SuperPayAgainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.outer.pay.view.OuterPayDefaultActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.outer.pay.view.OuterPayLoginContainerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.integrated.sign.counter.activity.SignCounterActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.cybs.ui.StepUpIFrameActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.base.alipay.AliPayH5Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.base.h5.ui.LynxActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.caijing.sdk.biz.trip.CJTripActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.ocr.activity.CJPayOCRActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.ocr.activity.CJPayOCROptionActivityV2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.android.ttcjpaysdk.ocr.view.CJOcrTransferActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.update.UpdateProgressActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.downloadlib.custominstall.CustomInstallActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.downloadlib.addownload.compliance.AppPrivacyPolicyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.downloadlib.addownload.compliance.AppRegInfoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.downloadlib.addownload.compliance.AppDetailInfoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.downloadlib.addownload.compliance.AppDescriptionInfoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.downloadlib.activity.TTDelegateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.downloadlib.activity.AppInfoDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.downloadlib.activity.JumpKllkActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.account.sdk.login.ui.SelectAreaCodeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.account.sdk.login.ui.XAccountHostHalfActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.account.sdk.login.entry.DouyinEntryActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.account.sdk.login.entry.TTEntryActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.account.sdk.login.ui.webauth.WebAuthActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.antiaddiction.ui.TeenIntroduceActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.antiaddiction.ui.TeenTranslucentActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.antiaddiction.ui.TeenWebViewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.antiaddiction.ui.TeenTimeLockActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.antiaddiction.ui.TeenPasswordActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.antiaddiction.ui.TeenDebugActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.antiaddiction.ui.TeenSelectAreaCodeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.open.aweme.lynx_auth.media.MultiImagePreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.GifPermissionBootActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.GifPermissionDynamicActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.GifPermissionToastActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.HwBackHelperActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.GoogleBackHelperActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.BusinessBSysActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.BusinessTSysActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.BusinessTstSysActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.BusinessMockDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.GoogleTstSysActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.GoogleBottomSysActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.GoogleTopSysActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.GoogleNotificationPermissionRequestActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.InAppWindowBottomActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.InAppWindowTopActivityForExit",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.InAppWindowTopActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.push.permission.boot.component.SettingsPagePermissionDialogBottomActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.twiceverify.TwiceVerifyWebActivityV2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.BdTuringVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.BdTuringWebLiveActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.BdTuringQaSmsVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.identityverify.IdentityDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.livedetect.TuringLiveDetectActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.livedetect.TuringLiveDetectGuideActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.livedetect.TuringLiveDetectWebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.comonui.VerifyConfirmDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdturing.comonui.CommonWebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.account.twiceverify.TwiceVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.open.aweme.adapter.anniex.LynxPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.timon.permission_keeper.activity.TimonPermissionManagerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.timon.permission_keeper.activity.RequestPermissionActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.dypay.activity.DyPayInstallGuideActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.dypay.activity.DyPayEntranceActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.cert.manager.permission.PermissionActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.push.notification.PushActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.push.notification.PassThoughActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.push.alliance.partner.Activity21",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.push.alliance.partner.Activity22",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.push.alliance.partner.Activity23",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.notification.activity.BannerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.notification.activity.SmpBannerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.notification.activity.PushBannerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.account.group_onekey.AccountGroupAuthCallbackActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.deviceregister.AActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.ShowDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.bdinstall.migrate.MigrateDetectorActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.MiraPluginListActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.MiraErrorBackupActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.MiraDefaultActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.RedirectActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.PluginLoaderActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubTranslucentActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity3",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity4",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity5",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity6",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity7",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity8",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity9",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubStandardActivity10",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTopActivity1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTopActivity2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTopActivity3",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTopActivity4",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTopActivity5",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTaskActivity1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTaskActivity2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTaskActivity3",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTaskActivity4",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleTaskActivity5",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleInstanceActivity1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleInstanceActivity2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleInstanceActivity3",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleInstanceActivity4",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p0.StubSingleInstanceActivity5",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubTranslucentActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubStandardActivity1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubStandardActivity2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubStandardActivity3",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubStandardActivity4",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubStandardActivity5",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubSingleTopActivity1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubSingleTopActivity2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubSingleTopActivity3",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubSingleTaskActivity1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubSingleTaskActivity2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubSingleTaskActivity3",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubSingleInstanceActivity1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubSingleInstanceActivity2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.mira.stub.p1.StubSingleInstanceActivity3",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.account.share.data.write.activity.ShareDataActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.account.share.data.read.ReadTempActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.ad.applinksdk.core.activity.TTDelegateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.open.douyin.ui.DouYinWebAuthorizeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.open.douyin.impl.openapp.startapp.DouYinSDKEntryActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.lynx.webview.internal.TTWebSDKDebug",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.lynx.webview.internal.SwitchValuesActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.socialbase.appdownloader.view.DownloadTaskDeleteActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.socialbase.appdownloader.view.JumpUnknownSourceActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.socialbase.appdownloader.view.MultiProcessDownloadTaskDeleteActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.socialbase.appdownloader.view.MultiProcessJumpUnknownSourceActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.praisedialoglib.ui.PraiseDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.safe.mode.internal.ui.SafeModeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.sina.weibo.sdk.web.WebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.sina.weibo.sdk.share.ShareTransActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.sina.weibo.sdk.share.ShareStoryActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.sina.weibo.sdk.share.ShareChatActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.sina.weibo.sdk.share.ShareResultActivity",
+        "exported": "true",
+        "filters": 2
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTNativePageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTWebPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTPlayableWebPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTVideoWebPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTVideoScrollWebPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTDelegateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTRewardVideoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTRewardVideoLandscapeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoLandscapeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.stub.activity.Stub_Standard_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.stub.activity.Stub_Standard_Portrait_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.stub.activity.Stub_Standard_Activity_T",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.stub.activity.Stub_Standard_Landscape_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.stub.activity.Stub_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.stub.activity.Stub_SingleTask_Activity_T",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.stub.activity.Stub_SingleTask_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.msdk.api.activity.TTDelegateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.msdk.api.activity.TTTransparentActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.msdk.core.admanager.reward.rewardagain.GMRewardAgainDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.vivo.push.sdk.LinkProxyClientActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.socialbase.appdownloader.view.DownloadHandleNotificationActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.H5PayActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.H5AuthActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.PayResultActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.H5OpenAuthActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.APayEntranceActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.huawei.hms.support.api.push.TransActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.xiaomi.mipush.sdk.NotificationClickedActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.account.open.tt.impl.TTWebAuthorizeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.huawei.hms.activity.BridgeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.huawei.hms.activity.EnableServiceActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity-alias",
+        "name": "com.luna.music.auth.AccountGroupAuthCallbackActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.message.NotifyService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.socialbase.downloader.notification.DownloadNotificationService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.socialbase.downloader.downloader.DownloadService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.heytap.msp.push.service.DataMessageCallbackService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.feedbackerlib.service.FloatWindowService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.newmedia.redbadge.RedBadgePushProcessService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.common.process.service.CrossProcessServiceForPush",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.common.process.service.CrossProcessServiceForMain",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.mipush.sdk.PushMessageHandler",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.amap.api.location.APSService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.mipush.sdk.BaseService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.push.service.XMJobService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.push.service.XMPushService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.mipush.sdk.WidgetProviderPushMessageHandler",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.mipush.sdk.WidgetProviderMessageHandleService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.luna.biz.playing.player.PlayerService",
+        "exported": "true",
+        "filters": 2
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.android.livesdk.notification.AudioLiveService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.android.openlive.record.DefaultRecordService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.android.livesdk.bgService.LiveMediaSessionService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.android.livesdk.notification.multilink.MultiLinkCaptureNotificationService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.android.livesdk.floatview.VideoFloatWindowService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.android.livesdk.bytecast.WireCastService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.sdk.openadsdk.core.multipro.aidl.BinderPoolService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.android.ad.sdk.impl.ipc.AdIpcMainService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.ug.sdk.luckydog.task.CrossoverService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.tt.miniapphost.placeholder.MiniAppChildProcessMultiInsService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdp.app.interactgame.placeholder.InteractProcessXService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdp.app.miniapp.se.feedback.FeedbackRecordService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.tt.miniapp.livecast.core.serivce.HostLiveCastForegroundService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.tt.miniapp.livecast.core.serivce.MiniAppLiveCastForegroundService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniappService0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniappService1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniappService2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniappService3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.minigame.merge.miniapphost.placeholder.MiniappService4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.minigame.merge.miniapphost.feedback.FeedbackRecordService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.minigame.nativegame.download.SCDownloadService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.minigame.nativegame.download.SCMainProcessService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.minigame.merge.appbase.ipc.MiniGameMainIpcService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.android.ttcjpaysdk.base.h5.cjjsb.CountDownWidgetCacheService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdp.bdpbase.ipc.extention.MainDefaultIpcService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.session.MediaSessionService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService5",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService6",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService7",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService8",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService9",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService10",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService11",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService12",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService13",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService14",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService15",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService16",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService17",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService18",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p0.StubService19",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService5",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService6",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService7",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService8",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService9",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p1.StubService10",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p3.StubService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p3.StubService1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p4.StubService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p4.StubService1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p4.StubService2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.stub.p4.StubService3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.message.log.LogService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.newmedia.redbadge.RedbadgeHandler",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.push.alliance.partner.Service1",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.push.alliance.DsProcessService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.push.alliance.partner.MrService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.push.alliance.partner.MdService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.push.alliance.partner.Service2",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.push.alliance.partner.Service3",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.a.a.XmFgService21",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.a.a.XmFgService22",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.a.a.XmFgService23",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.push.alliance.partner.RemoteViewsService1",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.push.alliance.partner.MainRemoteViewsService1",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.push.HwSmartFenceService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.mira.stub.RedirectService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.mira.am.KeepAlive",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.mira.am.KeepAlive$InnerService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.mira.stub.p0.StubService1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.mira.stub.p0.StubService2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.mira.stub.p0.StubService3",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.mira.stub.p0.StubService4",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.mira.stub.p1.StubService1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.mira.stub.p1.StubService2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.common.wschannel.server.WsChannelService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.common.wschannel.client.WsClientService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.mipush.sdk.SmpPushMessageHandler",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.mipush.sdk.MessageHandleService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.mipush.sdk.SmpMessageHandleService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.common.process.service.CrossProcessServiceForPushService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.common.process.service.CrossProcessServiceForSmp",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.common.MainProcessEventService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.honor.HonorMessageListenerService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.badger.service.SensorDataService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bm.badgervi.BadgerVIService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.keepalive.MainProcessChannelService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.keepalive.MainProcessCrossProcessServiceForPushService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.keepalive.MainProcessNotifyService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.keepalive.MainProcessMsgDistributeService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.keepalive.MainProcessXMPushService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.keepalive.MainProcessUmengIntentService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.keepalive.MainProcessLogService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.bdauditsdkbase.keepalive.stub.NotifyService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "androidx.room.MultiInstanceInvalidationService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService5",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService6",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService7",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService8",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.SandboxedProcessService9",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.PrivilegedProcessService0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.PrivilegedProcessService1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.PrivilegedProcessService2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.PrivilegedProcessService3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.bytedance.org.chromium.content.app.PrivilegedProcessService4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService0",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService5",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService6",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService7",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService8",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "org.chromium.content.app.SandboxedProcessService9",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.heytap.msp.push.service.CompatibleDataMessageCallbackService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.heytap.msp.push.service.SmpDataMessageCallbackService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.heytap.msp.push.service.SmpCompatibleDataMessageCallbackService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.socialbase.downloader.downloader.IndependentProcessDownloadService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.socialbase.downloader.impls.DownloadHandleService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.socialbase.downloader.downloader.SqlDownloadCacheService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.huawei.MessageService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.vivo.push.sdk.service.CommandClientService",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.vivo.push.sdk.service.MainCommandClientService",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.socialbase.appdownloader.DownloadHandlerService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.ss.android.socialbase.appdownloader.RetryJobSchedulerService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.huawei.hms.support.api.push.service.HmsMsgService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.huawei.agconnect.core.ServiceDiscovery",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.playing.player.BachMediaButtonReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.playing.desktopwidget.PlayingDesktopWidget2x2Provider",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.playing.desktopwidget.PlayingDesktopWidget4x2Provider",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.playing.desktopwidget.PlayingDesktopWidget4x4Provider",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.playing.desktopwidget.PlayingDesktopWidgetActionReceiver",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.playing.desktopwidget.PlayingDesktopWidgetPinResultReceiver",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.playing.widget.feedmode.FeedModeWidgetClickReceiver",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.playing.widget.feedmode.FeedMode2x2WidgetProvider",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.playing.widget.feedmode.FeedMode4x2WidgetProvider",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.lucky.impl.widget.CoinDesktopWidgetRefreshReceiver",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.biz.lucky.impl.widget.CoinDesktopWidgetProvider",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.luna.common.arch.widget.desktop.DesktopAppWidgetPinResultReceiver",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.ss.android.downloadlib.core.download.DownloadReceiver",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.bytedance.ies.xelement.defaultimpl.player.impl.plugin.mediasession.MediaSessionReceiver",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.bytedance.push.event.sync.SmpSignalReceiver",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.a.b.SmpReceiver1",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.a.b.SmpReceiver2",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.a.b.SmpReceiver3",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.bytedance.notification.NotificationDeleteBroadcastReceiver",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.bytedance.notification.SmpNotificationDeleteBroadcastReceiver",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.bytedance.notification.NotificationButtonClickBroadcastReceiver",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.bytedance.applog.collector.Collector",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.xiaomi.push.service.receivers.PingReceiver",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.xiaomi.push.service.receivers.MIPushMessageHandler",
+        "exported": "true",
+        "filters": 3
+      },
+      {
+        "type": "receiver",
+        "name": "com.xiaomi.push.service.receivers.SmpMIPushMessageHandler",
+        "exported": "true",
+        "filters": 3
+      },
+      {
+        "type": "receiver",
+        "name": "com.xiaomi.push.service.receivers.WidgetProviderMIPushMessageHandler",
+        "exported": "true",
+        "filters": 3
+      },
+      {
+        "type": "receiver",
+        "name": "com.bytedance.embedapplog.collector.Collector",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.huawei.hms.support.api.push.PushMsgReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.huawei.hms.support.api.push.PushReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.vivo.VivoPushMessageReceiver",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.vivo.SmpVivoPushMessageReceiver",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "provider",
+        "name": "com.luna.biz.main.init.net.ttnet.MultiProcessSharedProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.luna.biz.share.opensdk.ShareSdkFileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "androidx.core.content.FileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.sdk.openadsdk.multipro.TTMultiProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.sdk.openadsdk.TTFileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.luna.biz.ad.biz.init.TTDownloaderFileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.luna.biz.gallery.ImagePickerProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.caijing.sdk.infra.base.api.plugin.provider.CJPayFileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.ss.android.downloadlib.addownload.TTDownloaderProvider",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.apm.battery.dao.MonitorContentProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.bdturing.ttnet.BdTuringInitProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.upc.cache.ApiMultiProcessSharedProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.timon.permission.storage.model.TimonMediaFileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.ss.android.push.PushFileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "android.support.v4.content.FileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.alliance.partner.Provider1",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.alliance.partner.Provider2",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.alliance.partner.Provider3",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.alliance.partner.Provider4",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.alliance.partner.MainProvider1",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.alliance.partner.MainProvider2",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.alliance.DepthsProcessProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.alliance.partner.MainProvider3",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.alliance.base.component.PreLoadMainProcessProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.android.sdk.bdticketguard.TicketGuardProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.frankie.provider.FrankieProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.ss.android.token.AuthTokenMultiProcessSharedProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.ss.android.token.TokenObjectProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.bdinstall.BDInstallProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.mira.pm.PluginPackageManagerProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.mira.am.PluginActivityManagerProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.mira.stub.p0.StubContentProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.mira.stub.p1.StubContentProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.ss.android.account.share.data.write.provider.SecShareDataProvider",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.common.wschannel.WsChannelMultiProcessSharedProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.ss.android.pushmanager.setting.PushMultiProcessSharedProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.settings.storage.MainProcessSettingsProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.push.settings.storage.SmpProcessSettingsProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.ug.sdk.share.impl.provider.ShareSdkProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "androidx.startup.InitializationProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.dataplatform.ABExtraProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.keva.ext.fast.KevaMultiProcessContentProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.safe.mode.common.SafeModeFileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.sina.weibo.sdk.content.FileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.sdk.openadsdk.stub.server.DownloaderServerManager",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.sdk.openadsdk.stub.server.MainServerManager",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.pangle.provider.MainProcessProviderProxy",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.pangle.FileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.huawei.hms.support.api.push.PushProvider",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.huawei.agconnect.core.provider.AGConnectInitializeProvider",
+        "exported": "false",
+        "filters": 0
+      }
+    ],
+    "links": [
+      {
+        "scheme": "luna",
+        "host": null
+      },
+      {
+        "scheme": "cj_pay_alipay_sign",
+        "host": null
+      },
+      {
+        "scheme": "cjsign",
+        "host": "com.luna.music"
+      }
+    ],
+    "meta_data": [
+      "VERSION_NAME",
+      "RELEASE_BUILD",
+      "VERSION_CODE",
+      "UPDATE_VERSION_CODE",
+      "SS_VERSION_NAME",
+      "SS_VERSION_CODE",
+      "UPDATE_VERSION_CODE",
+      "design_width",
+      "design_height",
+      "meta_channel",
+      "support_vivo_musicwidgetmix_value",
+      "support_vivo_musicwidgetmix_token",
+      "support_vivo_musicwidgetmix_logo_color",
+      "com.amap.api.v2.apikey",
+      "com.huawei.hms.client.appid",
+      "APPKEY",
+      "com.vivo.push.app_id",
+      "com.vivo.push.api_key",
+      "com.hihonor.push.app_id",
+      "com.alliance.sdk.version.name",
+      "com.alliance.sdk.version.code",
+      "com.alliance.sdk.update.version.code",
+      "com.depths.sdk.support.mr",
+      "com.depths.sdk.support.md",
+      "com.xiaomi.security.xsof.client.version",
+      "com.bytedance.org.chromium.content.browser.SANDBOXED_SERVICES_NAME",
+      "com.bytedance.org.chromium.content.browser.NUM_SANDBOXED_SERVICES",
+      "com.bytedance.org.chromium.content.browser.PRIVILEGED_SERVICES_NAME",
+      "com.bytedance.org.chromium.content.browser.NUM_PRIVILEGED_SERVICES",
+      "org.chromium.content.browser.SANDBOXED_SERVICES_NAME",
+      "org.chromium.content.browser.NUM_SANDBOXED_SERVICES",
+      "ZEUS_PLUGIN_PANGLE",
+      "ZEUS_PLUGIN_com.byted.csj.ext",
+      "com.huawei.hms.client.service.name:push",
+      "com.huawei.hms.min_api_level:push:push",
+      "MIPUSH_SDK_VERSION_CODE",
+      "MIPUSH_SDK_VERSION_NAME",
+      "sdkVersion",
+      "sdk_version_vivo",
+      "local_iv",
+      "com.vivo.push.support_monitor",
+      "com.hihonor.push.mapi_sdk_version",
+      "com.hihonor.push.sdk_version",
+      "com.huawei.hms.client.service.name:opendevice",
+      "com.huawei.hms.min_api_level:opendevice:push",
+      "com.huawei.hms.client.service.name:base",
+      "com.huawei.hms.min_api_level:base:hmscore",
+      "availableLoaded"
+    ],
+    "package": "com.luna.music",
+    "compile_sdk": "34",
+    "version_name": "22.1.0",
+    "version_code": "100221030",
+    "min_sdk": "21",
+    "target_sdk": "30",
+    "uses_cleartext": null,
+    "network_security_config": null,
+    "allow_backup": null,
+    "debuggable": null,
+    "app_class": "com.luna.biz.main.application.MainApplication"
+  },
+  "dex": {
+    "bytes": 231920404,
+    "class_count": 180128,
+    "top_p2": [
+      [
+        "com/bytedance",
+        34592
+      ],
+      [
+        "java/lang",
+        32836
+      ],
+      [
+        "com/luna",
+        31130
+      ],
+      [
+        "androidx/compose",
+        12633
+      ],
+      [
+        "java/util",
+        6702
+      ],
+      [
+        "com/ss",
+        5855
+      ],
+      [
+        "kotlin/jvm",
+        4607
+      ],
+      [
+        "org/bouncycastle",
+        2587
+      ],
+      [
+        "com/android",
+        2562
+      ],
+      [
+        "com/lynx",
+        2329
+      ],
+      [
+        "com/google",
+        2308
+      ],
+      [
+        "android/view",
+        2204
+      ],
+      [
+        "com/relax",
+        1832
+      ],
+      [
+        "android/content",
+        1804
+      ],
+      [
+        "kotlinx/coroutines",
+        1488
+      ],
+      [
+        "android/graphics",
+        1448
+      ],
+      [
+        "io/reactivex",
+        1364
+      ],
+      [
+        "kotlin/reflect",
+        1127
+      ],
+      [
+        "android/os",
+        1116
+      ],
+      [
+        "com/facebook",
+        1060
+      ],
+      [
+        "androidx/core",
+        1013
+      ],
+      [
+        "kotlinx/serialization",
+        896
+      ],
+      [
+        "kotlin/coroutines",
+        864
+      ],
+      [
+        "java/io",
+        831
+      ],
+      [
+        "androidx/lifecycle",
+        740
+      ],
+      [
+        "com/huawei",
+        722
+      ],
+      [
+        "android/app",
+        714
+      ],
+      [
+        "android/widget",
+        704
+      ],
+      [
+        "androidx/navigation",
+        696
+      ],
+      [
+        "com/xiaomi",
+        667
+      ]
+    ],
+    "top_p3": [
+      [
+        "com/luna/biz",
+        17150
+      ],
+      [
+        "java/lang/String",
+        15827
+      ],
+      [
+        "com/luna/common",
+        12433
+      ],
+      [
+        "com/bytedance/android",
+        8245
+      ],
+      [
+        "androidx/compose/ui",
+        5349
+      ],
+      [
+        "java/lang/Object",
+        4413
+      ],
+      [
+        "com/ss/android",
+        3996
+      ],
+      [
+        "java/lang/Integer",
+        3853
+      ],
+      [
+        "kotlin/jvm/functions",
+        3817
+      ],
+      [
+        "com/bytedance/ies",
+        3471
+      ],
+      [
+        "com/bytedance/sdk",
+        3320
+      ],
+      [
+        "androidx/compose/foundation",
+        2626
+      ],
+      [
+        "com/android/ttcjpaysdk",
+        2547
+      ],
+      [
+        "java/lang/Long",
+        2540
+      ],
+      [
+        "java/util/List",
+        2342
+      ],
+      [
+        "java/lang/Boolean",
+        1978
+      ],
+      [
+        "androidx/compose/runtime",
+        1938
+      ],
+      [
+        "com/relax/relaxframework",
+        1578
+      ],
+      [
+        "com/lynx/tasm",
+        1425
+      ],
+      [
+        "java/util/Map",
+        1234
+      ],
+      [
+        "androidx/compose/material3",
+        1071
+      ],
+      [
+        "com/google/common",
+        1052
+      ],
+      [
+        "com/bytedance/salamander",
+        1052
+      ],
+      [
+        "java/util/concurrent",
+        1002
+      ],
+      [
+        "com/bytedance/bdp",
+        970
+      ],
+      [
+        "com/luna/music",
+        965
+      ],
+      [
+        "androidx/compose/material",
+        922
+      ],
+      [
+        "com/bytedance/im",
+        866
+      ],
+      [
+        "com/bytedance/msdk",
+        828
+      ],
+      [
+        "android/content/Context",
+        786
+      ]
+    ]
+  },
+  "native_libs": {
+    "libtttext_lite.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 222968
+    },
+    "liblivestrategy.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 1697468
+    },
+    "libsysoptimizer_early.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 38840
+    },
+    "libanimax_bytevc1.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 22060
+    },
+    "libvcbasekit.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 194292
+    },
+    "libyuv.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 165664
+    },
+    "libvctfo.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 13904
+    },
+    "libpangleflipped.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 9756
+    },
+    "libavmdlbase.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 30296
+    },
+    "libgodzilla-sysopt.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 99988
+    },
+    "libnativelog.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 616720
+    },
+    "libbytehook.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 42692
+    },
+    "libttheif_dec.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 354088
+    },
+    "libmaparmor.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 9600
+    },
+    "libserval_svg.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 76480
+    },
+    "libttmaudioprocess.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 743236
+    },
+    "libnpth_unw.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 21004
+    },
+    "libnative-filters.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 13944
+    },
+    "libnpth_xasan.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 2852
+    },
+    "libliveplayer.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 644888
+    },
+    "libnative_badger_log.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 178616
+    },
+    "libworker.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 157248
+    },
+    "libpanglearmor.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 153072
+    },
+    "libttcrypto.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 829688
+    },
+    "libttquic.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 2840856
+    },
+    "libtt_ugen_layout.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 222336
+    },
+    "libkryptonaudioeffect.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 34400
+    },
+    "libfile_hook.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 162132
+    },
+    "libwhisper.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 46620
+    },
+    "lib_jbmf.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 91684
+    },
+    "libnpth_dl.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 24312
+    },
+    "libbdsword.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 63472
+    },
+    "libluna-native-express.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 223056
+    },
+    "libnpth_tls_monitor.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 11840
+    },
+    "libc++_shared.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 554808
+    },
+    "libalog.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 38768
+    },
+    "libbmf_hydra.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 3458744
+    },
+    "librelaxui.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 71304
+    },
+    "libttboringssl.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 247788
+    },
+    "liblynx_text_service.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 38524
+    },
+    "libquick.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 420228
+    },
+    "libnpth_bt.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 5312
+    },
+    "libsoloader.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 38720
+    },
+    "libCtaApiLib.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 556460
+    },
+    "libnpth.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 110092
+    },
+    "libvideodec.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 38552
+    },
+    "libvcnverifylite.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 13860
+    },
+    "libbmf_module_sdk.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 243384
+    },
+    "liblynx_service_api.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 22112
+    },
+    "libaudio_effect_bridge.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 18008
+    },
+    "libmannorarmor.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 48108
+    },
+    "libkryptonaurum.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 128696
+    },
+    "libapplog_rust.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 365900
+    },
+    "libanimax.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 448260
+    },
+    "libflipped.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 5180
+    },
+    "libbmf_mods.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 104024
+    },
+    "liblynxtrace.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 346616
+    },
+    "libbdbadger.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 2118556
+    },
+    "libnative_classloader.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 18008
+    },
+    "libbdmpg123.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 137056
+    },
+    "liblynxsecurity.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 38536
+    },
+    "libisecgm.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 349812
+    },
+    "libgeckox_bspatch.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 74360
+    },
+    "libutils_ext.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 5800
+    },
+    "libnpth_vm_monitor.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 35424
+    },
+    "libbmf_hydra_lite.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 2055140
+    },
+    "libshadowhook_nothing.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 704
+    },
+    "libByteVC1_dec.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 478180
+    },
+    "libTuringYuvUtils.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 5820
+    },
+    "liblynx.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 2887448
+    },
+    "libnapi.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 149076
+    },
+    "libnpth_logcat.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 15788
+    },
+    "libsharewind.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 21988
+    },
+    "liblynx_v8_bridge.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 63140
+    },
+    "libttmplayer.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 2035688
+    },
+    "libshadowhook.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 79276
+    },
+    "libEncryptor.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 79480
+    },
+    "libwcdb.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 607904
+    },
+    "libkrypton.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 1186064
+    },
+    "libbdheif.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 63960
+    },
+    "libjarvis-experience-metric.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 38692
+    },
+    "libnpth_fd_tracker.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 25900
+    },
+    "libanimax_textra.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 34348
+    },
+    "libnpth_dumper.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 73428
+    },
+    "libbyteVC2dec.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 441356
+    },
+    "libkeva.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 153604
+    },
+    "libtobEmbedEncrypt.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 18352
+    },
+    "libimagepipeline.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 165584
+    },
+    "libandroidx.graphics.path.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 7252
+    },
+    "libvcn.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 145036
+    },
+    "libwatson.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 26200
+    },
+    "libsliver.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 87720
+    },
+    "libbdzstd.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 181836
+    },
+    "librelax.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 973436
+    },
+    "libbytenn.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 2275004
+    },
+    "libnpth_ref_monitor.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 19960
+    },
+    "libavmdlv2.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 1849324
+    },
+    "libspeechengine.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 908352
+    },
+    "libanimax_napi.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 34468
+    },
+    "libstatic-webp.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 534612
+    },
+    "liblynxbase.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 149596
+    },
+    "libpreload.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 1767044
+    },
+    "libttmpaflns.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 42688
+    },
+    "libliveplayer2.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 1560844
+    },
+    "libnpth_repair.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 21004
+    },
+    "libBYTE_AUDIO_TUNER_CAPI_LITE.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 599732
+    },
+    "libweibosdkcore.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 21752
+    },
+    "libgkfs.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 108204
+    },
+    "libaudio_fingerprint_sdk.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 292380
+    },
+    "libgecko_encrypt.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 13948
+    },
+    "libhotfix-opt.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 26324
+    },
+    "libjato.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 614016
+    },
+    "libdelta.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 22144
+    },
+    "libttffmpeg.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 2852636
+    },
+    "libvcnverify.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 9720
+    },
+    "libwasm.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 1140400
+    },
+    "libiesapplogger.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 42584
+    },
+    "libmedecrypter.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 120544
+    },
+    "lib_jhmp.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 71204
+    },
+    "libsysoptimizer.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 559432
+    },
+    "libzstd-jni-decompress.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 65428
+    },
+    "libnpth_heap_tracker.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 39612
+    },
+    "libskity.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 1042084
+    },
+    "libturbo.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 30472
+    },
+    "libPglbizssdk_ml.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 552820
+    },
+    "libart_sym.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 126224
+    },
+    "libnpth_unwind.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 150588
+    },
+    "libprofiler.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 275364
+    },
+    "liblynxservice.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 13920
+    },
+    "libbuffer.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 18000
+    },
+    "libttmplayer_lite.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 1161536
+    },
+    "libbdvideouploader.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 694092
+    },
+    "libhdiffpatch.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 100128
+    },
+    "libttmverifylite.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 13920
+    },
+    "liblynx_krypton.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 30304
+    },
+    "libttmverify.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 9720
+    },
+    "libTTWebViewSdkFlipped.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 6780
+    },
+    "libCoreCpt.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 290360
+    },
+    "libaudioeffect.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 5345968
+    },
+    "libavmdl_lite.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 423536
+    },
+    "libtexturerender_native.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 46680
+    },
+    "libcoversong_sdk.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 91732
+    },
+    "libhmp.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 227872
+    },
+    "libmetasec_ml.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 2640896
+    },
+    "libsscronet.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 3614100
+    },
+    "libsafe-mode-native-lib.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 13904
+    },
+    "libinterstellar.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 8628
+    },
+    "libmonitorcollector-lib.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 182120
+    },
+    "libart_method_ext.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 9996
+    },
+    "libgifimage.so": {
+      "abis": [
+        "armeabi-v7a"
+      ],
+      "bytes": 26496
+    }
+  },
+  "sdks": [
+    [
+      "字节 APM / Crash",
+      1507
+    ],
+    [
+      "Gson",
+      624
+    ],
+    [
+      "华为 HMS",
+      571
+    ],
+    [
+      "字节 Tea 埋点",
+      349
+    ],
+    [
+      "Lottie",
+      301
+    ],
+    [
+      "字节 风控 / 安全",
+      240
+    ],
+    [
+      "字节 直播/音视频",
+      186
+    ],
+    [
+      "字节 TTNet 网络库",
+      168
+    ],
+    [
+      "Apache HttpClient",
+      100
+    ],
+    [
+      "字节 Hybrid WebView",
+      28
+    ]
+  ],
+  "hosts": [
+    [
+      "sf3-fe-tos.pglstatp-toutiao.com",
+      56
+    ],
+    [
+      "p3-luna.douyinpic.com",
+      33
+    ],
+    [
+      "lf1-webcastcdn-tos.douyinstatic.com",
+      30
+    ],
+    [
+      "lf-webcast-gr-sourcecdn.bytegecko.com",
+      29
+    ],
+    [
+      "p26-luna.douyinpic.com",
+      28
+    ],
+    [
+      "p6-luna.douyinpic.com",
+      28
+    ],
+    [
+      "bytedance.feishu.cn",
+      26
+    ],
+    [
+      "lf3-webcastcdn-tos.douyinstatic.com",
+      26
+    ],
+    [
+      "lf3-static.bytednsdoc.com",
+      25
+    ],
+    [
+      "polaris.zijieapi.com",
+      23
+    ],
+    [
+      "mon.snssdk.com",
+      22
+    ],
+    [
+      "mon.zijieapi.com",
+      18
+    ],
+    [
+      "p3-ecop-imagex.byteimg.com",
+      18
+    ],
+    [
+      "ad.zijieapi.com",
+      12
+    ],
+    [
+      "aweme.snssdk.com",
+      12
+    ],
+    [
+      "lf-ecom-gr-sourcecdn.bytegecko.com",
+      10
+    ],
+    [
+      "www.w3.org",
+      9
+    ],
+    [
+      "i.snssdk.com",
+      9
+    ],
+    [
+      "log.snssdk.com",
+      9
+    ],
+    [
+      "apps.bytesfield.com",
+      8
+    ],
+    [
+      "webcast.amemv.com",
+      8
+    ],
+    [
+      "openmobile.qq.com",
+      8
+    ],
+    [
+      "restsdk.amap.com",
+      8
+    ],
+    [
+      "is.snssdk.com",
+      7
+    ],
+    [
+      "schemas.android.com",
+      7
+    ],
+    [
+      "mclient.alipay.com",
+      7
+    ],
+    [
+      "scc.bytedance.com",
+      7
+    ],
+    [
+      "tosv.byted.org",
+      7
+    ],
+    [
+      "lf3-cdn-tos.draftstatic.com",
+      7
+    ],
+    [
+      "log.zijieapi.com",
+      6
+    ],
+    [
+      "tp-pay.snssdk.com",
+      6
+    ],
+    [
+      "127.0.0.1",
+      6
+    ],
+    [
+      "login.imgcache.qq.com",
+      6
+    ],
+    [
+      "lf-webcast-sourcecdn-tos.bytegecko.com",
+      6
+    ],
+    [
+      "wap.cmpassport.com",
+      6
+    ],
+    [
+      "lf-sourcecdn-tos.bytegecko.com",
+      6
+    ],
+    [
+      "xmlpull.org",
+      5
+    ],
+    [
+      "monsetting.toutiao.com",
+      5
+    ],
+    [
+      "bytedance.larkoffice.com",
+      5
+    ],
+    [
+      "praisewindow.ugsdk.cn",
+      5
+    ],
+    [
+      "link.wtturl.cn",
+      5
+    ],
+    [
+      "unpkg.byted-static.com",
+      5
+    ],
+    [
+      "ichannel.snssdk.com",
+      4
+    ],
+    [
+      "h.online-metrix.net",
+      4
+    ],
+    [
+      "p9.douyinpic.com",
+      4
+    ],
+    [
+      "toblog.ctobsnssdk.com",
+      4
+    ],
+    [
+      "rmc.bytedance.com",
+      4
+    ],
+    [
+      "verify.zijieapi.com",
+      4
+    ],
+    [
+      "boe-verify.bytedance.net",
+      4
+    ],
+    [
+      "verify.snssdk.com",
+      4
+    ],
+    [
+      "zlink.toutiao.com",
+      4
+    ],
+    [
+      "music.douyin.com",
+      4
+    ],
+    [
+      "youtrack.jetbrains.com",
+      3
+    ],
+    [
+      "ib.snssdk.com",
+      3
+    ],
+    [
+      "mon.toutiao.com",
+      3
+    ],
+    [
+      "rtlog.zijieapi.com",
+      3
+    ],
+    [
+      "security.snssdk.com",
+      3
+    ],
+    [
+      "localhost",
+      3
+    ],
+    [
+      "api.amemv.com",
+      3
+    ],
+    [
+      "wappaygw.alipay.com",
+      3
+    ],
+    [
+      "api.doupay.com",
+      3
+    ],
+    [
+      "lf3-webcastcdn-tos.huoshanstatic.com",
+      3
+    ],
+    [
+      "p3-piu.byteimg.com",
+      3
+    ],
+    [
+      "rc.snssdk.com",
+      3
+    ],
+    [
+      "rc-boe.snssdk.com",
+      3
+    ],
+    [
+      "open.douyin.com",
+      3
+    ],
+    [
+      "abtest-ch.snssdk.com",
+      3
+    ],
+    [
+      "e.189.cn",
+      3
+    ],
+    [
+      "msv6.wosms.cn",
+      3
+    ],
+    [
+      "p-luna.bytedance.net",
+      3
+    ],
+    [
+      "wiki.bytedance.net",
+      3
+    ],
+    [
+      "hapjs.org",
+      2
+    ],
+    [
+      "applog.zijieapi.com",
+      2
+    ],
+    [
+      "mon.toutiaocloud.com",
+      2
+    ],
+    [
+      "mon.toutiaocloud.net",
+      2
+    ],
+    [
+      "service.weibo.com",
+      2
+    ],
+    [
+      "clue.oceanengine.com",
+      2
+    ],
+    [
+      "vod-urls.bytedanceapi.com",
+      2
+    ],
+    [
+      "issuetracker.google.com",
+      2
+    ],
+    [
+      "appsupport.qq.com",
+      2
+    ],
+    [
+      "cashier.ulpay.com.boe-gateway.byted.org",
+      2
+    ],
+    [
+      "tp-pay.snssdk.com.boe-gateway.byted.org",
+      2
+    ],
+    [
+      "cashier.ulpay.com",
+      2
+    ],
+    [
+      "insurance.doupay.com",
+      2
+    ],
+    [
+      "onekeysigncard",
+      2
+    ],
+    [
+      "p26-infras.byteimg.com",
+      2
+    ],
+    [
+      "www.chengzijianzhan.com",
+      2
+    ],
+    [
+      "hotsoon.snssdk.com",
+      2
+    ],
+    [
+      "lf3-webcastcdn-tos.bdxiguastatic.com",
+      2
+    ],
+    [
+      "p1-webcast.douyinpic.com",
+      2
+    ],
+    [
+      "rc.zijieapi.com",
+      2
+    ],
+    [
+      "vcs.zijieapi.com",
+      2
+    ],
+    [
+      "vcs-boe.bytedance.net",
+      2
+    ],
+    [
+      "site.bytedance.net",
+      2
+    ],
+    [
+      "api-access.pangolin-sdk-toutiao.com",
+      2
+    ],
+    [
+      "www.csjplatform.com",
+      2
+    ],
+    [
+      "aweme",
+      2
+    ],
+    [
+      "hotsoon",
+      2
+    ],
+    [
+      "reading",
+      2
+    ],
+    [
+      "xxxxx",
+      2
+    ],
+    [
+      "jsb.snssdk.com",
+      2
+    ],
+    [
+      "www.volcengine.com",
+      2
+    ],
+    [
+      "conf.qishui.com",
+      2
+    ],
+    [
+      "apmplus.volces.com",
+      2
+    ],
+    [
+      "zlink.ugsdk.cn",
+      2
+    ],
+    [
+      "seclink.bytedance.com",
+      2
+    ],
+    [
+      "api.xseclink.cn",
+      2
+    ],
+    [
+      "music-chat-pending-link.invalid",
+      2
+    ],
+    [
+      "dualstack-arestapi.amap.com",
+      2
+    ],
+    [
+      "api.qishui.com",
+      2
+    ],
+    [
+      "luna-api-boe.bytedance.net",
+      2
+    ],
+    [
+      "frontier100-normal.zijieapi.com",
+      2
+    ],
+    [
+      "lf9-cdn-tos.draftstatic.com",
+      2
+    ],
+    [
+      "aweme.snssdk.com.boe-gateway.byted.org",
+      2
+    ],
+    [
+      "luna-web.douyin.com",
+      2
+    ],
+    [
+      "metrics1-drcn.dt.dbankcloud.cn",
+      2
+    ],
+    [
+      "metrics-dra.dt.hicloud.com",
+      2
+    ],
+    [
+      "metrics2.data.hicloud.com",
+      2
+    ],
+    [
+      "r.android.com",
+      1
+    ],
+    [
+      "goo.gle",
+      1
+    ]
+  ],
+  "key_names": [
+    [
+      "appid",
+      711
+    ],
+    [
+      "accesskey",
+      311
+    ],
+    [
+      "app_id",
+      243
+    ],
+    [
+      "secretkey",
+      202
+    ],
+    [
+      "appkey",
+      79
+    ],
+    [
+      "access_key",
+      78
+    ],
+    [
+      "hmackey",
+      51
+    ],
+    [
+      "aeskey",
+      23
+    ],
+    [
+      "app_key",
+      20
+    ],
+    [
+      "secret_key",
+      16
+    ],
+    [
+      "appsecret",
+      9
+    ],
+    [
+      "app-id",
+      5
+    ]
+  ],
+  "signature": {
+    "schemes": {
+      "v2": true,
+      "v3": true,
+      "v1": true
+    },
+    "cert_dn": "C=CN, ST=Sh, L=Sh, O=Luna, OU=Luna, CN=Luna",
+    "cert_sha256": "8e3486ea321e7322eca201abd234567c7e4ed328466c393284063a948837557c",
+    "notes": [],
+    "cert_issuer": "C=CN, ST=Sh, L=Sh, O=Luna, OU=Luna, CN=Luna",
+    "cert_serial": "6F53017F",
+    "entries": 6467
+  },
+  "apkid": null,
+  "flutter": {
+    "flutter_assets": false,
+    "libflutter_so": false,
+    "libapp_so": false,
+    "libapp_bytes": 0
+  },
+  "stack": {
+    "flutter": {
+      "flutter_assets": false,
+      "libflutter_so": false,
+      "libapp_so": false,
+      "libapp_bytes": 0
+    },
+    "react_native": {
+      "libreactnativejni": false,
+      "index_android_bundle": false
+    },
+    "hermes": false,
+    "unity": false,
+    "tbs_x5": false,
+    "protobuf_wire": false,
+    "play_core": false
+  }
+}
