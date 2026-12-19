@@ -1,4 +1,4 @@
-name: RE-音乐App 加固指纹回填 + 总览重算（runner）
+# RE-音乐App 加固指纹回填 + 总览重算（轻量，<1 分钟）
 
 # 轻量任务（<1 分钟）：读取分支里已落盘的 reports/<app>/apkid.json，
 # 重建“加固指纹（apkid）”摘要回填 facts.json / report.md，再重算 reports/README.md。
