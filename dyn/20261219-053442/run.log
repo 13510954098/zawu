@@ -21,3 +21,5 @@ emu_pid=3725
 * daemon started successfully
 [05:36:38] emulator-up
 [05:37:30] wait-boot-6
+boot_ok_loop=9
+[05:38:03] boot-ok
