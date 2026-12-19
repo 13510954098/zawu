@@ -2,3 +2,8 @@
 arch=x86_64 cpu=4
 branch=re/deepseek-20261219 ref=refs/heads/re/deepseek-20261219
 [06:19:38] init
+curl_exit=0
+size=22552990 expect=22552990
+sha=64cc85172161d1f0a2964d0222f726f530af7c0aa21b7d78451047cf8a05a82f
+expect_sha=64cc85172161d1f0a2964d0222f726f530af7c0aa21b7d78451047cf8a05a82f
+[06:19:42] downloaded
