@@ -1,7 +1,7 @@
 name: RE-DeepSeek 动态探针 v1
 
 # 复用 re/frida-* 与 re/dyn-* 分支验证过的动态探针底座（模拟器 + mitmproxy + 系统 CA + 宿主机 tcpdump），
-# 目标换成官方 DeepSeek Android 客户端（com.deepseek.chat，仅 arm64-v8a，依赖 API 33 x86_64 镜像的 ARM 转译）。
+# 目标换成官方 DeepSeek Android 客户端（com.deepseek.chat，仅 arm64-v8a；x86_64 镜像里只有 Android 11/API 30 及以下自带 ARM64 转译，API 33 会 INSTALL_FAILED_NO_MATCHING_ABIS）。
 # 只做启动链路观测/截屏/UI 文本采集，不做登录、不写任何账号凭据。
 
 on:
@@ -24,7 +24,7 @@ env:
   APK_URL: 'https://download.deepseek.com/apk/deepseek.apk'
   APK_SHA: '64cc85172161d1f0a2964d0222f726f530af7c0aa21b7d78451047cf8a05a82f'
   APK_SIZE: '22552990'
-  API: '33'
+  API: '30'
   ABI: 'x86_64'
   AVD_NAME: dsp
 
