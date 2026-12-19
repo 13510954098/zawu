@@ -260,7 +260,25 @@ def main():
     if a.apkid and os.path.exists(a.apkid):
         try:
             j = json.load(open(a.apkid))
-            apkid = {k: v for k, v in list(j.values())[0].items() if v} if j else None
+            agg = defaultdict(Counter)
+            if isinstance(j, dict) and 'files' in j:  # apkid 3.x: {"files":[{"filename":..,"matches":{cat:[...]}}]}
+                for f in j.get('files', []):
+                    for cat, vals in (f.get('matches') or {}).items():
+                        for v in vals or []:
+                            agg[cat][v] += 1
+            elif isinstance(j, dict):  # 旧式 {filename: {cat:[...]}}
+                for _, m in j.items():
+                    if isinstance(m, dict):
+                        for cat, vals in m.items():
+                            if isinstance(vals, list):
+                                for v in vals:
+                                    agg[cat][v] += 1
+            if agg:
+                apporder = ['packer', 'protector', 'obfuscator', 'anti_vm', 'anti_debug', 'anti_hook', 'anti_disassembly', 'compiler']
+                apkid = {}
+                for cat in apporder + [c for c in agg if c not in apporder]:
+                    if cat in agg and agg[cat]:
+                        apkid[cat] = ['%s ×%d' % (n, c) for n, c in agg[cat].most_common()]
         except Exception:
             pass
 
@@ -348,11 +366,11 @@ def main():
     if apkid:
         for k, v in apkid.items():
             if isinstance(v, list) and v:
-                L.append('- %s: %s' % (k, ', '.join(str(x) for x in v[:6])))
+                L.append('- %s: %s' % (k, '、'.join(str(x) for x in v[:10])))
             elif v:
                 L.append('- %s: %s' % (k, str(v)[:200]))
     else:
-        L.append('- 无 apkid 结论（或未检出已知加固壳）')
+        L.append('- 未检出已知加固壳 / 反调试 / 反虚拟机特征（apkid 无命中或未运行）')
     L.append('')
     L.append('## 局限')
     L.append('- 静态结论；运行期行为需设备或抓包证据。签名仅做 v2/v3 块与证书主体提取，未做密码学验签。')
