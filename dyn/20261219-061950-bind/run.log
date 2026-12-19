@@ -40,3 +40,5 @@ NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search'
 NO MATCH texts= ['Apps list', 'Saturday, Dec 19', 'Messages', 'Chrome', 'Search', 'Voice search']
 [06:23:56] tick-2m
 [06:25:28] tick-4m
+logcat_lines=36738
+[06:26:51] observe-done
