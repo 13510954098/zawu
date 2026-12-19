@@ -34,3 +34,8 @@ restarting adbd as root
 remount succeeded
 /tmp/c8750f0d.0: 1 file pushed, 0 skipped. 43.8 MB/s (4261 bytes in 0.000s)
 [05:39:04] ca-push-ok
+install_exit=1
+Performing Streamed Install
+adb: failed to install /tmp/app.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+
+[05:39:07] install-failed
