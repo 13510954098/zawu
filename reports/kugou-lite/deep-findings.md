@@ -154,6 +154,7 @@
 - 53 h5.kugou.com
 - 51 m.kugou.com
 - 27 acsing.kugou.com
+- 23 sf3-fe-tos.pglstatp-toutiao.com
 - 22 kugroup.mobile.kugou.com
 - 20 acshow.kugou.com
 - 18 www.kugou.com
@@ -164,7 +165,6 @@
 - 17 10.16.4.101
 - 17 10.16.4.161
 - 15 schemas.android.com
-- 15 sf3-fe-tos.pglstatp-toutiao.com
 - 15 expendablekmrcdn.kugou.com
 - 15 ttc.gdt.qq.com
 - 15 report.tencentmusic.com
@@ -181,6 +181,7 @@
 - 9 kugouvip.kugou.com
 - 9 h5pkg.kugou.com
 - 8 mobilelog.kugou.com
+- 8 api-access.pangolin-sdk-toutiao.com
 - 8 tools.mobile.kugou.com
 - 8 msg.mobile.kugou.com
 - 8 fxtest.fxwork.kugou.com
@@ -195,7 +196,6 @@
 - 6 fx1.service.kugou.com
 - 6 xsweb.gdt.qq.com
 - 6 mdc.html5.qq.com
-- 5 bssul.kugou.com
 
 ## native 库加载（System.loadLibrary）
 - `TekEngineLib`  (TekEngineLib/Engine/TekNativeInterface.java)

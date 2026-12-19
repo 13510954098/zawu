@@ -138,11 +138,11 @@
 - `appid`×520、`appkey`×88、`app_id`×87、`secretkey`×35、`aeskey`×29、`app_key`×13、`accesskey`×10、`aes_key`×5、`appsecret`×5、`app-id`×3、`secret_key`×3、`signkey`×2
 
 ## 加固指纹（apkid）
-- 混淆器（obfuscator）: Obfuscator-LLVM version 9.x ×1
-- 反虚拟机（anti_vm）: Build.MANUFACTURER check ×11、SIM operator check ×8、Build.MODEL check ×7、Build.PRODUCT check ×7、Build.BOARD check ×7、Build.FINGERPRINT check ×6、Build.TAGS check ×4、network operator name check ×4、subscriber ID check ×4、possible Build.SERIAL check ×4
-- 反调试（anti_debug）: Debug.isDebuggerConnected() check ×2
-- 反 Hook（anti_hook）: syscalls ×6
-- 编译器（compiler）: r8 ×15、unknown (please file detection issue!) ×2、r8 without marker (suspicious) ×1、dx ×1
+- obfuscator: Obfuscator-LLVM version 9.x ×1
+- anti_vm: Build.MANUFACTURER check ×11、SIM operator check ×8、Build.MODEL check ×7、Build.PRODUCT check ×7、Build.BOARD check ×7、Build.FINGERPRINT check ×6、Build.TAGS check ×4、network operator name check ×4、subscriber ID check ×4、possible Build.SERIAL check ×4
+- anti_debug: Debug.isDebuggerConnected() check ×2
+- anti_hook: syscalls ×6
+- compiler: r8 ×15、unknown (please file detection issue!) ×2、r8 without marker (suspicious) ×1、dx ×1
 
 ## 局限
 - 静态结论；运行期行为需设备或抓包证据。签名仅做 v2/v3 块与证书主体提取，未做密码学验签。

@@ -308,12 +308,11 @@
 -  304 youthimgbssdl.kugou.com
 -  185 activity.kugou.com
 -  164 youth.kugou.com
--  116 sf3-fe-tos.pglstatp-toutiao.com
+-   85 sf3-fe-tos.pglstatp-toutiao.com
 -   61 imge.kugou.com
 -   58 h5.kugou.com
 -   53 m.kugou.com
 -   45 androidbizstaticbssdl.kugou.com
--   39 api-access.pangolin-sdk-toutiao.com
 -   27 acsing.kugou.com
 -   22 github.com
 -   22 kugroup.mobile.kugou.com
@@ -348,6 +347,7 @@
 -    8 mobilelog.kugou.com
 -    8 msg.mobile.kugou.com
 -    8 fxtest.fxwork.kugou.com
+-    8 api-access.pangolin-sdk-toutiao.com
 -    7 miniapp.kugou.com
 -    7 www2.kugou.kugou.com
 -    7 tmead.y.qq.com
