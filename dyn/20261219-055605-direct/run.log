@@ -34,3 +34,9 @@ remount succeeded
 adb: error: failed to copy '/tmp/c8750f0d.0' to '/system/etc/security/cacerts/c8750f0d.0': remote couldn't create file: Read-only file system
 CA push 失败
 [05:58:26] ca-push-failed
+install_exit=0
+Performing Streamed Install
+Success
+package:com.deepseek.chat
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+[05:59:07] installed-launched
