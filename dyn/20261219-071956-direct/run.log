@@ -41,3 +41,7 @@ Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
 relaunch@4m
 Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
 [07:25:55] tick-4m
+relaunch@5m
+Starting: Intent { cmp=com.deepseek.chat/.MainActivity }
+logcat_lines=34161
+[07:27:29] observe-done
