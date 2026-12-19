@@ -20,3 +20,5 @@ emu_pid=3734
 * daemon not running; starting now at tcp:5037
 * daemon started successfully
 [05:47:06] emulator-up
+boot_ok_loop=2
+[05:47:20] boot-ok
