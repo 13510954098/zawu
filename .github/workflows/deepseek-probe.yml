@@ -11,9 +11,6 @@ on:
         description: 'App 运行观测时长（分钟，2-15）'
         required: false
         default: '5'
-  push:
-    branches:
-      - re/deepseek-20261219
 
 permissions:
   contents: write

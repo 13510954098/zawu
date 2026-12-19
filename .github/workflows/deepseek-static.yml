@@ -1,0 +1,113 @@
+name: RE-DeepSeek 静态重算 v1（runner）
+
+# 静态事实在 runner（4C/16GB，比本地云端虚拟机 2C/4GB 快得多）上重算一遍：
+#   apktool 解包 -> jadx 全量反编译 -> static_summary.py 出摘要 -> PoW 的 Unicorn 交叉验证。
+# 产物落在 static/<TS>/ 并推回当前分支。
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches:
+      - re/deepseek-20261219
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deepseek-static
+  cancel-in-progress: false
+
+env:
+  APK_URL: 'https://download.deepseek.com/apk/deepseek.apk'
+  APK_SHA: '64cc85172161d1f0a2964d0222f726f530af7c0aa21b7d78451047cf8a05a82f'
+
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: 0. Bootstrap
+        run: |
+          TS=$(date -u +%Y%m%d-%H%M%S)
+          echo "TS=$TS" >> "$GITHUB_ENV"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p "static/$TS"
+          {
+            echo "== static start $(date -u) =="
+            echo "arch=$(uname -m) cpu=$(nproc) mem=$(free -g | awk '/Mem:/{print $2}')G"
+          } >> "static/$TS/run.log"
+          cat > /tmp/hb.sh <<'HB'
+          #!/usr/bin/env bash
+          cd "$GITHUB_WORKSPACE" || exit 0
+          TS="$1"; shift
+          BRANCH=$(git symbolic-ref --short HEAD 2>/dev/null || echo re/deepseek-20261219)
+          echo "[$(date -u +%H:%M:%S)] $*" >> "static/$TS/run.log"
+          git add -A "static/$TS" 2>/dev/null
+          git commit -q -m "hb(deepseek-static): $*" 2>/dev/null
+          git push -q origin "HEAD:refs/heads/$BRANCH" 2>/dev/null || true
+          HB
+          chmod +x /tmp/hb.sh
+          /tmp/hb.sh "$TS" init
+
+      - name: 1. 下载 APK
+        run: |
+          curl -fsSL --retry 3 --max-time 600 -o /tmp/app.apk "$APK_URL"
+          GOT=$(sha256sum /tmp/app.apk | cut -d' ' -f1)
+          echo "sha=$GOT expect=$APK_SHA" >> "static/$TS/run.log"
+          [ "$GOT" = "$APK_SHA" ] || { /tmp/hb.sh "$TS" sha-mismatch; exit 1; }
+          /tmp/hb.sh "$TS" downloaded
+
+      - name: 2. 工具链（apktool / jadx / unicorn）
+        run: |
+          sudo apt-get update -qq >/dev/null 2>&1 || true
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq apktool unzip >/dev/null 2>&1 || true
+          echo "apktool=$(apktool --version 2>/dev/null | head -1)" >> "static/$TS/run.log"
+          curl -fsSL --retry 2 --max-time 300 -o /tmp/jadx.zip \
+            "https://github.com/skylot/jadx/releases/download/v1.5.1/jadx-1.5.1.zip" >> "static/$TS/run.log" 2>&1 || true
+          mkdir -p /tmp/jadx && unzip -q -o /tmp/jadx.zip -d /tmp/jadx && chmod +x /tmp/jadx/bin/jadx || echo "jadx download failed" >> "static/$TS/run.log"
+          echo "jadx=$(ls /tmp/jadx/bin/jadx 2>/dev/null || echo none)" >> "static/$TS/run.log"
+          pip3 install -q unicorn pyelftools >> "static/$TS/run.log" 2>&1 || true
+          python3 -c "import unicorn, elftools; print('unicorn', unicorn.__version__)" >> "static/$TS/run.log" 2>&1 || true
+          /tmp/hb.sh "$TS" toolchain-ready
+
+      - name: 3. apktool 解包 + jadx 全量反编译（runner 上并行）
+        run: |
+          apktool d -f -s -o decoded /tmp/app.apk > "static/$TS/apktool.log" 2>&1 || true
+          ls decoded > "static/$TS/decoded-ls.txt" 2>&1 || true
+          /tmp/hb.sh "$TS" apktool-done
+          ( /tmp/jadx/bin/jadx -d jadx-out --no-res -j 4 --show-bad-code /tmp/app.apk > "static/$TS/jadx.log" 2>&1 || true ) &
+          JPID=$!
+          # 每 45s 心跳一次（同时把 jadx.log 带入提交）
+          while kill -0 "$JPID" 2>/dev/null; do sleep 45; /tmp/hb.sh "$TS" jadx-running; done
+          wait "$JPID" 2>/dev/null || true
+          echo "java_files=$(find jadx-out/sources -name '*.java' 2>/dev/null | wc -l)" >> "static/$TS/run.log"
+          /tmp/hb.sh "$TS" jadx-done
+
+      - name: 4. 静态摘要 + PoW 交叉验证
+        run: |
+          python3 deepseek-re/scripts/static_summary.py decoded jadx-out/sources "static/$TS/static-summary.md" >> "static/$TS/run.log" 2>&1 || true
+          {
+            echo "== deepseek_pow.py self-test =="
+            python3 deepseek-re/pow/deepseek_pow.py 2>&1 || true
+            echo "== validate_with_unicorn.py (librscrypto.so) =="
+            python3 deepseek-re/pow/validate_with_unicorn.py decoded/lib/arm64-v8a/librscrypto.so 2>&1 || true
+          } > "static/$TS/pow-validate.txt"
+          tail -5 "static/$TS/pow-validate.txt" >> "static/$TS/run.log"
+          /tmp/hb.sh "$TS" all-done
+
+      - name: 5. Job Summary
+        if: always()
+        run: |
+          {
+            echo "### DeepSeek 静态重算 $TS"
+            echo ""
+            echo '```'
+            cat "static/$TS/pow-validate.txt" 2>/dev/null || true
+            echo '```'
+            echo ""
+            grep -E '^## |^- 合计|^- permissions|^- Java' "static/$TS/static-summary.md" 2>/dev/null || true
+          } >> "$GITHUB_STEP_SUMMARY"
