@@ -45,3 +45,5 @@ NO MATCH texts= ['Welcome to DeepSeek', 'Thank you for using DeepSeek. Please ca
 MATCH in 'Thank you for using DeepSeek. Please carefully read and fully understand the Te -> 539 1159
 [06:00:24] tick-2m
 [06:01:56] tick-4m
+logcat_lines=33005
+[06:03:19] observe-done
