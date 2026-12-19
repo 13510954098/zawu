@@ -1,0 +1,4540 @@
+{
+  "apk": {
+    "bytes": 118132610,
+    "sha256": "801fc2ea4791c2f1dcb73f9ae21bd72161e2d2de4c243749b9587f501dbf9040",
+    "md5": "d9f4ea36baea4b3554d3b5fc5912e381"
+  },
+  "manifest": {
+    "permissions": [
+      "android.permission.DETECT_SCREEN_CAPTURE",
+      "android.permission.VIBRATE",
+      "android.permission.EXPAND_STATUS_BAR",
+      "android.permission.WRITE_SETTINGS",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.WAKE_LOCK",
+      "android.permission.INTERNET",
+      "android.permission.READ_PHONE_STATE",
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "com.android.launcher.permission.INSTALL_SHORTCUT",
+      "com.android.launcher.permission.UNINSTALL_SHORTCUT",
+      "android.permission.READ_LOGS",
+      "com.kugou.android.lite.permission.ACCESS_KUGOU_SERVICE",
+      "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+      "android.permission.BLUETOOTH",
+      "android.permission.BLUETOOTH_ADMIN",
+      "android.permission.ACCESS_BLUETOOTH_SHARE",
+      "android.permission.BLUETOOTH_SCAN",
+      "android.permission.BLUETOOTH_CONNECT",
+      "android.permission.GET_TASKS",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "android.permission.CHANGE_WIFI_STATE",
+      "android.permission.DISABLE_KEYGUARD",
+      "android.permission.CHANGE_NETWORK_STATE",
+      "android.permission.CAMERA",
+      "android.permission.FLASHLIGHT",
+      "android.permission.RECORD_AUDIO",
+      "android.permission.REQUEST_INSTALL_PACKAGES",
+      "com.android.launcher.permission.READ_SETTINGS",
+      "com.android.launcher.permission.WRITE_SETTINGS",
+      "com.android.launcher2.permission.READ_SETTINGS",
+      "com.android.launcher2.permission.WRITE_SETTINGS",
+      "com.android.launcher3.permission.READ_SETTINGS",
+      "com.android.launcher3.permission.WRITE_SETTINGS",
+      "com.google.android.apps.nexuslauncher.permission.READ_SETTINGS",
+      "com.google.android.apps.nexuslauncher.permission.WRITE_SETTINGS",
+      "org.adw.launcher.permission.READ_SETTINGS",
+      "org.adw.launcher.permission.WRITE_SETTINGS",
+      "com.htc.launcher.permission.READ_SETTINGS",
+      "com.htc.launcher.permission.WRITE_SETTINGS",
+      "com.qihoo360.launcher.permission.READ_SETTINGS",
+      "com.qihoo360.launcher.permission.WRITE_SETTINGS",
+      "com.lge.launcher.permission.READ_SETTINGS",
+      "com.lge.launcher.permission.WRITE_SETTINGS",
+      "net.qihoo.launcher.permission.READ_SETTINGS",
+      "net.qihoo.launcher.permission.WRITE_SETTINGS",
+      "org.adwfreak.launcher.permission.READ_SETTINGS",
+      "org.adwfreak.launcher.permission.WRITE_SETTINGS",
+      "org.adw.launcher_donut.permission.READ_SETTINGS",
+      "org.adw.launcher_donut.permission.WRITE_SETTINGS",
+      "com.huawei.launcher3.permission.READ_SETTINGS",
+      "com.huawei.launcher3.permission.WRITE_SETTINGS",
+      "com.fede.launcher.permission.READ_SETTINGS",
+      "com.fede.launcher.permission.WRITE_SETTINGS",
+      "com.sec.android.app.twlauncher.settings.READ_SETTINGS",
+      "com.sec.android.app.twlauncher.settings.WRITE_SETTINGS",
+      "com.anddoes.launcher.permission.READ_SETTINGS",
+      "com.anddoes.launcher.permission.WRITE_SETTINGS",
+      "com.tencent.qqlauncher.permission.READ_SETTINGS",
+      "com.tencent.qqlauncher.permission.WRITE_SETTINGS",
+      "com.huawei.launcher2.permission.READ_SETTINGS",
+      "com.huawei.launcher2.permission.WRITE_SETTINGS",
+      "com.android.mylauncher.permission.READ_SETTINGS",
+      "com.android.mylauncher.permission.WRITE_SETTINGS",
+      "com.ebproductions.android.launcher.permission.READ_SETTINGS",
+      "com.ebproductions.android.launcher.permission.WRITE_SETTINGS",
+      "com.oppo.launcher.permission.READ_SETTINGS",
+      "com.oppo.launcher.permission.WRITE_SETTINGS",
+      "com.miui.mihome2.permission.READ_SETTINGS",
+      "com.miui.mihome2.permission.WRITE_SETTINGS",
+      "telecom.mdesk.permission.READ_SETTINGS",
+      "telecom.mdesk.permission.WRITE_SETTINGS",
+      "dianxin.permission.ACCESS_LAUNCHER_DATA",
+      "android.permission.READ_CALENDAR",
+      "android.permission.WRITE_CALENDAR",
+      "com.kugou.android.lite.permission.MIPUSH_RECEIVE",
+      "com.vivo.notification.permission.BADGE_ICON",
+      "com.huawei.android.launcher.permission.WRITE_SETTINGS",
+      "com.huawei.android.launcher.permission.READ_SETTINGS",
+      "com.huawei.android.launcher.permission.CHANGE_BADGE",
+      "com.sec.android.provider.badge.permission.READ",
+      "com.sec.android.provider.badge.permission.WRITE",
+      "org.simalliance.openmobileapi.SMARTCARD",
+      "com.vivo.fingerprint.permission.READ_STATE",
+      "android.permission.ACCESS_COARSE_LOCATION",
+      "android.permission.ACCESS_FINE_LOCATION",
+      "android.permission.MOUNT_UNMOUNT_FILESYSTEMS",
+      "android.permission.READ_EXTERNAL_STORAGE",
+      "com.coloros.mcs.permission.RECIEVE_MCS_MESSAGE",
+      "com.heytap.mcs.permission.RECIEVE_MCS_MESSAGE",
+      "com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.USE_FULL_SCREEN_INTENT",
+      "com.kugou.android.lite.permission.TMF_SHARK",
+      "android.permission.POST_NOTIFICATIONS",
+      "com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO",
+      "com.kugou.android.lite.permission.PROCESS_PUSH_MSG",
+      "com.kugou.android.lite.permission.PUSH_PROVIDER",
+      "android.permission.QUERY_ALL_PACKAGES",
+      "com.kugou.android.lite.openadsdk.permission.TT_PANGOLIN",
+      "com.asus.msa.SupplementaryDID.ACCESS",
+      "com.kugou.android.lite.permission.KUIKLY_NOTIFY"
+    ],
+    "components": [
+      {
+        "type": "activity",
+        "name": "com.kugou.snow.SnowUserHintActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.support.dexfail.ui.DexFeedBackActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.SvFragmentContainerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.KGForbiddenHelpActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.support.dexfail.ui.CrashFeedbackActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.support.dexfail.ui.JsonShowDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.chinanet.NewMonthlyChinaNetActivityV2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.foresplash.ForeSplashActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.ads.BackupAdActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.adcontainer.AdContainerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.SplashActivity",
+        "exported": "true",
+        "filters": 14
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.MediaActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.youngpush.HwPushTransferActivity",
+        "exported": "true",
+        "filters": 4
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.fx.QuickLoginActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.authcode.QuickGetAuthActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.share.countersign.CounterSignActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.share.MakeAlbumVideoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.lite.wxapi.WXEntryActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.lite.wxapi.WXAudioListActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.lite.wxapi.WXPayEntryActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.materialselection.materialuibase.KGMaterialPickerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.materialselection.materialUi2.KGMaterialPickerActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.materialselection.materialUi3.KGMaterialPickerForMvUploadActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.materialselection.preview.MediaPreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.svedit.KGSvEditActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.svedit.KGSvEditForMvUploadActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.draft.KgSvDraftActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.svedit.backgroundmusic.musicselect.MusicSelectActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.publish.KGSvPublishActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.svedit.publish.ChannelVideoPublishActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.publish.cover.CoverEditActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.publish.cover.UploadCoverEditActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.publish.cover.UploadCoverEditActivity2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.publish.cover.UploadCoverEditForMvUploadActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.svedit.backgroundmusic.segementSelect.MusicSegmentSelectActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulesv.svedit.backgroundmusic.cutmusic.SvCutMusicActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.home.channel.submit.FragmentWrapperActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.mediatransfer.aptransfer.fragment.WifiTransferMainFragment1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.about.DebugActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tme.lib_webcontain_hippy.demo.MainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.musiczone.edit.UserSignatureEditActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.monthlyproxy.MonthlyServiceDetailsActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.monthlyproxy.MonthyProxyNoticeActivety",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.userfeedback.ReportIllContentActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.lyric.LyricSearchResultActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.QuickLoginActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.VerifyPopupActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.userinfo.ModifyPasswordActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.ManageAccountActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.ugc.auth.ui.AuthMainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.ugc.auth.ui.AuthCardNumActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.userinfo.ModifyOrSetBindEmailActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.userinfo.SetPasswordActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.userinfo.SetOrBindPhoneActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.userinfo.UnbindMobileSucceedActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.userinfo.RebindMobileConfirmActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.userinfo.BindMobileSucceedActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.CloudRegisterFragment",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.PhoneRegCodeActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.RegByMobileCodeActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.BindMobileChangeActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.RegByMobileCompleteActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.RegByMobileVerdifyActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.OldRetrieveByEmailActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.RegByUserNameActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.userCenter.newest.SelectUserCenterBgPicActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.userCenter.newest.PreViewUserCenterBgPicActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.RegUserAgreementFragment",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.KgUserLoginAndRegActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.KgUserFirstLoginActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.useraccount.LogoutDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.setting.YoungModePasswordActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.RetrieveByEmailCompleteActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.RetrieveByMobileVerdifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.BindOldEmailCompleteActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.msgchat.image.send.allalbum.AlbumMainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.msgchat.image.send.albumpre.AlbumPreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.msgchat.picture.PictureActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.msgchat.picture.PreViewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.msgchat.picture.FullScreenActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.denpant.PendantDetailSetActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.ModifyUserInfoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.ModifyAvatarAndNameActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.UserAccountSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.OtherUserInfoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.ModifyUserJobActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.musiczone.UserInfoTagsEditActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.musiczone.edit.UserInfoInterestTagsEditActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.sharev2.tools.KGShareMainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.ugc.copyright.PreviewImageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.msgchat.image.receive.ReceiveImgsPreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.player.domain.SendPhotoErrorDialog",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.player.domain.SendLyricErrorDialog",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.common.imagecrop.CropImage",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.common.imagecrop.CropImage2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.scan.activity.ScanTypeFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.MoreFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.SettingMsgFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.userCenter.BlackListActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.musiccircle.fragment.MZTaSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.scan.activity.ScanFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.scan.activity.ScanSpecialResultFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.scan.activity.ScanSelectFoldersFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.scan.activity.ScanFilterFolderFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.scan.activity.ScanSettingFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.home.channel.ChannelFirstSubscribeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.home.channel.ChannelFirstSubscribePadActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.home.channel.UserGuideLabelActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.resumeplaylist.ui.ResumeMainAcitivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.resumeplaylist.ui.ResumePlaylistAcitivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.resumeplaylist.ui.ResumeMusiclistAcitivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.resumeplaylist.ui.DownloadHistoryAcitivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.resumeplaylist.ui.BackupAndRecoveryAcitivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.setting.ParentalPatternSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.setting.ParentalPatternStateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.ForgotPasswordActivict",
+        "exported": "false",
+        "filters": 2
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.download.dialog.MusicSelectActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.dialog.confirmdialog.OfflineActivityDialog",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.dialog.confirmdialog.UpdateAppDialog",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.skinpro.SkinDemoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.skin.SkinBackgroundActivity",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.eq.fragment.tools.ViperHearGuardActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.eq.fragment.tools.ViperHearCalActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.eq.fragment.tools.ViperEchoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.lockscreen.LockScreenActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.dialog.confirmdialog.DialogChangeDownloadDir",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.lockscreen.EmptyLockScreenActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.sleepcountdown.DialogSleepModeConfirmActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tencent.connect.common.AssistActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tencent.tauth.AuthActivity",
+        "exported": "true",
+        "filters": 2
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.mediatransfer.pctransfer.activity.QRCodeCaptureActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.MarketFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.mediatransfer.pctransfer.activity.WirelessHelpActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.mediatransfer.pctransfer.activity.TransferSongActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.about.AboutFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.AllHeadSetSettingFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.about.ContractUsFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.about.AbsCopyrightFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.QualitySettingFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.DefineMineFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.ClearCachedFileActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.msgcenter.MessagePerChangingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.bootsound.activity.BootSoundsSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.bootsound.activity.BootSoundsSaveActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.ScanAndWifiFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.player.domain.avatarpreview.FullAvatarPreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.player.domain.avatarpreview.SaveAvatarPreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.userCenter.photo.photogallery.PhotoGalleryActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.netmusic.discovery.flow.zone.ui.ImgPreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.netmusic.bills.special.superior.ui.SpecialCoverActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.netmusic.discovery.video.EditVideoCoverActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.netmusic.discovery.video.EditTagFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.netmusic.discovery.flow.zone.ui.PreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.userfeedback.FeedBackFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.userfeedback.FeedBackReportFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.userfeedback.history.FeedbackListFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.userfeedback.history.FeedbackDetailFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.msgchat.ReportDetailActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.monthlyproxy.MonthlyWebMainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.monthlyproxy.MonthlyProxyMainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.monthlyproxy.MonthlyProxyOpenCloseActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.monthlyproxy.MonthlyProxyUnsubReasonActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.chinanet.MonthlyChinaNetActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.PrivacySettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.ForNoPrivacySettingActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.chinanet.NewMonthlyChinaNetActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.CustomDownloadedPathFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.ShowDownloadedPathFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.sleepcountdown.MusicAlarmFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.VIPInfoFragment",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.vippage.VIPInfoChildActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.uploadvideo.WebViewSelectVideoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.musicfees.ui.GetCouponFlexActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.musicfees.ui.feeintercept.FeeInterceptWebActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.uploadvideo.ContributeWebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.musicfees.ui.MusicBuyWebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.share.dynamic.DynamicShareFullActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.share.dynamic.DynamicShareActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.VIPUpgradeFragment",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.KGFelxoWebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.uploadvideo.ContributeUploadActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.musicfees.ui.VipInfoIntroActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.musicfees.ui.UserRechargeMonthsSelecteFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.musicfees.ui.UserPayMathodFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.musicfees.ui.walletrecharge.WalletRechargeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.musicfees.ui.walletrecharge.WalletInfoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.framework.musicfees.ui.WalletRechargeSimpleActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.player.runmode.runresult.RunShareActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.player.runmode.map.MapViewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.startguide.GuideActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.skin.SkinUpdateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.fanxing.slide.FragmentSwipeBackActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.basic.BasicMainActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.basic.BasicSearchActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.FxCoreLiveActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.fanxing.base.FxVerifyPopupActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.fanxing.FXNotifyJumpActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.scan.activity.LocalLogicDeleteActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.scan.activity.BoswerLocalMusicInDirActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.userCenter.photo.upload.UploadPhotoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.userCenter.avatar.ChangeAvatarActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.GCShortcutEntryActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.MHShortcutEntryActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.H5AreaShortcutEntryActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.shortcut.ShortcutEntryActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.MiniAppEntryActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.splash.PersonFMShortcutEntryActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.KGFlexoWebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.KGTransFlexoWebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.KGFlexoWebNoLaunchModeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.video.VideoRecorderActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.KGFlexoWebForAccountActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.flexowebview.KGFlexoWebNoSwipeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.huawei.android.hms.agent.common.HMSAgentActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.permission.PermissionActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.vivo.push.sdk.LinkProxyClientActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.modulex5.flexowebview.KGFlexoWebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.x5.X5SplashActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.splash.AdShellActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.ads.feev4.activity.FeeV4VideoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.gallery.albums.KGImagePickerAlbumActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.gallery.preview.KGImagePickerPreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.ringtone.activity.KGTingDiyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.ringtone.activity.KGMusicMakeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.SettingSubActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.ads.GDTRewardvideoPortraitADActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.qq.e.tg.RewardvideoLandscapeADActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.qq.e.tg.ADActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.qq.e.tg.PortraitADActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.qq.e.tg.LandscapeADActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tencentmusic.ad.tmead.core.activity.TMECoreActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.privacy.PrivacyCenterFragment",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.fanxing.modul.mystarbeans.ui.SetExchangePwdActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.fanxing.modul.mystarbeans.ui.StarbeansExchangeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.player.land.LandPlayerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.player.land.LightPlayerEditActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.app.player.land.light.LightChangeModeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.networktest.NetworkTestActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.fanxing.allinone.picture.CropImageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.kuikly.android.KGKuiklyRenderActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.preferences.test.TestPreferencesActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.preferences.test.TestPreferencesActivity1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.database.test.TestDatabaseActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.callback.test.BackActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.userinfo.msglogin.MsgLoginSetPasswordActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.LoginSecondVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.app.LoginVerifySucceedActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.camera.PhotographActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.useraccount.CloudRegisterFragment",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.SsaDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.SsaFuncDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.BindWeChatActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.fanxing.diversion.FxDiversionDialogActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.useraccount.entity.BindLocalAccountActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.privacy.PrivacyDetailActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.common.privacy.PrivacyDetailTextActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.setting.activity.MyPageSettingActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.kugou.android.share.player.PlayerContributionShareActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.xiaomi.mipush.sdk.NotificationClickedActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.huawei.hms.activity.BridgeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.huawei.hms.activity.EnableServiceActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.huawei.updatesdk.service.otaupdate.AppUpdateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.huawei.updatesdk.support.pm.PackageInstallerActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.H5PayActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.H5AuthActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.PayResultActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.AlipayResultActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.H5OpenAuthActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.alipay.sdk.app.APayEntranceActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.qq.e.tg.ADActivitySingleTop",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.qq.e.tg.WebAdActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.qq.e.tg.RewardvideoPortraitADActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.qq.e.tg.TransPortraitADActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.downloadlib.activity.TTDelegateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.okf.JumpKllkActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.socialbase.appdownloader.view.DownloadHandleNotificationActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.ss.android.socialbase.appdownloader.view.DownloadTaskDeleteActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.sv.JumpUnknownSourceActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTNativePageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTWebPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTSevenScreenWebPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTVideoWebPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTVideoScrollWebPageActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.activity.base.TTDelegateActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTRewardVideoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTRewardVideoLandscapeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoLandscapeActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.dv.Stub_Standard_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.dv.Stub_Standard_Portrait_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.dv.Stub_Standard_Activity_T",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.dv.Stub_Standard_Landscape_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.dv.Stub_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.dv.Stub_SingleTask_Activity_T",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.dv.Stub_SingleTask_Activity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byazt.me.ApiDownloadHandleNotificationActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.openliveplugin.stub.activity.DouyinAuthorizeActivityProxy",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.openliveplugin.stub.activity.DouyinAuthorizeActivityLiveProcessProxy",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait5",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTask4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTop3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTop2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTop5",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTop4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_standard",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTop1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTask1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTop6",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTask2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleTask3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTask1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTask2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTask3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTask4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_standard",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTop1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTop2",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleInstance1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTop5",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTop6",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTop3",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_main_singleTop4",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.byted.live.lite.Activity_bytelive_singleInstance1",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.megvii.meglive_sdk.detect.fmp.FmpLivenessActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.megvii.meglive_sdk.detect.action.ActionLivenessActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.megvii.meglive_sdk.detect.color.FmpColorfulActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.megvii.meglive_sdk.detect.guide.GrantActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.megvii.meglive_sdk.detect.agreement.UserAgreementActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.xingin.xhssharesdk.core.XhsShareActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.sina.weibo.sdk.web.WebActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.sina.weibo.sdk.share.ShareTransActivity",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "activity",
+        "name": "com.tencent.cloud.huiyansdkface.facelight.ui.FaceVerifyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tencent.cloud.huiyansdkface.facelight.ui.FaceGuideActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tencent.cloud.huiyansdkface.facelight.ui.FaceProtocalActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tme.lib_webcontain_core.debug.WebContainDebugActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tme.lib_webcontain_core.contain.WebContainActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tme.lib_webcontain_hippy.demo.HippyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tme.lib_webcontain_hippy.demo.MyActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tencent.kg.hippy.loader.ui.HippyDebugConfigActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tme.karaoke.lib_remoteview.core.remote.RemoteZygoteActivity",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "activity",
+        "name": "com.tencent.tdf.develop.TDFPreviewActivity",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "activity-alias",
+        "name": "com.kugou.android.lite.app.logo_icon_bak",
+        "exported": "true",
+        "filters": 14
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.service.MusicService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "tmsdk.common.KcBaseService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.framework.player.KGMediaPlaybackService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.android.third.api.KGMusicApiService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.tencent.smtt.export.external.DexClassLoaderProviderService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.modulesv.filedownloader.services.FileDownloadService$SharedMainProcessService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.modulesv.filedownloader.services.FileDownloadService$SeparateProcessService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.framework.service.ipc.peripheral.connect.ForeService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.framework.service.ipc.peripheral.connect.SupportService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.framework.service.KugouBackgroundService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.android.app.deskwidget.FloatForegroundService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.service.KGMessageService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.service.GrayInnerService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.framework.service.CommandIntentAcceptor",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.service.KGCommonService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.service.CommonService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.crash.CrashService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.module.fm.poll.PollService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.ktv.framework.service.KtvService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.android.zego.ZegoKtvService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.framework.service.SSOService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.vivo.push.sdk.service.CommandClientService",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.android.zego.ZegoService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.android.x5.LoginInfoService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.android.app.voicehelper.debug.service.FloatWindowService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.android.app.youngpush.hw.YoungHwPushReceiver",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.push.oppo.OPPushService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.push.oppo.OPAppPushService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.android.app.home.tide.TideSupportService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.push.honor.HonorMsgService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.mipush.sdk.PushMessageHandler",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.mipush.sdk.MessageHandleService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.qq.e.comm.DownloadService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.common.service.CommonExitAppSerivce",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.heytap.mcssdk.PushService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.heytap.mcssdk.AppPushService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.push.service.XMPushService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.xiaomi.push.service.XMJobService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.huawei.hms.support.api.push.service.HmsMsgService",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.huawei.agconnect.core.ServiceDiscovery",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kugou.modulesv.svedit.backgroundmusic.download.filemanager.DownloadService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.byazt.mdu.DownloadHandlerService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.byazt.mdu.RetryJobSchedulerService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.byazt.lxs.DownloadNotificationService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.byazt.lj.CSJDownloadService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.byazt.ts.DownloadHandleService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.byazt.lj.SqlDownloadCacheService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.byazt.lj.CSJIndependentProcessDownloadService",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "service",
+        "name": "com.byazt.gt.BinderPoolService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.byazt.me.ApiDownloadHandlerService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.tme.karaoke.lib_remoteview.service.RemoteWebService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.tme.karaoke.lib_remoteview.service.MainWebService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "service",
+        "name": "com.kwai.koom.javaoom.monitor.analysis.HeapAnalysisService",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.mediatransfer.pctransfer.receiver.UsbConnectReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.common.app.monitor.ReConnectReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.framework.service.ipc.peripheral.connect.SupportReceiver",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.KugouAppWidgetProvider5",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.KugouAppWidgetProvider1",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.KugouAppWidgetProvider2",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.KugouAppWidgetProvider4",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.honorwidget.HonorNowPlayingWidget",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.honorwidget.HonorRadioIconWidget",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.honorwidget.HonorRadioTextWidget",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.honorwidget.HonorMusicHunterWidget",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.honorwidget.HonorFavoritesWidget",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.appwidget.honorwidget.HonorSearchWidget",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.framework.service.MediaButtonIntentReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.common.wxapi.AppRegister",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.framework.service.AppExitReceiver",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.xiaomi.push.service.receivers.PingReceiver",
+        "exported": "false",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.app.youngpush.xiaomi.MiPushReceiver",
+        "exported": "true",
+        "filters": 3
+      },
+      {
+        "type": "receiver",
+        "name": "com.kugou.android.app.youngpush.vivo.YoungVivoPushReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.huawei.hms.support.api.push.PushMsgReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.huawei.hms.support.api.push.PushReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "receiver",
+        "name": "com.byazt.cl.Collector",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.byazt.mi.DownloadReceiver",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "receiver",
+        "name": "com.tencent.qqmusic.sword.InstallCmdReceiver",
+        "exported": "true",
+        "filters": 1
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.android.appwidget.AppWidgetSharedPreferencesProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.crash.CrashProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.common.preferences.provider.CommonSharedPreferencesProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.common.database.CommonProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.common.database.MessageProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.framework.service.ipc.peripheral.connect.ForeProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.framework.service.ipc.peripheral.connect.SupportProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.sdk.openadsdk.TTFileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.common.permission.FileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.datacollect.base.cache.CommonProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "androidx.core.content.FileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.huawei.hms.update.provider.UpdateProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.huawei.hms.support.api.push.PushProvider",
+        "exported": "true",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.huawei.agconnect.core.provider.AGConnectInitializeProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.huawei.updatesdk.fileprovider.UpdateSdkFileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.huawei.hms.aaid.InitProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.huawei.hms.device.provider.CheckHmsProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.tencentmusic.ad.TMEAdsContentProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.byazt.bz.DownloaderServerManager",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.byazt.bz.MainServerManager",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.byazt.byx.TTMultiProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.byazt.ewn.MainServerManager",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.byazt.bdh.MainProcessProviderProxy",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.byazt.ae.FileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.bytedance.android.openliveplugin.process.server.LiveServerManager",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.byted.live.lite.ServerManager_bytelive",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.byted.live.lite.ServerManager_push",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.byted.live.lite.ServerManager_downloader",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.sina.weibo.sdk.content.FileProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "androidx.lifecycle.ProcessLifecycleOwnerInitializer",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.tencent.kg.hippy.loader.HippyLoaderInitContentProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.tme.fireeye.memory.lifecycle.MemoryLifecycleProvider",
+        "exported": "false",
+        "filters": 0
+      },
+      {
+        "type": "provider",
+        "name": "com.kugou.qmethod.pandoraex.provider.PandoraExProvider",
+        "exported": "false",
+        "filters": 0
+      }
+    ],
+    "links": [
+      {
+        "scheme": "kugouyouth",
+        "host": "start.weixin"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "startx5.com"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "start.fanxing"
+      },
+      {
+        "scheme": "kugouyouthURL",
+        "host": "start.fanxing"
+      },
+      {
+        "scheme": "kugouyouthurl",
+        "host": "start.fanxing"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "start.ktv"
+      },
+      {
+        "scheme": "kugouyouthURL",
+        "host": "start.ktv"
+      },
+      {
+        "scheme": "young_kappid",
+        "host": "kugou.app"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "m.kugou.com"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "kugou.com"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "youth.kugou.com"
+      },
+      {
+        "scheme": "customscheme",
+        "host": "com.kugou.android.lite"
+      },
+      {
+        "scheme": "kupush",
+        "host": "com.kugou.lite"
+      },
+      {
+        "scheme": "honorpushscheme",
+        "host": "com.kugou.android.lite"
+      },
+      {
+        "scheme": "vpushscheme",
+        "host": "com.kugou.android.lite"
+      },
+      {
+        "scheme": "tencent101706348",
+        "host": null
+      },
+      {
+        "scheme": "tencent205141",
+        "host": null
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "start.weixin"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "startx5.com"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "start.fanxing"
+      },
+      {
+        "scheme": "kugouyouthURL",
+        "host": "start.fanxing"
+      },
+      {
+        "scheme": "kugouyouthurl",
+        "host": "start.fanxing"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "start.ktv"
+      },
+      {
+        "scheme": "kugouyouthURL",
+        "host": "start.ktv"
+      },
+      {
+        "scheme": "young_kappid",
+        "host": "kugou.app"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "m.kugou.com"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "kugou.com"
+      },
+      {
+        "scheme": "kugouyouth",
+        "host": "youth.kugou.com"
+      },
+      {
+        "scheme": "customscheme",
+        "host": "com.kugou.android.lite"
+      }
+    ],
+    "meta_data": [
+      "support_vivo_musicwidgetmix_value",
+      "support_vivo_musicwidgetmix_token",
+      "oplus.compat.features.disable",
+      "android.allow_multiple_resumed_activities",
+      "appid",
+      "quick_login_version",
+      "TINKER_ID",
+      "QIHOO_UPDATE_CHANNEL",
+      "com.baidu.lbsapi.API_KEY",
+      "com.kugou.glide.GlideConfiguration",
+      "android.max_aspect",
+      "91SMARTUPDATE_CHANNEL",
+      "FX_UMS_PRODUCT_ID",
+      "FX_UMS_PRODUCT_KEY",
+      "FX_UMS_CHANNEL",
+      "KTV_UMS_PRODUCT_ID",
+      "KTV_UMS_PRODUCT_KEY",
+      "KTV_UMS_CHANNEL",
+      "com.hihonor.push.app_id",
+      "com.vivo.push.api_key",
+      "com.vivo.push.app_id",
+      "MIPUSH_SDK_VERSION_CODE",
+      "MIPUSH_SDK_VERSION_NAME",
+      "com.hihonor.push.sdk_version",
+      "availableLoaded",
+      "com.huawei.hms.client.service.name:push",
+      "com.huawei.hms.min_api_level:push:push",
+      "com.huawei.hms.client.service.name:base",
+      "com.huawei.hms.min_api_level:base:hmscore",
+      "com.huawei.hms.client.service.name:opendevice",
+      "com.huawei.hms.min_api_level:opendevice:push",
+      "sdk_version_vivo",
+      "local_iv",
+      "android.webkit.WebView.EnableSafeBrowsing",
+      "wb_version_WbCloudFaceSdk",
+      "kycgm_version",
+      "wb_version_WbCloudFaceLiveSdk",
+      "Hippy_Loader_Module",
+      "com.android.vending.splits"
+    ],
+    "package": "com.kugou.android.lite",
+    "compile_sdk": "34",
+    "version_name": "5.3.4",
+    "version_code": "11640",
+    "min_sdk": "22",
+    "target_sdk": "30",
+    "uses_cleartext": null,
+    "network_security_config": null,
+    "allow_backup": null,
+    "debuggable": null,
+    "app_class": "com.kugou.android.app.KGApplication"
+  },
+  "dex": {
+    "bytes": 117068192,
+    "class_count": 103671,
+    "top_p2": [
+      [
+        "com/kugou",
+        34965
+      ],
+      [
+        "java/lang",
+        10176
+      ],
+      [
+        "com/byazt",
+        10011
+      ],
+      [
+        "com/tencent",
+        9616
+      ],
+      [
+        "java/util",
+        2816
+      ],
+      [
+        "com/tme",
+        2533
+      ],
+      [
+        "com/tencentmusic",
+        2496
+      ],
+      [
+        "android/view",
+        1956
+      ],
+      [
+        "com/google",
+        1918
+      ],
+      [
+        "android/graphics",
+        1379
+      ],
+      [
+        "com/qq",
+        1167
+      ],
+      [
+        "kotlin/jvm",
+        1119
+      ],
+      [
+        "androidx/core",
+        1103
+      ],
+      [
+        "com/facebook",
+        1042
+      ],
+      [
+        "android/content",
+        1004
+      ],
+      [
+        "kotlinx/coroutines",
+        897
+      ],
+      [
+        "android/widget",
+        826
+      ],
+      [
+        "java/io",
+        730
+      ],
+      [
+        "com/huawei",
+        709
+      ],
+      [
+        "android/os",
+        705
+      ],
+      [
+        "com/xiaomi",
+        670
+      ],
+      [
+        "com/bumptech",
+        585
+      ],
+      [
+        "j$/util",
+        463
+      ],
+      [
+        "android/app",
+        460
+      ],
+      [
+        "android/text",
+        446
+      ],
+      [
+        "com/zego",
+        368
+      ],
+      [
+        "androidx/recyclerview",
+        351
+      ],
+      [
+        "android/util",
+        350
+      ],
+      [
+        "rx/internal",
+        337
+      ],
+      [
+        "java/net",
+        335
+      ]
+    ],
+    "top_p3": [
+      [
+        "com/kugou/android",
+        17353
+      ],
+      [
+        "com/kugou/common",
+        8694
+      ],
+      [
+        "java/lang/String",
+        5707
+      ],
+      [
+        "com/kugou/framework",
+        4003
+      ],
+      [
+        "com/tencentmusic/ad",
+        2496
+      ],
+      [
+        "com/tencent/kuikly",
+        1351
+      ],
+      [
+        "java/lang/Integer",
+        1172
+      ],
+      [
+        "com/qq/e",
+        1162
+      ],
+      [
+        "com/tencent/ams",
+        1153
+      ],
+      [
+        "com/tencent/tdf",
+        932
+      ],
+      [
+        "com/google/common",
+        885
+      ],
+      [
+        "com/kugou/fanxing",
+        866
+      ],
+      [
+        "kotlin/jvm/functions",
+        851
+      ],
+      [
+        "java/util/List",
+        825
+      ],
+      [
+        "java/lang/Object",
+        806
+      ],
+      [
+        "com/tencent/rdelivery",
+        787
+      ],
+      [
+        "com/facebook/litho",
+        736
+      ],
+      [
+        "com/tencent/liteav",
+        709
+      ],
+      [
+        "android/view/View",
+        691
+      ],
+      [
+        "com/tme/lib_webbridge",
+        614
+      ],
+      [
+        "com/bumptech/glide",
+        585
+      ],
+      [
+        "com/tme/pigeon",
+        572
+      ],
+      [
+        "com/xiaomi/push",
+        556
+      ],
+      [
+        "com/tencent/vectorlayout",
+        553
+      ],
+      [
+        "com/kugou/modulesv",
+        539
+      ],
+      [
+        "com/tme/fireeye",
+        529
+      ],
+      [
+        "com/tencent/mtt",
+        501
+      ],
+      [
+        "com/huawei/hms",
+        488
+      ],
+      [
+        "java/util/concurrent",
+        474
+      ],
+      [
+        "com/google/protobuf",
+        461
+      ]
+    ]
+  },
+  "native_libs": {
+    "libweconvert.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 9832
+    },
+    "libsqliteX.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1754056
+    },
+    "libopenh264.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 587376
+    },
+    "libshadowhook.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 67720
+    },
+    "libfdk-aac.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 899272
+    },
+    "libyoung_native.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 5896
+    },
+    "libliveplayer.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 447128
+    },
+    "libyuv.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 296808
+    },
+    "libsvplayer.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 178680
+    },
+    "libx264.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 927672
+    },
+    "libSAudio.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 186848
+    },
+    "libmmkv.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 483120
+    },
+    "libstdredi.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 10088
+    },
+    "libpl_droidsonroids_gif.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 47112
+    },
+    "libtp2p.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 4658512
+    },
+    "libApkPatchLibrary.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 115608
+    },
+    "libTMEMars.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 352360
+    },
+    "libturingmfa.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 287376
+    },
+    "libturingga.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 295736
+    },
+    "libfxplayer.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1551264
+    },
+    "libtobEmbedEncrypt.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 51720
+    },
+    "libtmeshield.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 148312
+    },
+    "libcronet.66.0.3359.158.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 4502648
+    },
+    "libmsgcenter_jni.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 39760
+    },
+    "libsuperR.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 158368
+    },
+    "libTPCore-master.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 11406784
+    },
+    "libshine.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 38592
+    },
+    "libfg.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 9992
+    },
+    "libeffect1.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 268728
+    },
+    "libs.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 46752
+    },
+    "libDownloadProxy.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 6415736
+    },
+    "libmsgcenter.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1075104
+    },
+    "libYTCommonLiveness.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 694824
+    },
+    "libweibosdkcore.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 26136
+    },
+    "libtt_ugen_layout.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 440672
+    },
+    "libsvmedia.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 245808
+    },
+    "libencrypt2.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 952560
+    },
+    "libvlQuickjs.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 960792
+    },
+    "libffavc.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1161456
+    },
+    "libtmesec.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 464632
+    },
+    "libmarsxlog.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 653872
+    },
+    "libjengine.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 2158560
+    },
+    "libglide-webp.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 317688
+    },
+    "libmediaeffectjni.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 223528
+    },
+    "libpangleflipped.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 7384
+    },
+    "libttmplayer_lite.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1502480
+    },
+    "libkyctoolkit.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 2146264
+    },
+    "libweyuv.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 264056
+    },
+    "libMegActionFmpJni.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1247960
+    },
+    "libopencore-amrnb.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 161240
+    },
+    "libvipermcs.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 498120
+    },
+    "libmediaeffect.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1989584
+    },
+    "libavmdl_lite.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 747584
+    },
+    "libcrypto_kg.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1639984
+    },
+    "libtxffmpeg.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 3020240
+    },
+    "libcurl_kg.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 453576
+    },
+    "libmediabase.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 831192
+    },
+    "libostar.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 625480
+    },
+    "libssl_kg.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 490192
+    },
+    "libj.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 428616
+    },
+    "libZegoLiveRoom.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 15533584
+    },
+    "libvipercreativecore.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1360912
+    },
+    "libKcsdk-2.0.9.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 14248
+    },
+    "libhippy.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 15076312
+    },
+    "libdexloader.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 9992
+    },
+    "libPglbizssdk_ml.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1137040
+    },
+    "libmagie.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1165848
+    },
+    "libflexbox.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 247400
+    },
+    "libviper4android.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 891136
+    },
+    "libkugouhwusbjni.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 18352
+    },
+    "libbsdiff.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 133656
+    },
+    "libkugouplayer_covercqt.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 260272
+    },
+    "libfph.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 686440
+    },
+    "libskity.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 260008
+    },
+    "libLencryption.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 96176
+    },
+    "libhwplayer.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 264104
+    },
+    "liboom_icu.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 367008
+    },
+    "libTekEngineLib.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 2115896
+    },
+    "libmini_yuv_decoder.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 14104
+    },
+    "libgdx.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 288224
+    },
+    "libkgkey.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 22432
+    },
+    "libyoga.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 347352
+    },
+    "libid3fmt.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 469016
+    },
+    "libtxsoundtouch.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 233792
+    },
+    "libFireEye-rqd.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 482232
+    },
+    "libkwai-android-base.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 152760
+    },
+    "libmic-core.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 38944
+    },
+    "libkugouplayer.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 2995944
+    },
+    "libfireeye-memory.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 92288
+    },
+    "libxhook_lib.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 38944
+    },
+    "libfp.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 305400
+    },
+    "libfxwebp.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 522272
+    },
+    "libvlyoga.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 344296
+    },
+    "libliveutil.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1112328
+    },
+    "libffmpeg.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 5892776
+    },
+    "librtmp.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 83664
+    },
+    "libmegface.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 2287272
+    },
+    "libc++_shared.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 1058904
+    },
+    "libliteavsdk.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 7000104
+    },
+    "libjnihook.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 10072
+    },
+    "libpag.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 3692936
+    },
+    "libTmsdk-2.0.8-dual-mfr.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 14088
+    },
+    "libusb1.0.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 174136
+    },
+    "libBugly_Native_idasc.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 195200
+    },
+    "libpanglearmor.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 278864
+    },
+    "libeffectcompositor.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 560120
+    },
+    "libeffect0.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 2251504
+    },
+    "libtmachine.so": {
+      "abis": [
+        "arm64-v8a"
+      ],
+      "bytes": 985376
+    }
+  },
+  "sdks": [
+    [
+      "腾讯 广点通 GDT",
+      1162
+    ],
+    [
+      "腾讯 乐器/音视频",
+      739
+    ],
+    [
+      "Glide",
+      585
+    ],
+    [
+      "华为 HMS",
+      488
+    ],
+    [
+      "Protobuf",
+      461
+    ],
+    [
+      "Gson",
+      299
+    ],
+    [
+      "Apache HttpClient",
+      295
+    ],
+    [
+      "Lottie",
+      288
+    ],
+    [
+      "腾讯 风控 Turing",
+      232
+    ],
+    [
+      "腾讯 MMKV / 存储",
+      28
+    ],
+    [
+      "MMKV (通用)",
+      28
+    ],
+    [
+      "腾讯 灯塔 Beacon",
+      2
+    ]
+  ],
+  "hosts": [
+    [
+      "gateway.kugou.com",
+      429
+    ],
+    [
+      "youthimgbssdl.kugou.com",
+      233
+    ],
+    [
+      "youth.kugou.com",
+      148
+    ],
+    [
+      "activity.kugou.com",
+      142
+    ],
+    [
+      "sf3-fe-tos.pglstatp-toutiao.com",
+      65
+    ],
+    [
+      "h5.kugou.com",
+      52
+    ],
+    [
+      "m.kugou.com",
+      48
+    ],
+    [
+      "imge.kugou.com",
+      46
+    ],
+    [
+      "androidbizstaticbssdl.kugou.com",
+      30
+    ],
+    [
+      "acsing.kugou.com",
+      26
+    ],
+    [
+      "www.w3.org",
+      25
+    ],
+    [
+      "kugroup.mobile.kugou.com",
+      23
+    ],
+    [
+      "github.com",
+      23
+    ],
+    [
+      "www.kugou.com",
+      17
+    ],
+    [
+      "10.16.4.101",
+      17
+    ],
+    [
+      "10.16.4.102",
+      17
+    ],
+    [
+      "10.16.4.158",
+      17
+    ],
+    [
+      "10.16.4.161",
+      17
+    ],
+    [
+      "172.17.12.129",
+      17
+    ],
+    [
+      "172.17.13.41",
+      17
+    ],
+    [
+      "sound.bssdlbig.kugou.com",
+      14
+    ],
+    [
+      "m3ws.kugou.com",
+      13
+    ],
+    [
+      "ads.service.kugou.com",
+      10
+    ],
+    [
+      "expendablekmrcdn.kugou.com",
+      10
+    ],
+    [
+      "mweb.bssdl.kugou.com",
+      10
+    ],
+    [
+      "ttc.gdt.qq.com",
+      10
+    ],
+    [
+      "code.google.com",
+      10
+    ],
+    [
+      "mclient.alipay.com",
+      9
+    ],
+    [
+      "schemas.android.com",
+      9
+    ],
+    [
+      "acshow.kugou.com",
+      9
+    ],
+    [
+      "openapi.kugou.com",
+      9
+    ],
+    [
+      "kugouvip.kugou.com",
+      9
+    ],
+    [
+      "webimg.kgimg.com",
+      9
+    ],
+    [
+      "fxvideoimg.bssdl.kugou.com",
+      9
+    ],
+    [
+      "fx.service.kugou.com",
+      9
+    ],
+    [
+      "user-images.githubusercontent.com",
+      9
+    ],
+    [
+      "xs.gdt.qq.com",
+      9
+    ],
+    [
+      "msg.mobile.kugou.com",
+      8
+    ],
+    [
+      "openmobile.qq.com",
+      8
+    ],
+    [
+      "reactjs.org",
+      8
+    ],
+    [
+      "fb.me",
+      8
+    ],
+    [
+      "imgcache.qq.com",
+      7
+    ],
+    [
+      "miniapp.kugou.com",
+      7
+    ],
+    [
+      "bssulbig.kugou.com",
+      6
+    ],
+    [
+      "mobilelog.kugou.com",
+      6
+    ],
+    [
+      "tools.mobile.kugou.com",
+      6
+    ],
+    [
+      "www2.kugou.kugou.com",
+      6
+    ],
+    [
+      "webfile.yun.kugou.com",
+      6
+    ],
+    [
+      "vfiles.gtimg.cn",
+      6
+    ],
+    [
+      "fxtest.fxwork.kugou.com",
+      6
+    ],
+    [
+      "login.user.kugou.com",
+      6
+    ],
+    [
+      "xsweb.gdt.qq.com",
+      6
+    ],
+    [
+      "gist.github.com",
+      6
+    ],
+    [
+      "toblog.ctobsnssdk.com",
+      5
+    ],
+    [
+      "media.store.kugou.com",
+      5
+    ],
+    [
+      "xmlpull.org",
+      5
+    ],
+    [
+      "bsstrackercdngz.kugou.com",
+      5
+    ],
+    [
+      "p.rdelivery.qq.com",
+      5
+    ],
+    [
+      "rdelivery.qq.com",
+      5
+    ],
+    [
+      "t.rdelivery.qq.com",
+      5
+    ],
+    [
+      "hippyjs.org",
+      5
+    ],
+    [
+      "analytics.map.qq.com",
+      4
+    ],
+    [
+      "api.ring.kugou.com",
+      4
+    ],
+    [
+      "bssul.kugou.com",
+      4
+    ],
+    [
+      "mobilecdn.kugou.com",
+      4
+    ],
+    [
+      "usercenter.kugou.com",
+      4
+    ],
+    [
+      "a.app.qq.com",
+      4
+    ],
+    [
+      "mobileservice.kugou.com",
+      4
+    ],
+    [
+      "vipuser.kugou.com",
+      4
+    ],
+    [
+      "d.kugou.com",
+      4
+    ],
+    [
+      "lyrics.kugou.com",
+      4
+    ],
+    [
+      "trackercdn.kugou.com",
+      4
+    ],
+    [
+      "bssulbig.service.kugou.com",
+      4
+    ],
+    [
+      "mfanxing.kugou.com",
+      4
+    ],
+    [
+      "masdk.3g.qq.com",
+      4
+    ],
+    [
+      "log.tbs.qq.com",
+      4
+    ],
+    [
+      "mdc.html5.qq.com",
+      4
+    ],
+    [
+      "h5pkg.kugou.com",
+      4
+    ],
+    [
+      "relationuser.kugou.com",
+      4
+    ],
+    [
+      "imge.tx.kugou.com",
+      4
+    ],
+    [
+      "mobileservicebssdl.kugou.com",
+      4
+    ],
+    [
+      "statwww2.kugou.com",
+      4
+    ],
+    [
+      "staticssl.kugou.com",
+      4
+    ],
+    [
+      "wappaygw.alipay.com",
+      3
+    ],
+    [
+      "api-access.pangolin-sdk-toutiao.com",
+      3
+    ],
+    [
+      "log.snssdk.com",
+      3
+    ],
+    [
+      "testdatalbs.sparta.html5.qq.com",
+      3
+    ],
+    [
+      "playlist.kugou.com",
+      3
+    ],
+    [
+      "127.0.0.1",
+      3
+    ],
+    [
+      "complexsearch.kugou.com",
+      3
+    ],
+    [
+      "rt-m.kugou.com",
+      3
+    ],
+    [
+      "debugtbs.qq.com",
+      3
+    ],
+    [
+      "open.weixin.qq.com",
+      3
+    ],
+    [
+      "sdn.kugou.com",
+      3
+    ],
+    [
+      "beian.miit.gov.cn",
+      3
+    ],
+    [
+      "fx1.service.kugou.com",
+      3
+    ],
+    [
+      "userinfoservice.kugou.com",
+      3
+    ],
+    [
+      "kg.qq.com",
+      3
+    ],
+    [
+      "report.tencentmusic.com",
+      3
+    ],
+    [
+      "personalkingcard.3g.qq.com",
+      3
+    ],
+    [
+      "issuetracker.google.com",
+      3
+    ],
+    [
+      "mwechats.kugou.com",
+      3
+    ],
+    [
+      "tide-api.moreless.io",
+      3
+    ],
+    [
+      "service.t.sina.com.cn",
+      3
+    ],
+    [
+      "crbug.com",
+      2
+    ],
+    [
+      "cs.map.qq.com",
+      2
+    ],
+    [
+      "activity.mobile.kugou.com",
+      2
+    ],
+    [
+      "img.acsing.kugou.com",
+      2
+    ],
+    [
+      "log.web.kugou.com",
+      2
+    ],
+    [
+      "n.acsing.kugou.com",
+      2
+    ],
+    [
+      "nbcollect.kugou.com",
+      2
+    ],
+    [
+      "relation.user.kugou.com",
+      2
+    ],
+    [
+      "res.mobile.kugou.com",
+      2
+    ],
+    [
+      "s3.fx.kgimg.com",
+      2
+    ],
+    [
+      "thirdsso.kugou.com",
+      2
+    ],
+    [
+      "activityretry.kugou.com",
+      2
+    ],
+    [
+      "commentstatic.kugou.com",
+      2
+    ],
+    [
+      "h5retry.kugou.com",
+      2
+    ],
+    [
+      "listenservice.kugou.com",
+      2
+    ],
+    [
+      "userservice.kugou.com",
+      2
+    ]
+  ],
+  "key_names": [
+    [
+      "appid",
+      520
+    ],
+    [
+      "appkey",
+      88
+    ],
+    [
+      "app_id",
+      87
+    ],
+    [
+      "secretkey",
+      35
+    ],
+    [
+      "aeskey",
+      29
+    ],
+    [
+      "app_key",
+      13
+    ],
+    [
+      "accesskey",
+      10
+    ],
+    [
+      "aes_key",
+      5
+    ],
+    [
+      "appsecret",
+      5
+    ],
+    [
+      "app-id",
+      3
+    ],
+    [
+      "secret_key",
+      3
+    ],
+    [
+      "signkey",
+      2
+    ]
+  ],
+  "signature": {
+    "schemes": {
+      "v2": true,
+      "v3": true,
+      "v1": true
+    },
+    "cert_dn": "C=China, ST=GuangDong, L=GuangZhou, O=KuGou, OU=Kugou Networks, CN=Mobile Kugou",
+    "cert_sha256": "f82fcbad134685bfd459f937066995043cd11fc0f96588e24ba3d04a7563bcf1",
+    "notes": [],
+    "cert_issuer": "C=China, ST=GuangDong, L=GuangZhou, O=KuGou, OU=Kugou Networks, CN=Mobile Kugou",
+    "cert_serial": "4D89A109",
+    "entries": 10592
+  },
+  "apkid": null,
+  "flutter": {
+    "flutter_assets": false,
+    "libflutter_so": false,
+    "libapp_so": false,
+    "libapp_bytes": 0
+  },
+  "stack": {
+    "flutter": {
+      "flutter_assets": false,
+      "libflutter_so": false,
+      "libapp_so": false,
+      "libapp_bytes": 0
+    },
+    "react_native": {
+      "libreactnativejni": false,
+      "index_android_bundle": false
+    },
+    "hermes": false,
+    "unity": false,
+    "tbs_x5": false,
+    "protobuf_wire": false,
+    "play_core": false
+  }
+}

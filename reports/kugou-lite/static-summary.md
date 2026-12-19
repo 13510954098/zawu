@@ -1,0 +1,394 @@
+# 酷狗概念版 APK 静态摘要（runner 复算）
+
+## DEX
+- 合计 classes=112193
+- classes.dex: 8.11 MB, classes=8562, methods=65488, strings=51807
+- classes10.dex: 9.83 MB, classes=7805, methods=65532, strings=72981
+- classes11.dex: 7.30 MB, classes=8016, methods=65508, strings=43018
+- classes12.dex: 9.96 MB, classes=9627, methods=65493, strings=44786
+- classes13.dex: 10.00 MB, classes=8992, methods=65336, strings=65563
+- classes14.dex: 0.48 MB, classes=553, methods=5185, strings=2011
+- classes15.dex: 0.00 MB, classes=1, methods=6, strings=43
+- classes2.dex: 9.64 MB, classes=9841, methods=65385, strings=73117
+- classes3.dex: 9.53 MB, classes=8031, methods=65489, strings=70506
+- classes4.dex: 9.48 MB, classes=9232, methods=65403, strings=54780
+- classes5.dex: 10.18 MB, classes=10269, methods=65294, strings=69630
+- classes6.dex: 9.47 MB, classes=8624, methods=65386, strings=64692
+- classes7.dex: 2.90 MB, classes=3461, methods=19555, strings=20850
+- classes8.dex: 9.71 MB, classes=9213, methods=65456, strings=49255
+- classes9.dex: 10.49 MB, classes=9966, methods=65401, strings=53500
+
+## Manifest
+- package=com.kugou.android.lite app=com.kugou.android.app.KGApplication
+- permissions(37): DETECT_SCREEN_CAPTURE, VIBRATE, EXPAND_STATUS_BAR, WRITE_SETTINGS, SYSTEM_ALERT_WINDOW, WAKE_LOCK, INTERNET, READ_PHONE_STATE, WRITE_EXTERNAL_STORAGE, ACCESS_NETWORK_STATE, ACCESS_WIFI_STATE, READ_LOGS, CHANGE_WIFI_MULTICAST_STATE, BLUETOOTH, BLUETOOTH_ADMIN, ACCESS_BLUETOOTH_SHARE, BLUETOOTH_SCAN, BLUETOOTH_CONNECT, GET_TASKS, MODIFY_AUDIO_SETTINGS, CHANGE_WIFI_STATE, DISABLE_KEYGUARD, CHANGE_NETWORK_STATE, CAMERA, FLASHLIGHT, RECORD_AUDIO, REQUEST_INSTALL_PACKAGES, READ_CALENDAR, WRITE_CALENDAR, ACCESS_COARSE_LOCATION, ACCESS_FINE_LOCATION, MOUNT_UNMOUNT_FILESYSTEMS, READ_EXTERNAL_STORAGE, FOREGROUND_SERVICE, USE_FULL_SCREEN_INTENT, POST_NOTIFICATIONS, QUERY_ALL_PACKAGES
+- exported 组件:
+  - [activity] com.kugou.android.lite.wxapi.WXEntryActivity :: 
+  - [activity] com.kugou.android.lite.wxapi.WXPayEntryActivity :: 
+  - [activity] com.tencent.tauth.AuthActivity :: actions=VIEW; data=scheme=tencent101706348 ;; actions=VIEW; data=scheme=tencent205141
+  - [activity] com.kugou.android.app.splash.FxCoreLiveActivity :: actions=VIEW
+  - [activity] com.kugou.android.app.splash.GCShortcutEntryActivity :: actions=VIEW
+  - [activity] com.kugou.android.app.splash.MHShortcutEntryActivity :: actions=VIEW
+  - [activity] com.kugou.android.app.splash.H5AreaShortcutEntryActivity :: actions=VIEW
+  - [activity] com.kugou.android.app.splash.shortcut.ShortcutEntryActivity :: actions=VIEW
+  - [activity] com.kugou.android.app.splash.MiniAppEntryActivity :: actions=VIEW
+  - [activity] com.kugou.android.app.splash.PersonFMShortcutEntryActivity :: actions=VIEW
+  - [activity] com.xiaomi.mipush.sdk.NotificationClickedActivity :: 
+  - [activity] com.alipay.sdk.app.PayResultActivity :: 
+  - [activity] com.alipay.sdk.app.AlipayResultActivity :: 
+  - [activity] com.bytedance.android.openliveplugin.stub.activity.DouyinAuthorizeActivityProxy :: 
+  - [activity] com.bytedance.android.openliveplugin.stub.activity.DouyinAuthorizeActivityLiveProcessProxy :: 
+  - [activity] com.xingin.xhssharesdk.core.XhsShareActivity :: 
+  - [activity] com.sina.weibo.sdk.share.ShareTransActivity :: actions=ACTION_SDK_REQ_ACTIVITY
+  - [activity] com.tme.karaoke.lib_remoteview.core.remote.RemoteZygoteActivity :: 
+  - [service] com.kugou.common.service.MusicService :: actions=service
+  - [service] com.kugou.android.third.api.KGMusicApiService :: actions=KGMusicApiService
+  - [service] com.vivo.push.sdk.service.CommandClientService :: 
+  - [service] com.xiaomi.mipush.sdk.PushMessageHandler :: 
+  - [service] com.huawei.hms.support.api.push.service.HmsMsgService :: actions=NOTIFY_MSG|PASSBY_MSG
+  - [receiver] com.kugou.android.mediatransfer.pctransfer.receiver.UsbConnectReceiver :: actions=pctransfer_fileadd|pctransfer_filerm
+  - [receiver] com.kugou.common.app.monitor.ReConnectReceiver :: actions=reconnect
+  - [receiver] com.kugou.framework.service.MediaButtonIntentReceiver :: actions=MEDIA_BUTTON
+  - [receiver] com.kugou.common.wxapi.AppRegister :: actions=ACTION_REFRESH_WXAPP
+  - [receiver] com.kugou.android.app.youngpush.xiaomi.MiPushReceiver :: actions=RECEIVE_MESSAGE ;; actions=MESSAGE_ARRIVED ;; actions=ERROR
+  - [receiver] com.kugou.android.app.youngpush.vivo.YoungVivoPushReceiver :: actions=RECEIVE
+  - [receiver] com.tencent.qqmusic.sword.InstallCmdReceiver :: actions=INSTALL_CMD|CLEAN_AND_INSTALL_CMD
+  - [provider] com.huawei.hms.support.api.push.PushProvider :: 
+- meta-data(39): support_vivo_musicwidgetmix_value, support_vivo_musicwidgetmix_token, oplus.compat.features.disable, android.allow_multiple_resumed_activities, appid, quick_login_version, TINKER_ID, QIHOO_UPDATE_CHANNEL, com.baidu.lbsapi.API_KEY, com.kugou.glide.GlideConfiguration, android.max_aspect, 91SMARTUPDATE_CHANNEL, FX_UMS_PRODUCT_ID, FX_UMS_PRODUCT_KEY, FX_UMS_CHANNEL, KTV_UMS_PRODUCT_ID, KTV_UMS_PRODUCT_KEY, KTV_UMS_CHANNEL, com.hihonor.push.app_id, com.vivo.push.api_key, com.vivo.push.app_id, MIPUSH_SDK_VERSION_CODE, MIPUSH_SDK_VERSION_NAME, com.hihonor.push.sdk_version, availableLoaded, com.huawei.hms.client.service.name:push, com.huawei.hms.min_api_level:push:push, com.huawei.hms.client.service.name:base, com.huawei.hms.min_api_level:base:hmscore, com.huawei.hms.client.service.name:opendevice, com.huawei.hms.min_api_level:opendevice:push, sdk_version_vivo, local_iv, android.webkit.WebView.EnableSafeBrowsing, wb_version_WbCloudFaceSdk, kycgm_version, wb_version_WbCloudFaceLiveSdk, Hippy_Loader_Module, com.android.vending.splits
+
+## native libs
+- libApkPatchLibrary.so (0.12 MB)
+- libBugly_Native_idasc.so (0.20 MB)
+- libDownloadProxy.so (6.42 MB)
+- libFireEye-rqd.so (0.48 MB)
+- libKcsdk-2.0.9.so (0.01 MB)
+- libLencryption.so (0.10 MB)
+- libMegActionFmpJni.so (1.25 MB)
+- libPglbizssdk_ml.so (1.14 MB)
+- libSAudio.so (0.19 MB)
+- libTMEMars.so (0.35 MB)
+- libTPCore-master.so (11.41 MB)
+- libTekEngineLib.so (2.12 MB)
+- libTmsdk-2.0.8-dual-mfr.so (0.01 MB)
+- libYTCommonLiveness.so (0.69 MB)
+- libZegoLiveRoom.so (15.53 MB)
+- libavmdl_lite.so (0.75 MB)
+- libbsdiff.so (0.13 MB)
+- libc++_shared.so (1.06 MB)
+- libcronet.66.0.3359.158.so (4.50 MB)
+- libcrypto_kg.so (1.64 MB)
+- libcurl_kg.so (0.45 MB)
+- libdexloader.so (0.01 MB)
+- libeffect0.so (2.25 MB)
+- libeffect1.so (0.27 MB)
+- libeffectcompositor.so (0.56 MB)
+- libencrypt2.so (0.95 MB)
+- libfdk-aac.so (0.90 MB)
+- libffavc.so (1.16 MB)
+- libffmpeg.so (5.89 MB)
+- libfg.so (0.01 MB)
+- libfireeye-memory.so (0.09 MB)
+- libflexbox.so (0.25 MB)
+- libfp.so (0.31 MB)
+- libfph.so (0.69 MB)
+- libfxplayer.so (1.55 MB)
+- libfxwebp.so (0.52 MB)
+- libgdx.so (0.29 MB)
+- libglide-webp.so (0.32 MB)
+- libhippy.so (15.08 MB)
+- libhwplayer.so (0.26 MB)
+- libid3fmt.so (0.47 MB)
+- libj.so (0.43 MB)
+- libjengine.so (2.16 MB)
+- libjnihook.so (0.01 MB)
+- libkgkey.so (0.02 MB)
+- libkugouhwusbjni.so (0.02 MB)
+- libkugouplayer.so (3.00 MB)
+- libkugouplayer_covercqt.so (0.26 MB)
+- libkwai-android-base.so (0.15 MB)
+- libkyctoolkit.so (2.15 MB)
+- libliteavsdk.so (7.00 MB)
+- libliveplayer.so (0.45 MB)
+- libliveutil.so (1.11 MB)
+- libmagie.so (1.17 MB)
+- libmarsxlog.so (0.65 MB)
+- libmediabase.so (0.83 MB)
+- libmediaeffect.so (1.99 MB)
+- libmediaeffectjni.so (0.22 MB)
+- libmegface.so (2.29 MB)
+- libmic-core.so (0.04 MB)
+- libmini_yuv_decoder.so (0.01 MB)
+- libmmkv.so (0.48 MB)
+- libmsgcenter.so (1.08 MB)
+- libmsgcenter_jni.so (0.04 MB)
+- liboom_icu.so (0.37 MB)
+- libopencore-amrnb.so (0.16 MB)
+- libopenh264.so (0.59 MB)
+- libostar.so (0.63 MB)
+- libpag.so (3.69 MB)
+- libpanglearmor.so (0.28 MB)
+- libpangleflipped.so (0.01 MB)
+- libpl_droidsonroids_gif.so (0.05 MB)
+- librtmp.so (0.08 MB)
+- libs.so (0.05 MB)
+- libshadowhook.so (0.07 MB)
+- libshine.so (0.04 MB)
+- libskity.so (0.26 MB)
+- libsqliteX.so (1.75 MB)
+- libssl_kg.so (0.49 MB)
+- libstdredi.so (0.01 MB)
+- libsuperR.so (0.16 MB)
+- libsvmedia.so (0.25 MB)
+- libsvplayer.so (0.18 MB)
+- libtmachine.so (0.99 MB)
+- libtmesec.so (0.46 MB)
+- libtmeshield.so (0.15 MB)
+- libtobEmbedEncrypt.so (0.05 MB)
+- libtp2p.so (4.66 MB)
+- libtt_ugen_layout.so (0.44 MB)
+- libttmplayer_lite.so (1.50 MB)
+- libturingga.so (0.30 MB)
+- libturingmfa.so (0.29 MB)
+- libtxffmpeg.so (3.02 MB)
+- libtxsoundtouch.so (0.23 MB)
+- libusb1.0.so (0.17 MB)
+- libviper4android.so (0.89 MB)
+- libvipercreativecore.so (1.36 MB)
+- libvipermcs.so (0.50 MB)
+- libvlQuickjs.so (0.96 MB)
+- libvlyoga.so (0.34 MB)
+- libweconvert.so (0.01 MB)
+- libweibosdkcore.so (0.03 MB)
+- libweyuv.so (0.26 MB)
+- libx264.so (0.93 MB)
+- libxhook_lib.so (0.04 MB)
+- libyoga.so (0.35 MB)
+- libyoung_native.so (0.01 MB)
+- libyuv.so (0.30 MB)
+
+## Java 源文件（jadx）: 48923
+
+## API 路径 (134)
+- /api-dev  [WeOkHttpProvider.java]
+- /api-press  [WeOkHttpProvider.java]
+- /api/ad/union/dislike_event/  [rc.java]
+- /api/ad/union/ping  [hn.java]
+- /api/ad/union/sdk/anti_req/  [rc.java]
+- /api/ad/union/sdk/apply_coupon/v2  [rc.java]
+- /api/ad/union/sdk/callstack/batch/  [pr.java]
+- /api/ad/union/sdk/device_score  [pr.java]
+- /api/ad/union/sdk/get_ads/  [ls.java,rc.java]
+- /api/ad/union/sdk/material/cali/  [rc.java]
+- /api/ad/union/sdk/material/check/  [rc.java]
+- /api/ad/union/sdk/reward_video/live_room/reward  [rc.java]
+- /api/ad/union/sdk/reward_video/reward/  [rc.java]
+- /api/ad/union/sdk/settings/  [zo.java]
+- /api/ad/union/sdk/settings/plugins  [hw.java]
+- /api/ad/union/sdk/stats/batch/  [fw.java,hw.java,uc.java]
+- /api/ad/union/sdk/upload/app_info/  [hn.java]
+- /api/ad/union/server_bidding/get_materials/  [rc.java]
+- /api/ad/union/server_bidding/pre_cache/  [rc.java]
+- /api/ad/union/server_bidding/pre_fetch/  [rc.java]
+- /app_bugly  [NativeCrashHandler.java]
+- /app_fireeye  [NativeCrashHandler.java]
+- /app_p_lib/  [hy.java]
+- /appbak/  [GlobalEnv.java]
+- /appmarket.apk  [c.java]
+- /kg-young  [l.java]
+- /kg-young-publish-sticker-theme.png  [StickerPlayerEditFragment.java]
+- /kg-young-share-sticker-theme.png  [StickerPlayerEditFragment.java]
+- /kg-young-sticker.png  [StickerPlayerManagerComponentListFragment.java]
+- /kg-young-upload-sticker-theme.png  [StickerPlayerEditFragment.java]
+- /kgmusic  [GlobalEnv.java,m.java,q.java]
+- /kgmusic/  [e.java,n.java]
+- /kgmusic/.favorite/  [KGDirectoryManager.java,j.java]
+- /kgmusic/download  [ShowDownloadedPathFragment.java,v0.java]
+- /kgmusic/view  [GlobalEnv.java]
+- /madownload/GetUserPullActiveTaskPbCompress  [b.java]
+- /map  [MemoryCompare.java]
+- /maproxy/getAd  [a.java,b.java]
+- /maproxy/getPbAd  [a.java,b.java]
+- /maproxy/getPbCompressAd  [a.java,b.java,h.java]
+- /maps  [DeviceInfo.java,d.java,uc.java]
+- /mareport/action  [b.java,t.java]
+- /mareportbatch/actionPb  [b.java,t.java]
+- /mareportbatch/reportBatch  [b.java]
+- /mareportbatch/reportBatchPb  [b.java]
+- /mareportbatch/reportPb  [b.java]
+- /market/down_c  [GlobalEnv.java]
+- /maxIdCardPath/  [a.java]
+- /mfcache  [b.java]
+- /mfx-shortvideo/audio/identity/search  [SearchMusicProtocol.java]
+- /mfx-shortvideo/conf/filters/v3  [SvFilterProtocol.java]
+- /mfx-shortvideo/conf/video/decode-mode  [HardwareDecodeProtocol.java,SvDecodeProtocol.java]
+- /mfx-shortvideo/conf/video/encode/blackList  [SvTransEncodeProtocol.java]
+- /mfx-shortvideo/kadian/recommend/audios  [BackgroundMusicProtocol.java]
+- /mfx-shortvideo/kadian/recommend/general  [BackgroundMusicProtocol.java]
+- /mfx-shortvideo/video/digest  [ShortVideoAuthProtocol$IAuthService.java]
+- /mfx-shortvideo/video/save/v2  [PublishSvProtocol$IPublishSvService.java]
+- /minIdCardPath/  [a.java]
+- /miniapp/  [c.java]
+- /miniapp/extract/  [a.java]
+- /mllc  [k.java,l.java]
+- /mmkv  [MMKV.java,b.java]
+- /mnt  [LocalMusicDao.java]
+- /mnt/D  [FileUtils.java]
+- /mnt/extSdCard  [FileUtils.java]
+- /mnt/ext_sdcard  [FileUtil.java,FileUtils.java]
+- /mnt/extern-sd  [FileUtils.java]
+- /mnt/external1  [FileUtils.java]
+- /mnt/extrasd_bind  [FileUtil.java]
+- /mnt/sdcard-ext  [FileUtil.java]
+- /mnt/sdcard/  [PlaybackServiceUtil.java]
+- /mnt/sdcard/SD_CARD  [FileUtil.java]
+- /mnt/sdcard/extStorages/SdCard  [FileUtils.java]
+- /mnt/sdcard/ext_sd  [FileUtil.java]
+- /mnt/sdcard/extern_sd  [FileUtils.java]
+- /mnt/sdcard/external-sd  [FileUtils.java]
+- /mnt/sdcard/external_SD  [FileUtil.java]
+- /mnt/sdcard/extra_sd  [FileUtil.java]
+- /mnt/sdcard/sdcard1  [FileUtils.java]
+- /mnt/sdcard/sdcard2  [FileUtils.java]
+- /mnt/sdcard2  [FileUtil.java,FileUtils.java]
+- /mobileLive/begin  [a.java]
+- /mobileLive/doBatchFollow  [a.java]
+- /mobileLive/doFollow  [a.java]
+- /mobileLive/stop  [a.java]
+- /msg  [j.java]
+- /msg_con  [g.java]
+- /msg_extra  [i.java]
+- /msgchat/.chat_user  [GlobalEnv.java]
+- /msgchat/.virtual/  [GlobalEnv.java]
+- /msgchat/camera/  [GlobalEnv.java]
+- /multipart/complete  [b0.java,e.java]
+- /multipart/initiate  [d0.java]
+- /multipart/query/partnumber  [QueryUploadProgressProtocol.java,e.java,u.java]
+- /multipart/upload  [e.java,w.java]
+- /music  [x0.java]
+- /music_group_photo/  [MusicGroupPhotoMainViewModel.java,StickerPlayerComponentManagerViewModel.java]
+- /mv/ad  [GlobalEnv.java]
+- /mv/cache  [GlobalEnv.java]
+- /mv/down_c  [GlobalEnv.java]
+- /myfav  [x0.java]
+- /mytempfile1990  [a.java]
+- /rest/appdata/v1/aaid/report  [m.java]
+- /user.dict.utf8  [TekKgTrainEffectSubRowSplit.java]
+- /usercenter  [x0.java]
+- /v1/upload/auth  [KGSvNewAuthProtocol$IAuthService.java]
+- /v2/authorization  [KGSvAuthProtocol.java]
+- /v2/fxuserlogo/  [CloudImageHelper.java,b.java]
+- /v2/kugouicon/  [CloudImageHelper.java]
+- /v2/multipart/query/partnumber  [UploadFileDataModel.java,f.java]
+- /v2/special_recommend  [Cache.java]
+- /v3/multipart/complete  [UploadCompleteProtocol.java,UploadFileDataModel.java,c.java]
+- /v3/multipart/initiate  [InitiateUploadProtocol.java]
+- /v3/multipart/upload  [NewUploadProtocol.java,UploadFileDataModel.java,h.java]
+- /v3/sdk/appUploadGen  [WeOkHttpProvider.java]
+- /v3/sdk/faceCompareGen  [WeOkHttpProvider.java]
+- /v3/sdk/getFaceResultGen  [WeOkHttpProvider.java]
+- /v3/sdk/getFlashResourceGen  [WeOkHttpProvider.java]
+- /v3/sdk/getLiveFlashResourceGen  [WeOkHttpProvider.java]
+- /v3/sdk/getWillResourceGen  [WeOkHttpProvider.java]
+- /v3/sdk/ssoLoginGen  [WeOkHttpProvider.java]
+- /v3/sdk/turingPackageCameraGen  [WeOkHttpProvider.java]
+- /v3/sdk/turingPackageSyncGen  [WeOkHttpProvider.java]
+- /v3/sdk/willFacecompareGen  [WeOkHttpProvider.java]
+- /v3/sdk/willLoginGen  [WeOkHttpProvider.java]
+- /v3/upload  [ImageUploadProtocol.java]
+- /v3/upload/bss/init  [SVUploadEngine.java]
+- /v3/upload/bss/part  [SVUploadEngine.java]
+- /v3/upload/bss/status  [SVUploadEngine.java]
+- /v3/upload/video/init  [MvUploadProtocolV2.java]
+- /v3/upload/video/part  [MvUploadProtocolV2.java]
+- /v3/upload/video/status  [MvUploadProtocolV2.java]
+- /v4/multipart/musicclound/complete  [c.java]
+- /v4/multipart/musicclound/upload_part  [h.java]
+
+## 源码中出现的 HTTPS 域名 Top60
+-  482 gateway.kugou.com
+-  304 youthimgbssdl.kugou.com
+-  185 activity.kugou.com
+-  164 youth.kugou.com
+-  116 sf3-fe-tos.pglstatp-toutiao.com
+-   61 imge.kugou.com
+-   58 h5.kugou.com
+-   53 m.kugou.com
+-   45 androidbizstaticbssdl.kugou.com
+-   39 api-access.pangolin-sdk-toutiao.com
+-   27 acsing.kugou.com
+-   22 github.com
+-   22 kugroup.mobile.kugou.com
+-   20 acshow.kugou.com
+-   18 www.kugou.com
+-   17 172.17.12.129
+-   17 172.17.13.41
+-   17 10.16.4.102
+-   17 10.16.4.158
+-   17 10.16.4.101
+-   17 10.16.4.161
+-   15 schemas.android.com
+-   15 expendablekmrcdn.kugou.com
+-   15 ttc.gdt.qq.com
+-   15 report.tencentmusic.com
+-   14 sound.bssdlbig.kugou.com
+-   13 code.google.com
+-   12 ads.service.kugou.com
+-   11 xs.gdt.qq.com
+-   10 mclient.alipay.com
+-   10 fx.service.kugou.com
+-   10 openapi.kugou.com
+-   10 mweb.bssdl.kugou.com
+-   10 openmobile.qq.com
+-    9 xmlpull.org
+-    9 fxvideoimg.bssdl.kugou.com
+-    9 kugouvip.kugou.com
+-    9 imgcache.qq.com
+-    9 gist.github.com
+-    9 h5pkg.kugou.com
+-    8 tools.mobile.kugou.com
+-    8 mobilelog.kugou.com
+-    8 msg.mobile.kugou.com
+-    8 fxtest.fxwork.kugou.com
+-    7 miniapp.kugou.com
+-    7 www2.kugou.kugou.com
+-    7 tmead.y.qq.com
+-    6 lyrics.kugou.com
+-    6 bssulbig.kugou.com
+-    6 webfile.yun.kugou.com
+-    6 login.user.kugou.com
+-    6 bsstrackercdngz.kugou.com
+-    6 fx1.service.kugou.com
+-    6 127.0.0.1
+-    6 mdc.html5.qq.com
+-    6 xsweb.gdt.qq.com
+-    5 analytics.map.qq.com
+-    5 personalkingcard.3g.qq.com
+-    5 d.kugou.com
+-    5 bssul.kugou.com
+
+## 自定义 x-* 头 (41)
+- x-acs-security-token, x-ad-sdk-version, x-ams-token, x-android, x-android-selected-transport, x-android-sent-millis, x-app-id, x-bss-bucket, x-bss-etag, x-bss-filename, x-bss-hash, x-cache, x-cos-meta-edgepack-offset, x-device-id, x-extra-servers, x-given-ips, x-gzip, x-host, x-log-apiversion, x-log-bodyrawsize, x-log-compresstype, x-log-requestid, x-log-signaturemethod, x-nws-log-uuid, x-online-host, x-pglcypher, x-plugin-version, x-real-host, x-request-id, x-router, x-sentry-auth, x-sonic, x-ss-queries, x-tt-env, x-tt-logid, x-tt-traceid, x-tx-host, x-up-calling-line-id, x-use-ppe, x-ve-device, x-ve-traceid
+
+## 关键字命中的 Java 文件数（粗筛）
+- sign: 2059
+- mid: 1994
+- rsa: 525
+- md5: 506
+- turing: 411
+- signature: 405
+- encrypt: 382
+- dfid: 227
+- aes: 132
+- decrypt: 117
+- checksum: 82
+- xposed: 73
+- sha256: 52
+- trustmanager: 32
+- nonce: 26
+- hmac: 19
+- isroot: 18
+- certificatepinner: 11
+- kgsig: 6
+- emulator: 6
+- x_sign: 4
+- kg_sig: 2
+- frida: 2

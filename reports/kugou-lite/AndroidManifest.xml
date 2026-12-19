@@ -1,0 +1,1176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="com.kugou.android.lite" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:resizeable="true" android:smallScreens="true" android:xlargeScreens="true"/>
+    <uses-permission android:name="android.permission.DETECT_SCREEN_CAPTURE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.EXPAND_STATUS_BAR"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="com.android.launcher.permission.INSTALL_SHORTCUT"/>
+    <uses-permission android:name="com.android.launcher.permission.UNINSTALL_SHORTCUT"/>
+    <uses-permission android:name="android.permission.READ_LOGS"/>
+    <uses-permission android:name="com.kugou.android.lite.permission.ACCESS_KUGOU_SERVICE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.ACCESS_BLUETOOTH_SHARE"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH_SCAN"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="com.android.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.android.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.android.launcher2.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.android.launcher2.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.android.launcher3.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.android.launcher3.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.google.android.apps.nexuslauncher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.google.android.apps.nexuslauncher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="org.adw.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="org.adw.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.htc.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.qihoo360.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.qihoo360.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.lge.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.lge.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="net.qihoo.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="net.qihoo.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="org.adwfreak.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="org.adwfreak.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="org.adw.launcher_donut.permission.READ_SETTINGS"/>
+    <uses-permission android:name="org.adw.launcher_donut.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.huawei.launcher3.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.huawei.launcher3.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.fede.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.fede.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.sec.android.app.twlauncher.settings.READ_SETTINGS"/>
+    <uses-permission android:name="com.sec.android.app.twlauncher.settings.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.anddoes.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.anddoes.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.tencent.qqlauncher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.tencent.qqlauncher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.huawei.launcher2.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.huawei.launcher2.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.android.mylauncher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.android.mylauncher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.ebproductions.android.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.ebproductions.android.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.miui.mihome2.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.miui.mihome2.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="telecom.mdesk.permission.READ_SETTINGS"/>
+    <uses-permission android:name="telecom.mdesk.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="dianxin.permission.ACCESS_LAUNCHER_DATA"/>
+    <uses-permission android:name="android.permission.READ_CALENDAR"/>
+    <uses-permission android:name="android.permission.WRITE_CALENDAR"/>
+    <permission android:name="com.kugou.android.lite.permission.MIPUSH_RECEIVE" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.kugou.android.lite.permission.MIPUSH_RECEIVE"/>
+    <uses-permission android:name="com.vivo.notification.permission.BADGE_ICON"/>
+    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE"/>
+    <uses-permission android:name="com.sec.android.provider.badge.permission.READ"/>
+    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE"/>
+    <uses-permission android:name="org.simalliance.openmobileapi.SMARTCARD"/>
+    <uses-permission android:name="com.vivo.fingerprint.permission.READ_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="com.coloros.mcs.permission.RECIEVE_MCS_MESSAGE"/>
+    <uses-permission android:name="com.heytap.mcs.permission.RECIEVE_MCS_MESSAGE"/>
+    <uses-permission android:name="com.huawei.appmarket.service.commondata.permission.GET_COMMON_DATA"/>
+    <permission android:name="com.kugou.android.lite.permission.ACCESS_KUGOU_SERVICE" android:protectionLevel="signature"/>
+    <uses-feature android:name="android.hardware.camera"/>
+    <uses-feature android:name="android.hardware.camera.autofocus"/>
+    <uses-feature android:name="android.hardware.camera.flash" android:required="false"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
+    <uses-permission android:name="com.kugou.android.lite.permission.TMF_SHARK"/>
+    <permission android:name="com.kugou.android.lite.permission.TMF_SHARK" android:protectionLevel="signature"/>
+    <queries>
+        <intent>
+            <action android:name="com.hihonor.push.action.BIND_PUSH_SERVICE"/>
+        </intent>
+        <intent>
+            <action android:name="*"/>
+            <data android:scheme="tbopen"/>
+        </intent>
+        <package android:name="com.eg.android.AlipayGphone"/>
+        <package android:name="com.eg.android.AlipayGphoneRC"/>
+        <package android:name="hk.alipay.wallet"/>
+        <package android:name="hk.alipay.walletRC"/>
+        <package android:name="com.ss.android.ugc.aweme"/>
+        <package android:name="com.ss.android.ugc.aweme.lite"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+    </queries>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO"/>
+    <permission android:name="com.kugou.android.lite.permission.PROCESS_PUSH_MSG" android:protectionLevel="signature"/>
+    <permission android:name="com.kugou.android.lite.permission.PUSH_PROVIDER" android:protectionLevel="signature"/>
+    <permission android:name="com.kugou.android.lite.permission.PUSH_WRITE_PROVIDER" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.kugou.android.lite.permission.PROCESS_PUSH_MSG"/>
+    <uses-permission android:name="com.kugou.android.lite.permission.PUSH_PROVIDER"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <permission android:name="com.kugou.android.lite.openadsdk.permission.TT_PANGOLIN" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.kugou.android.lite.openadsdk.permission.TT_PANGOLIN"/>
+    <uses-permission android:name="com.asus.msa.SupplementaryDID.ACCESS"/>
+    <permission android:name="com.kugou.android.lite.permission.KUIKLY_NOTIFY" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.kugou.android.lite.permission.KUIKLY_NOTIFY"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:description="@string/dd" android:extractNativeLibs="true" android:icon="@drawable/dk" android:label="@string/dg" android:largeHeap="true" android:name="com.kugou.android.app.KGApplication" android:networkSecurityConfig="@xml/q" android:preserveLegacyExternalStorage="true" android:requestLegacyExternalStorage="true" android:resizeableActivity="true" android:supportsRtl="true" android:taskAffinity="@string/c3j" android:theme="@style/f7" android:usesCleartextTraffic="true">
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.snow.SnowUserHintActivity" android:theme="@style/hz" android:windowSoftInputMode="adjustNothing"/>
+        <meta-data android:name="support_vivo_musicwidgetmix_value" android:value="1001"/>
+        <meta-data android:name="support_vivo_musicwidgetmix_token" android:value="7f605167c85bb66aa6e03881448975476c7f5321a37cfee104b1d113e284d498"/>
+        <service android:enabled="true" android:exported="true" android:name="com.kugou.common.service.MusicService" android:process="com.kugou.android.lite.support">
+            <intent-filter>
+                <action android:name="com.vivo.musicwidgetmix.support.service"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="oplus.compat.features.disable" android:value="relaunch"/>
+        <meta-data android:name="android.allow_multiple_resumed_activities" android:value="true"/>
+        <meta-data android:name="appid" android:value="appid:007306167987146034"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <meta-data android:name="quick_login_version" android:value="3"/>
+        <meta-data android:name="TINKER_ID" android:value="tinker_id_8888"/>
+        <meta-data android:name="QIHOO_UPDATE_CHANNEL" android:value="420103"/>
+        <meta-data android:name="com.baidu.lbsapi.API_KEY" android:value="Pl4VDKwmaQxRaGbf4fHRoMIkSk0cdj2m"/>
+        <meta-data android:name="com.kugou.glide.GlideConfiguration" android:value="GlideModule"/>
+        <meta-data android:name="android.max_aspect" android:value="3.0"/>
+        <service android:exported="false" android:name="tmsdk.common.KcBaseService" android:process="@string/boj">
+            <intent-filter>
+                <action android:name="com.tencent.kingcard.calibration"/>
+            </intent-filter>
+            <meta-data android:name="kc.v" android:value="6.9.1.6819"/>
+        </service>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.support.dexfail.ui.DexFeedBackActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fa" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.kugou.android.app.SvFragmentContainerActivity" android:screenOrientation="locked" android:taskAffinity="android.task.kugou.lite" android:theme="@style/er"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.KGForbiddenHelpActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="stateHidden"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.support.dexfail.ui.CrashFeedbackActivity" android:process="com.kugou.lite.crash" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.support.dexfail.ui.JsonShowDialogActivity" android:process="com.kugou.lite.crash" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.chinanet.NewMonthlyChinaNetActivityV2" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:allowTaskReparenting="true" android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:label="@string/df" android:launchMode="singleTask" android:name="com.kugou.android.app.splash.foresplash.ForeSplashActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fc">
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.foresplash"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden" android:label="@string/df" android:launchMode="standard" android:name="com.kugou.android.app.ads.BackupAdActivity" android:screenOrientation="portrait" android:taskAffinity="android.task.kugou" android:theme="@style/f9"/>
+        <activity android:configChanges="keyboardHidden" android:label="@string/df" android:launchMode="standard" android:name="com.kugou.android.app.splash.adcontainer.AdContainerActivity" android:screenOrientation="portrait" android:taskAffinity="android.task.kugou" android:theme="@style/f_"/>
+        <service android:name="com.kugou.framework.player.KGMediaPlaybackService" android:process="com.kugou.android.lite.support">
+            <intent-filter>
+                <action android:name="android.media.browse.MediaBrowserService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.kugou.android.third.api.KGMusicApiService">
+            <intent-filter>
+                <action android:name="com.kugou.android.third.api.KGMusicApiService"/>
+            </intent-filter>
+        </service>
+        <activity android:allowTaskReparenting="true" android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:label="@string/df" android:launchMode="singleTask" android:name="com.kugou.android.app.splash.SplashActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f_">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="application/ogg"/>
+                <data android:mimeType="application/x-ogg"/>
+                <data android:mimeType="application/itunes"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.search_from_xf"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.invoke_for_subapp"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.invoke_for_shiqu_app"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.callup_for_scheme"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.invoke_for_message_push"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.mi_message_push"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.push.open"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="start.weixin" android:scheme="kugouyouth"/>
+                <data android:host="startx5.com" android:scheme="kugouyouth"/>
+                <data android:host="start.fanxing" android:scheme="kugouyouth"/>
+                <data android:host="start.fanxing" android:scheme="kugouyouthURL"/>
+                <data android:host="start.fanxing" android:scheme="kugouyouthurl"/>
+                <data android:host="start.ktv" android:scheme="kugouyouth"/>
+                <data android:host="start.ktv" android:scheme="kugouyouthURL"/>
+                <data android:host="kugou.app" android:scheme="young_kappid"/>
+                <data android:host="m.kugou.com" android:scheme="kugouyouth"/>
+                <data android:host="kugou.com" android:scheme="kugouyouth"/>
+                <data android:host="youth.kugou.com" android:scheme="kugouyouth"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <data android:host="com.kugou.android.lite" android:path="/notify_detail" android:scheme="customscheme"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.fanxing.push.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.fanxing.push.VIEW_VIVO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/u"/>
+        </activity>
+        <activity-alias android:allowTaskReparenting="true" android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:enabled="false" android:icon="@drawable/akm" android:label="@string/df" android:launchMode="singleTask" android:name="com.kugou.android.lite.app.logo_icon_bak" android:screenOrientation="portrait" android:targetActivity="com.kugou.android.app.splash.SplashActivity" android:taskAffinity="@string/c3j" android:theme="@style/f_">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.CREATE_SHORTCUT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="audio/*"/>
+                <data android:mimeType="application/ogg"/>
+                <data android:mimeType="application/x-ogg"/>
+                <data android:mimeType="application/itunes"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.search_from_xf"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.invoke_for_subapp"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.invoke_for_shiqu_app"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.callup_for_scheme"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.invoke_for_message_push"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.mi_message_push"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.push.open"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="start.weixin" android:scheme="kugouyouth"/>
+                <data android:host="startx5.com" android:scheme="kugouyouth"/>
+                <data android:host="start.fanxing" android:scheme="kugouyouth"/>
+                <data android:host="start.fanxing" android:scheme="kugouyouthURL"/>
+                <data android:host="start.fanxing" android:scheme="kugouyouthurl"/>
+                <data android:host="start.ktv" android:scheme="kugouyouth"/>
+                <data android:host="start.ktv" android:scheme="kugouyouthURL"/>
+                <data android:host="kugou.app" android:scheme="young_kappid"/>
+                <data android:host="m.kugou.com" android:scheme="kugouyouth"/>
+                <data android:host="kugou.com" android:scheme="kugouyouth"/>
+                <data android:host="youth.kugou.com" android:scheme="kugouyouth"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <data android:host="com.kugou.android.lite" android:path="/notify_detail" android:scheme="customscheme"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.fanxing.push.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.fanxing.push.VIEW_VIVO"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/u"/>
+        </activity-alias>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTask" android:name="com.kugou.android.app.MediaActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fe" android:windowSoftInputMode="stateHidden|adjustPan">
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.VIEW_MEDIA"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:launchMode="singleTask" android:name="com.kugou.android.app.youngpush.HwPushTransferActivity" android:theme="@style/kx">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.kugou.lite" android:path="/push_detail" android:scheme="kupush"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.kugou.android.lite" android:path="/notify_detail" android:scheme="honorpushscheme"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.kugou.android.lite" android:path="/detail" android:scheme="vpushscheme"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.lite.push.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:launchMode="singleTop" android:name="com.kugou.android.fx.QuickLoginActivity" android:screenOrientation="portrait" android:theme="@style/ky"/>
+        <activity android:launchMode="singleTop" android:name="com.kugou.android.app.flexowebview.authcode.QuickGetAuthActivity" android:screenOrientation="portrait" android:theme="@style/ky"/>
+        <activity android:launchMode="singleTop" android:name="com.kugou.android.share.countersign.CounterSignActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fi"/>
+        <activity android:launchMode="singleTop" android:name="com.kugou.android.share.MakeAlbumVideoActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fi"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="true" android:launchMode="singleTask" android:name="com.kugou.android.lite.wxapi.WXEntryActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <service android:label="dexopt" android:name="com.tencent.smtt.export.external.DexClassLoaderProviderService" android:process=":dexopt"/>
+        <activity android:name="com.kugou.android.lite.wxapi.WXAudioListActivity" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="true" android:launchMode="singleTop" android:name="com.kugou.android.lite.wxapi.WXPayEntryActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.materialselection.materialuibase.KGMaterialPickerActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.materialselection.materialUi2.KGMaterialPickerActivity2" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.materialselection.materialUi3.KGMaterialPickerForMvUploadActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.materialselection.preview.MediaPreviewActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.svedit.KGSvEditActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.svedit.KGSvEditForMvUploadActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.draft.KgSvDraftActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.svedit.backgroundmusic.musicselect.MusicSelectActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.publish.KGSvPublishActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.android.svedit.publish.ChannelVideoPublishActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.publish.cover.CoverEditActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <service android:name="com.kugou.modulesv.filedownloader.services.FileDownloadService$SharedMainProcessService"/>
+        <service android:name="com.kugou.modulesv.filedownloader.services.FileDownloadService$SeparateProcessService" android:process=":filedownloader"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.publish.cover.UploadCoverEditActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.publish.cover.UploadCoverEditActivity2" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.publish.cover.UploadCoverEditForMvUploadActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.svedit.backgroundmusic.segementSelect.MusicSegmentSelectActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.modulesv.svedit.backgroundmusic.cutmusic.SvCutMusicActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.android.app.home.channel.submit.FragmentWrapperActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.mediatransfer.aptransfer.fragment.WifiTransferMainFragment1" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.app.about.DebugActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:exported="false" android:name="com.tme.lib_webcontain_hippy.demo.MainActivity"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:name="com.kugou.android.musiczone.edit.UserSignatureEditActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.monthlyproxy.MonthlyServiceDetailsActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.monthlyproxy.MonthyProxyNoticeActivety" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.app.userfeedback.ReportIllContentActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.lyric.LyricSearchResultActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk" android:windowSoftInputMode="stateHidden"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.useraccount.QuickLoginActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.useraccount.app.VerifyPopupActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/pa"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.userinfo.ModifyPasswordActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:name="com.kugou.common.useraccount.app.ManageAccountActivity" android:screenOrientation="portrait" android:taskAffinity="android.task.kugou" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.kugou.android.ugc.auth.ui.AuthMainActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.kugou.android.ugc.auth.ui.AuthCardNumActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.userinfo.ModifyOrSetBindEmailActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.userinfo.SetPasswordActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.userinfo.SetOrBindPhoneActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.userinfo.UnbindMobileSucceedActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="stateHidden"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.userinfo.RebindMobileConfirmActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="stateHidden"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.userinfo.BindMobileSucceedActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="stateHidden"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.common.useraccount.app.CloudRegisterFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateVisible">
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.CloudRegisterFragment"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.common.useraccount.app.PhoneRegCodeActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateVisible">
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.PhoneRegCodeActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.common.useraccount.app.RegByMobileCodeActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateVisible">
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.RegByMobileCodeActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.common.useraccount.app.BindMobileChangeActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateVisible">
+            <intent-filter>
+                <action android:name="com.kugou.common.useraccount.app.BindMobileChangeActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.common.useraccount.app.RegByMobileCompleteActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.RegByMobileCompleteActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:launchMode="singleTask" android:name="com.kugou.common.useraccount.app.RegByMobileVerdifyActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.RegByMobileVerdifyActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.common.useraccount.app.OldRetrieveByEmailActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="stateVisible">
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.OldRetrieveByEmailActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.common.useraccount.app.RegByUserNameActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j">
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.RegByUserNameActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.userCenter.newest.SelectUserCenterBgPicActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2">
+            <intent-filter>
+                <action android:name="com.kugou.android.userCenter.newest.SelectUserCenterBgPicActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.android.userCenter.newest.PreViewUserCenterBgPicActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2">
+            <intent-filter>
+                <action android:name="com.kugou.android.userCenter.newest.PreViewUserCenterBgPicActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:launchMode="singleTask" android:name="com.kugou.common.useraccount.app.RegUserAgreementFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2">
+            <intent-filter>
+                <action android:name="com.kugou.common.useraccount.app.RegUserAgreementFragment"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTask" android:name="com.kugou.common.useraccount.app.KgUserLoginAndRegActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fj" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTask" android:name="com.kugou.common.useraccount.app.KgUserFirstLoginActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fj" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.framework.useraccount.LogoutDialogActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fb" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.app.setting.YoungModePasswordActivity" android:taskAffinity="@string/c3j" android:theme="@style/fb" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.common.useraccount.app.RetrieveByEmailCompleteActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.common.useraccount.app.RetrieveByMobileVerdifyActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="stateHidden|adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.common.useraccount.app.BindOldEmailCompleteActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.app.msgchat.image.send.allalbum.AlbumMainActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.app.msgchat.image.send.albumpre.AlbumPreviewActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.app.msgchat.picture.PictureActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.app.msgchat.picture.PreViewActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.app.msgchat.picture.FullScreenActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.denpant.PendantDetailSetActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.useraccount.ModifyUserInfoActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.useraccount.ModifyAvatarAndNameActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.useraccount.UserAccountSettingActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.useraccount.OtherUserInfoActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.useraccount.ModifyUserJobActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.musiczone.UserInfoTagsEditActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode" android:name="com.kugou.android.musiczone.edit.UserInfoInterestTagsEditActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.kugou.common.sharev2.tools.KGShareMainActivity" android:taskAffinity="@string/c3j" android:theme="@style/kw" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.ugc.copyright.PreviewImageActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.app.msgchat.image.receive.ReceiveImgsPreviewActivity" android:taskAffinity="@string/c3j" android:theme="@style/kx" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.app.player.domain.SendPhotoErrorDialog" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fb" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.kugou.android.app.player.domain.SendLyricErrorDialog" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.common.imagecrop.CropImage" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.common.imagecrop.CropImage2" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.scan.activity.ScanTypeFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.kugou.android.setting.activity.MoreFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.setting.activity.SettingMsgFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.userCenter.BlackListActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.musiccircle.fragment.MZTaSettingActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.scan.activity.ScanFragment" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.scan.activity.ScanSpecialResultFragment" android:process="com.kugou.android.lite" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="@string/c3j"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:name="com.kugou.android.scan.activity.ScanSelectFoldersFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:name="com.kugou.android.scan.activity.ScanFilterFolderFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.scan.activity.ScanSettingFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.app.home.channel.ChannelFirstSubscribeActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.app.home.channel.ChannelFirstSubscribePadActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:name="com.kugou.android.app.home.channel.UserGuideLabelActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.resumeplaylist.ui.ResumeMainAcitivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.resumeplaylist.ui.ResumePlaylistAcitivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.resumeplaylist.ui.ResumeMusiclistAcitivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.resumeplaylist.ui.DownloadHistoryAcitivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.resumeplaylist.ui.BackupAndRecoveryAcitivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.kugou.android.app.setting.ParentalPatternSettingActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.kugou.android.app.setting.ParentalPatternStateActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.android.useraccount.ForgotPasswordActivict" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk">
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.ForgotPasswordActivict"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.ForgotPasswordActivict"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.download.dialog.MusicSelectActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/p5"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.app.dialog.confirmdialog.OfflineActivityDialog" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/oa"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden" android:name="com.kugou.android.app.dialog.confirmdialog.UpdateAppDialog" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fb"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.common.skinpro.SkinDemoActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTask" android:name="com.kugou.android.skin.SkinBackgroundActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2">
+            <intent-filter>
+                <action android:name="com.kugou.android.skin_change"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.android.app.eq.fragment.tools.ViperHearGuardActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.android.app.eq.fragment.tools.ViperHearCalActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:name="com.kugou.android.app.eq.fragment.tools.ViperEchoActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="com.kugou.android.app.lockscreen.LockScreenActivity" android:process="com.kugou.android.lite" android:screenOrientation="portrait" android:taskAffinity="@string/bad" android:theme="@style/kh"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.kugou.android.app.dialog.confirmdialog.DialogChangeDownloadDir" android:theme="@style/h8"/>
+        <activity android:excludeFromRecents="true" android:launchMode="singleInstance" android:name="com.kugou.android.app.lockscreen.EmptyLockScreenActivity" android:process="com.kugou.android.lite" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/ki"/>
+        <activity android:excludeFromRecents="true" android:name="com.kugou.android.app.sleepcountdown.DialogSleepModeConfirmActivity" android:screenOrientation="sensor" android:taskAffinity="@string/c3j" android:theme="@style/fb"/>
+        <activity android:name="com.tencent.connect.common.AssistActivity" android:screenOrientation="behind" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="true" android:label="@string/df" android:launchMode="singleTask" android:name="com.tencent.tauth.AuthActivity" android:noHistory="true" android:theme="@style/fh">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="tencent101706348"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="tencent205141"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.mediatransfer.pctransfer.activity.QRCodeCaptureActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.app.MarketFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.mediatransfer.pctransfer.activity.WirelessHelpActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.mediatransfer.pctransfer.activity.TransferSongActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.kugou.android.app.about.AboutFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.setting.activity.AllHeadSetSettingFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.about.ContractUsFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.about.AbsCopyrightFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.setting.activity.QualitySettingFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.setting.activity.DefineMineFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.setting.activity.ClearCachedFileActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.msgcenter.MessagePerChangingActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.setting.bootsound.activity.BootSoundsSettingActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.setting.bootsound.activity.BootSoundsSaveActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.ScanAndWifiFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.player.domain.avatarpreview.FullAvatarPreviewActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="stateHidden|adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.player.domain.avatarpreview.SaveAvatarPreviewActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="stateHidden|adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.userCenter.photo.photogallery.PhotoGalleryActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.netmusic.discovery.flow.zone.ui.ImgPreviewActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.netmusic.bills.special.superior.ui.SpecialCoverActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.netmusic.discovery.video.EditVideoCoverActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.netmusic.discovery.video.EditTagFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.netmusic.discovery.flow.zone.ui.PreviewActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.userfeedback.FeedBackFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="stateHidden|adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.userfeedback.FeedBackReportFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.userfeedback.history.FeedbackListFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.app.userfeedback.history.FeedbackDetailFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.app.msgchat.ReportDetailActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.monthlyproxy.MonthlyWebMainActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.monthlyproxy.MonthlyProxyMainActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.monthlyproxy.MonthlyProxyOpenCloseActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.monthlyproxy.MonthlyProxyUnsubReasonActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.chinanet.MonthlyChinaNetActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.kugou.android.setting.activity.PrivacySettingActivity" android:screenOrientation="portrait" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.kugou.android.setting.activity.ForNoPrivacySettingActivity" android:screenOrientation="portrait" android:theme="@style/i2">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.kugou.lite.action.LAUNCH_FOR_NO_PRIVACY_SETTING"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.chinanet.NewMonthlyChinaNetActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.setting.activity.CustomDownloadedPathFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.setting.activity.ShowDownloadedPathFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.app.sleepcountdown.MusicAlarmFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode" android:launchMode="singleTask" android:name="com.kugou.android.useraccount.VIPInfoFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.kugou.android.lite.action_start_vip_info_activity"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="standard" android:name="com.kugou.android.useraccount.vippage.VIPInfoChildActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="standard" android:name="com.kugou.android.app.flexowebview.uploadvideo.WebViewSelectVideoActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.framework.musicfees.ui.GetCouponFlexActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/ev"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.kugou.framework.musicfees.ui.feeintercept.FeeInterceptWebActivity" android:screenOrientation="locked" android:theme="@style/f8">
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.feeintercept.buy.action"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.app.flexowebview.uploadvideo.ContributeWebActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f8"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.framework.musicfees.ui.MusicBuyWebActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.share.dynamic.DynamicShareFullActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.share.dynamic.DynamicShareActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.useraccount.VIPUpgradeFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.kugou.android.lite.action_start_vip_upgrade_activity"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.app.flexowebview.KGFelxoWebActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.app.flexowebview.uploadvideo.ContributeUploadActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.framework.musicfees.ui.VipInfoIntroActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.framework.musicfees.ui.UserRechargeMonthsSelecteFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.framework.musicfees.ui.UserPayMathodFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.framework.musicfees.ui.walletrecharge.WalletRechargeActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.framework.musicfees.ui.walletrecharge.WalletInfoActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.framework.musicfees.ui.WalletRechargeSimpleActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.kugou.android.lite.action_start_wallet_recharge_simple_activity"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.app.player.runmode.runresult.RunShareActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden|orientation" android:launchMode="singleTask" android:name="com.kugou.android.app.player.runmode.map.MapViewActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="keyboardHidden" android:launchMode="singleTask" android:name="com.kugou.android.app.startguide.GuideActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fd"/>
+        <activity android:configChanges="keyboardHidden" android:launchMode="singleTask" android:name="com.kugou.android.skin.SkinUpdateActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.fanxing.slide.FragmentSwipeBackActivity" android:screenOrientation="portrait" android:taskAffinity="android.task.kugou" android:theme="@style/er"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:name="com.kugou.android.basic.BasicMainActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f_">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.kugou.lite.action.LAUNCH_BASIC_MODE"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.kugou.android.basic.BasicSearchActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f_"/>
+        <receiver android:exported="true" android:name="com.kugou.android.mediatransfer.pctransfer.receiver.UsbConnectReceiver" android:process="com.kugou.android.lite.support">
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.mediatransfer.pctransfer_fileadd"/>
+                <action android:name="com.kugou.android.lite.mediatransfer.pctransfer_filerm"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.kugou.common.app.monitor.ReConnectReceiver" android:permission="com.kugou.android.lite.permission.ACCESS_KUGOU_SERVICE" android:process="com.kugou.android.lite">
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.monitor.reconnect"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.kugou.framework.service.ipc.peripheral.connect.SupportReceiver" android:process="com.kugou.android.lite.support">
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.action.launch_support_receiver"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.kugou.android.lite.kugouCommonPreferences.widgetProvider" android:exported="false" android:name="com.kugou.android.appwidget.AppWidgetSharedPreferencesProvider" android:process=":widgetProvider"/>
+        <receiver android:exported="false" android:label="@string/dn" android:name="com.kugou.android.appwidget.KugouAppWidgetProvider5" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/d"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="@string/dn" android:name="com.kugou.android.appwidget.KugouAppWidgetProvider1" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/a"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="@string/dn" android:name="com.kugou.android.appwidget.KugouAppWidgetProvider2" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/b"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="@string/dn" android:name="com.kugou.android.appwidget.KugouAppWidgetProvider4" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/c"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="正在播放" android:name="com.kugou.android.appwidget.honorwidget.HonorNowPlayingWidget" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.honor.provider" android:resource="@xml/l"/>
+            <meta-data android:name="com.hihonor.widget.type" android:value="keyguard_panel"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="红心radio" android:name="com.kugou.android.appwidget.honorwidget.HonorRadioIconWidget" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.honor.provider" android:resource="@xml/m"/>
+            <meta-data android:name="com.hihonor.widget.type" android:value="keyguard_panel"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="红心radio" android:name="com.kugou.android.appwidget.honorwidget.HonorRadioTextWidget" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.honor.provider" android:resource="@xml/n"/>
+            <meta-data android:name="com.hihonor.widget.type" android:value="keyguard_panel"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="听歌识曲" android:name="com.kugou.android.appwidget.honorwidget.HonorMusicHunterWidget" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.honor.provider" android:resource="@xml/k"/>
+            <meta-data android:name="com.hihonor.widget.type" android:value="keyguard_panel"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="我的收藏" android:name="com.kugou.android.appwidget.honorwidget.HonorFavoritesWidget" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.honor.provider" android:resource="@xml/j"/>
+            <meta-data android:name="com.hihonor.widget.type" android:value="keyguard_panel"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:label="搜索歌曲" android:name="com.kugou.android.appwidget.honorwidget.HonorSearchWidget" android:process=":widgetProvider">
+            <meta-data android:name="android.appwidget.honor.provider" android:resource="@xml/o"/>
+            <meta-data android:name="com.hihonor.widget.type" android:value="keyguard_panel"/>
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="true" android:name="com.kugou.framework.service.MediaButtonIntentReceiver" android:process="com.kugou.android.lite.support">
+            <intent-filter android:priority="2147483647">
+                <action android:name="android.intent.action.MEDIA_BUTTON"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.kugou.common.wxapi.AppRegister" android:permission="com.tencent.mm.plugin.permission.SEND" android:process="com.kugou.android.lite.support">
+            <intent-filter>
+                <action android:name="com.tencent.mm.plugin.openapi.Intent.ACTION_REFRESH_WXAPP"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="com.kugou.framework.service.AppExitReceiver" android:process="com.kugou.android.lite.support">
+            <intent-filter>
+                <action android:name="com.kugou.android.lite.exit_app_with_outside_event"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="com.kugou.framework.service.ipc.peripheral.connect.ForeService" android:process="com.kugou.android.lite"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="com.kugou.framework.service.ipc.peripheral.connect.SupportService" android:process="com.kugou.android.lite.support"/>
+        <service android:exported="false" android:name="com.kugou.framework.service.KugouBackgroundService" android:permission="com.kugou.android.lite.permission.ACCESS_KUGOU_SERVICE" android:process="com.kugou.android.lite.support"/>
+        <service android:exported="false" android:foregroundServiceType="microphone" android:name="com.kugou.android.app.deskwidget.FloatForegroundService" android:process="com.kugou.android.lite.support"/>
+        <service android:exported="false" android:name="com.kugou.common.service.KGMessageService" android:process="com.kugou.android.lite.message"/>
+        <service android:exported="false" android:name="com.kugou.common.service.GrayInnerService" android:process="com.kugou.android.lite.message"/>
+        <service android:exported="false" android:name="com.kugou.framework.service.CommandIntentAcceptor" android:permission="com.kugou.android.permission.ACCESS_KUGOU_SERVICE" android:process="com.kugou.android.lite.support"/>
+        <meta-data android:name="91SMARTUPDATE_CHANNEL" android:value="123"/>
+        <service android:name="com.kugou.common.service.KGCommonService" android:process="com.kugou.android.lite"/>
+        <service android:name="com.kugou.common.service.CommonService" android:process="com.kugou.android.lite.support"/>
+        <service android:name="com.kugou.crash.CrashService" android:process="com.kugou.lite.crash"/>
+        <provider android:authorities="CrashProvider.lite" android:name="com.kugou.crash.CrashProvider" android:process="com.kugou.lite.crash"/>
+        <provider android:authorities="kugouCommonPreferences.lite" android:name="com.kugou.common.preferences.provider.CommonSharedPreferencesProvider" android:process="com.kugou.android.lite"/>
+        <provider android:authorities="com.kugou.lite.provider" android:exported="false" android:name="com.kugou.common.database.CommonProvider" android:process="com.kugou.android.lite"/>
+        <provider android:authorities="kugouMessage.lite" android:name="com.kugou.common.database.MessageProvider" android:process="com.kugou.android.lite.support"/>
+        <provider android:authorities="com.kugou.lite.ipc.ForeProvider" android:name="com.kugou.framework.service.ipc.peripheral.connect.ForeProvider" android:process="com.kugou.android.lite"/>
+        <provider android:authorities="com.kugou.lite.ipc.SupportProvider" android:name="com.kugou.framework.service.ipc.peripheral.connect.SupportProvider" android:process="com.kugou.android.lite.support"/>
+        <provider android:authorities="com.kugou.android.lite.TTFileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.bytedance.sdk.openadsdk.TTFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/g"/>
+        </provider>
+        <service android:enabled="true" android:exported="false" android:name="com.kugou.common.module.fm.poll.PollService" android:process="com.kugou.android.lite.support">
+            <intent-filter>
+                <action android:name="com.kugou.common.module.fm.poll.PollingService"/>
+            </intent-filter>
+        </service>
+        <activity android:alwaysRetainTaskState="true" android:exported="true" android:launchMode="singleTask" android:name="com.kugou.android.app.splash.FxCoreLiveActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f_">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.fanxing.base.FxVerifyPopupActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/es"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.fanxing.FXNotifyJumpActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/eo"/>
+        <meta-data android:name="FX_UMS_PRODUCT_ID" android:value="5"/>
+        <meta-data android:name="FX_UMS_PRODUCT_KEY" android:value="92e3ff03f30c37358cba0d648262985c"/>
+        <meta-data android:name="FX_UMS_CHANNEL" android:value="0"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.scan.activity.LocalLogicDeleteActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.scan.activity.BoswerLocalMusicInDirActivity" android:screenOrientation="portrait" android:stateNotNeeded="true" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.userCenter.photo.upload.UploadPhotoActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.userCenter.avatar.ChangeAvatarActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <service android:exported="false" android:name="com.kugou.ktv.framework.service.KtvService" android:process="com.kugou.android.lite.support"/>
+        <service android:name="com.kugou.android.zego.ZegoKtvService" android:process="com.kugou.android.lite.zego"/>
+        <meta-data android:name="KTV_UMS_PRODUCT_ID" android:value="10"/>
+        <meta-data android:name="KTV_UMS_PRODUCT_KEY" android:value="438d5cf3c6ab4652bfe3c7cfd170036f"/>
+        <meta-data android:name="KTV_UMS_CHANNEL" android:value="0"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="true" android:launchMode="singleTask" android:name="com.kugou.android.app.splash.GCShortcutEntryActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f_">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="true" android:launchMode="singleTask" android:name="com.kugou.android.app.splash.MHShortcutEntryActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f_">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="true" android:launchMode="singleTask" android:name="com.kugou.android.app.splash.H5AreaShortcutEntryActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f_">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleTask" android:name="com.kugou.android.app.splash.shortcut.ShortcutEntryActivity" android:screenOrientation="portrait" android:taskAffinity="android.task.kugou.shortcut" android:theme="@style/f_">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="true" android:launchMode="singleTask" android:name="com.kugou.android.app.splash.MiniAppEntryActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f_">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:exported="true" android:launchMode="singleTask" android:name="com.kugou.android.app.splash.PersonFMShortcutEntryActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f_">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:launchMode="singleTop" android:name="com.kugou.android.app.flexowebview.KGFlexoWebActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:launchMode="singleTop" android:name="com.kugou.android.app.flexowebview.KGTransFlexoWebActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/f8"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:name="com.kugou.android.app.flexowebview.KGFlexoWebNoLaunchModeActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:name="com.kugou.android.app.flexowebview.video.VideoRecorderActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:name="com.kugou.android.app.flexowebview.KGFlexoWebForAccountActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:name="com.kugou.android.app.flexowebview.KGFlexoWebNoSwipeActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <service android:name="com.kugou.framework.service.SSOService" android:process=":share">
+            <intent-filter>
+                <action android:name="com.kugou.framework.service.SSOService"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="locale|orientation|screenSize|layoutDirection|fontScale" android:excludeFromRecents="true" android:exported="false" android:hardwareAccelerated="true" android:name="com.huawei.android.hms.agent.common.HMSAgentActivity" android:theme="@android:style/Theme.Translucent">
+            <meta-data android:name="hwc-theme" android:value="androidhwext:style/Theme.Emui.Translucent"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:name="com.kugou.common.permission.PermissionActivity" android:theme="@style/gr" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <provider android:authorities="com.kugou.android.lite.file.path.share" android:exported="false" android:grantUriPermissions="true" android:name="com.kugou.common.permission.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/r"/>
+        </provider>
+        <service android:exported="true" android:name="com.vivo.push.sdk.service.CommandClientService" android:permission="com.push.permission.UPSTAGESERVICE"/>
+        <activity android:exported="false" android:name="com.vivo.push.sdk.LinkProxyClientActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:name="com.kugou.android.zego.ZegoService" android:process="com.kugou.android.lite.zego"/>
+        <service android:name="com.kugou.android.x5.LoginInfoService"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:launchMode="singleTask" android:name="com.kugou.modulex5.flexowebview.KGFlexoWebActivity" android:process="com.kugou.android.lite.game" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:label="@string/df" android:launchMode="singleTask" android:name="com.kugou.android.app.x5.X5SplashActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <service android:name="com.kugou.android.app.voicehelper.debug.service.FloatWindowService"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.splash.AdShellActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.ads.feev4.activity.FeeV4VideoActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.gallery.albums.KGImagePickerAlbumActivity" android:screenOrientation="portrait" android:taskAffinity="android.task.kugou" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation" android:name="com.kugou.android.gallery.preview.KGImagePickerPreviewActivity" android:screenOrientation="portrait" android:taskAffinity="android.task.kugou" android:theme="@style/i2"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:name="com.kugou.ringtone.activity.KGTingDiyActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="locale|keyboardHidden|navigation|orientation|uiMode|screenSize|fontScale" android:launchMode="singleTop" android:name="com.kugou.ringtone.activity.KGMusicMakeActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.kugou.android.setting.activity.SettingSubActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <provider android:authorities="com.kugou.android.lite.datacollect.provider" android:name="com.kugou.datacollect.base.cache.CommonProvider"/>
+        <service android:exported="false" android:name="com.kugou.android.app.youngpush.hw.YoungHwPushReceiver">
+            <intent-filter>
+                <action android:name="com.huawei.push.action.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.kugou.common.push.oppo.OPPushService" android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE">
+            <intent-filter>
+                <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.kugou.common.push.oppo.OPAppPushService" android:permission="com.heytap.mcs.permission.SEND_MCS_MESSAGE">
+            <intent-filter>
+                <action android:name="com.heytap.mcs.action.RECEIVE_MCS_MESSAGE"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.kugou.android.app.home.tide.TideSupportService"/>
+        <service android:exported="false" android:name="com.kugou.common.push.honor.HonorMsgService">
+            <intent-filter>
+                <action android:name="com.hihonor.push.action.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.hihonor.push.app_id" android:value="220850329"/>
+        <service android:enabled="true" android:exported="true" android:name="com.xiaomi.mipush.sdk.PushMessageHandler" android:permission="com.xiaomi.xmsf.permission.MIPUSH_RECEIVE"/>
+        <service android:enabled="true" android:name="com.xiaomi.mipush.sdk.MessageHandleService"/>
+        <receiver android:exported="false" android:name="com.xiaomi.push.service.receivers.PingReceiver" android:process=":pushservice">
+            <intent-filter>
+                <action android:name="com.xiaomi.push.PING_TIMER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.kugou.android.app.youngpush.xiaomi.MiPushReceiver">
+            <intent-filter>
+                <action android:name="com.xiaomi.mipush.RECEIVE_MESSAGE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.xiaomi.mipush.MESSAGE_ARRIVED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.xiaomi.mipush.ERROR"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.kugou.android.app.youngpush.vivo.YoungVivoPushReceiver">
+            <intent-filter>
+                <action android:name="com.vivo.pushclient.action.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.vivo.push.api_key" android:value="3c128f0ca362aeb844308469f6b69d50"/>
+        <meta-data android:name="com.vivo.push.app_id" android:value="102856498"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:name="com.kugou.android.ads.GDTRewardvideoPortraitADActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:multiprocess="true" android:name="com.qq.e.tg.RewardvideoLandscapeADActivity" android:screenOrientation="landscape" android:theme="@android:style/Theme"/>
+        <service android:exported="false" android:multiprocess="true" android:name="com.qq.e.comm.DownloadService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:name="com.qq.e.tg.ADActivity"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:multiprocess="true" android:name="com.qq.e.tg.PortraitADActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:multiprocess="true" android:name="com.qq.e.tg.LandscapeADActivity" android:screenOrientation="landscape"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:name="com.tencentmusic.ad.tmead.core.activity.TMECoreActivity" android:screenOrientation="unspecified" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.kugou.android.setting.activity.privacy.PrivacyCenterFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:name="com.kugou.fanxing.modul.mystarbeans.ui.SetExchangePwdActivity" android:screenOrientation="portrait" android:theme="@style/p5"/>
+        <activity android:name="com.kugou.fanxing.modul.mystarbeans.ui.StarbeansExchangeActivity" android:screenOrientation="portrait" android:theme="@style/p5" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.kugou.android.app.player.land.LandPlayerActivity" android:screenOrientation="locked" android:taskAffinity="@string/c3j"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.kugou.android.app.player.land.LightPlayerEditActivity" android:screenOrientation="locked" android:taskAffinity="@string/c3j"/>
+        <activity android:alwaysRetainTaskState="true" android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.kugou.android.app.player.land.light.LightChangeModeActivity" android:screenOrientation="locked" android:taskAffinity="@string/c3j"/>
+        <activity android:configChanges="keyboardHidden" android:launchMode="singleTask" android:name="com.kugou.networktest.NetworkTestActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.fanxing.allinone.picture.CropImageActivity" android:screenOrientation="portrait" android:taskAffinity="android.task.kugou"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:name="com.kugou.kuikly.android.KGKuiklyRenderActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <activity android:name="com.kugou.common.preferences.test.TestPreferencesActivity" android:theme="@style/fk"/>
+        <activity android:name="com.kugou.common.preferences.test.TestPreferencesActivity1" android:process="com.kugou.android.lite.support" android:theme="@style/fk"/>
+        <activity android:name="com.kugou.common.database.test.TestDatabaseActivity" android:theme="@style/fk"/>
+        <activity android:name="com.kugou.common.callback.test.BackActivity" android:process="com.kugou.android.lite.support" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.userinfo.msglogin.MsgLoginSetPasswordActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.useraccount.LoginSecondVerifyActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.useraccount.app.LoginVerifySucceedActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.kugou.common.camera.PhotographActivity" android:taskAffinity="@string/c3j" android:theme="@style/fk"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.android.useraccount.CloudRegisterFragment" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/fk" android:windowSoftInputMode="stateVisible">
+            <intent-filter>
+                <action android:name="com.kugou.android.useraccount.CloudRegisterFragment"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="standard" android:name="com.kugou.common.useraccount.SsaDialogActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i0" android:windowSoftInputMode="stateAlwaysHidden|adjustNothing"/>
+        <activity android:alwaysRetainTaskState="true" android:exported="false" android:launchMode="standard" android:name="com.kugou.common.useraccount.SsaFuncDialogActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i0" android:windowSoftInputMode="stateAlwaysHidden|adjustNothing"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:name="com.kugou.common.useraccount.BindWeChatActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTop" android:name="com.kugou.fanxing.diversion.FxDiversionDialogActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/ds" android:windowSoftInputMode="stateAlwaysHidden|adjustNothing"/>
+        <activity android:alwaysRetainTaskState="true" android:name="com.kugou.common.useraccount.entity.BindLocalAccountActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2" android:windowSoftInputMode="adjustPan"/>
+        <service android:exported="false" android:name="com.kugou.common.service.CommonExitAppSerivce" android:permission="com.kugou.android.lite.permission.ACCESS_KUGOU_SERVICE"/>
+        <activity android:name="com.kugou.common.privacy.PrivacyDetailActivity" android:theme="@style/h_"/>
+        <activity android:name="com.kugou.common.privacy.PrivacyDetailTextActivity" android:taskAffinity="@string/c3j" android:theme="@style/h_"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:name="com.kugou.android.setting.activity.MyPageSettingActivity" android:screenOrientation="portrait" android:theme="@style/i2"/>
+        <activity android:alwaysRetainTaskState="true" android:launchMode="singleTask" android:name="com.kugou.android.share.player.PlayerContributionShareActivity" android:screenOrientation="portrait" android:taskAffinity="@string/c3j" android:theme="@style/i2"/>
+        <service android:name="com.heytap.mcssdk.PushService" android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE">
+            <intent-filter>
+                <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.heytap.mcssdk.AppPushService" android:permission="com.heytap.mcs.permission.SEND_MCS_MESSAGE">
+            <intent-filter>
+                <action android:name="com.heytap.mcs.action.RECEIVE_MCS_MESSAGE"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.kugou.android.lite.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/h"/>
+        </provider>
+        <meta-data android:name="MIPUSH_SDK_VERSION_CODE" android:value="60001"/>
+        <meta-data android:name="MIPUSH_SDK_VERSION_NAME" android:value="6_0_1-C"/>
+        <service android:enabled="true" android:name="com.xiaomi.push.service.XMPushService" android:process=":pushservice"/>
+        <service android:enabled="true" android:exported="false" android:name="com.xiaomi.push.service.XMJobService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":pushservice"/>
+        <activity android:enabled="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.xiaomi.mipush.sdk.NotificationClickedActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <meta-data android:name="supportStyle" android:value="scene|voip"/>
+        </activity>
+        <meta-data android:name="com.hihonor.push.sdk_version" android:value="7.0.61.303"/>
+        <meta-data android:name="availableLoaded" android:value="yes"/>
+        <provider android:authorities="com.kugou.android.lite.hms.update.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.huawei.hms.update.provider.UpdateProvider"/>
+        <activity android:configChanges="locale|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|layoutDirection|fontScale" android:excludeFromRecents="true" android:exported="false" android:hardwareAccelerated="true" android:name="com.huawei.hms.activity.BridgeActivity" android:screenOrientation="behind" android:theme="@style/dt">
+            <meta-data android:name="hwc-theme" android:value="androidhwext:style/Theme.Emui.Translucent"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.huawei.hms.activity.EnableServiceActivity"/>
+        <receiver android:directBootAware="true" android:name="com.huawei.hms.support.api.push.PushMsgReceiver" android:permission="com.kugou.android.lite.permission.PROCESS_PUSH_MSG">
+            <intent-filter>
+                <action android:name="com.huawei.intent.action.PUSH_DELAY_NOTIFY"/>
+                <action android:name="com.huawei.intent.action.PUSH"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="true" android:name="com.huawei.hms.support.api.push.PushReceiver" android:permission="com.kugou.android.lite.permission.PROCESS_PUSH_MSG">
+            <intent-filter>
+                <action android:name="com.huawei.android.push.intent.REGISTRATION"/>
+                <action android:name="com.huawei.android.push.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:enabled="true" android:exported="true" android:name="com.huawei.hms.support.api.push.service.HmsMsgService" android:process=":pushservice">
+            <intent-filter>
+                <action android:name="com.huawei.push.msg.NOTIFY_MSG"/>
+                <action android:name="com.huawei.push.msg.PASSBY_MSG"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.kugou.android.lite.huawei.push.provider" android:exported="true" android:name="com.huawei.hms.support.api.push.PushProvider" android:permission="com.kugou.android.lite.permission.PUSH_PROVIDER" android:readPermission="com.kugou.android.lite.permission.PUSH_PROVIDER" android:writePermission="com.kugou.android.lite.permission.PUSH_WRITE_PROVIDER"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:push" android:value="push:5.3.0.303"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:push:push" android:value="1"/>
+        <provider android:authorities="com.kugou.android.lite.AGCInitializeProvider" android:exported="false" android:name="com.huawei.agconnect.core.provider.AGConnectInitializeProvider"/>
+        <service android:exported="false" android:name="com.huawei.agconnect.core.ServiceDiscovery"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:base" android:value="base:5.3.0.304"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:base:hmscore" android:value="1"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.huawei.updatesdk.service.otaupdate.AppUpdateActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <meta-data android:name="hwc-theme" android:value="androidhwext:style/Theme.Emui.Translucent.NoTitleBar"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.huawei.updatesdk.support.pm.PackageInstallerActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <meta-data android:name="hwc-theme" android:value="androidhwext:style/Theme.Emui.Translucent"/>
+        </activity>
+        <provider android:authorities="com.kugou.android.lite.updateSdk.fileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.huawei.updatesdk.fileprovider.UpdateSdkFileProvider"/>
+        <provider android:authorities="com.kugou.android.lite.aaidinitprovider" android:exported="false" android:initOrder="500" android:name="com.huawei.hms.aaid.InitProvider"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:opendevice" android:value="opendevice:5.1.1.306"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:opendevice:push" android:value="1"/>
+        <provider android:authorities="com.kugou.android.lite.hms.device.validate.spoofprovider" android:exported="false" android:grantUriPermissions="false" android:name="com.huawei.hms.device.provider.CheckHmsProvider"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5PayActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5AuthActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleInstance" android:name="com.alipay.sdk.app.PayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTask" android:name="com.alipay.sdk.app.AlipayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5OpenAuthActivity" android:screenOrientation="behind" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.APayEntranceActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="true" android:exported="false" android:name="com.kugou.modulesv.svedit.backgroundmusic.download.filemanager.DownloadService"/>
+        <meta-data android:name="sdk_version_vivo" android:value="484"/>
+        <meta-data android:name="local_iv" android:value="MzMsMzQsMzUsMzYsMzcsMzgsMzksNDAsNDEsMzIsMzgsMzcsMzYsMzUsMzQsMzMsI0AzNCwzMiwzMywzNywzMywzNCwzMiwzMywzMywzMywzNCw0MSwzNSwzNSwzMiwzMiwjQDMzLDM0LDM1LDM2LDM3LDM4LDM5LDQwLDQxLDMyLDM4LDM3LDMzLDM1LDM0LDMzLCNAMzQsMzIsMzMsMzcsMzMsMzQsMzIsMzMsMzMsMzMsMzQsNDEsMzUsMzIsMzIsMzI"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:launchMode="singleTop" android:name="com.qq.e.tg.ADActivitySingleTop"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:name="com.qq.e.tg.WebAdActivity" android:process=":tangramweb"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:multiprocess="true" android:name="com.qq.e.tg.RewardvideoPortraitADActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|density" android:multiprocess="true" android:name="com.qq.e.tg.TransPortraitADActivity" android:theme="@android:style/Theme.Translucent"/>
+        <provider android:authorities="com.tencentmusic.ad.com.kugou.android.lite.TMEAdsContentProvider" android:exported="false" android:name="com.tencentmusic.ad.TMEAdsContentProvider"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.byazt.cl.Collector"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.ss.android.downloadlib.activity.TTDelegateActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.byazt.okf.JumpKllkActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:exported="false" android:name="com.byazt.mi.DownloadReceiver"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.ss.android.socialbase.appdownloader.view.DownloadHandleNotificationActivity"/>
+        <service android:exported="false" android:name="com.byazt.mdu.DownloadHandlerService" android:stopWithTask="true"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.ss.android.socialbase.appdownloader.view.DownloadTaskDeleteActivity" android:theme="@android:style/Theme.Dialog"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.byazt.sv.JumpUnknownSourceActivity" android:theme="@android:style/Theme.Dialog"/>
+        <service android:enabled="true" android:exported="false" android:name="com.byazt.mdu.RetryJobSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE" android:stopWithTask="true"/>
+        <service android:exported="false" android:name="com.byazt.lxs.DownloadNotificationService" android:stopWithTask="true"/>
+        <service android:exported="false" android:name="com.byazt.lj.CSJDownloadService" android:stopWithTask="true"/>
+        <service android:exported="false" android:name="com.byazt.ts.DownloadHandleService" android:stopWithTask="true"/>
+        <service android:exported="false" android:name="com.byazt.lj.SqlDownloadCacheService" android:stopWithTask="true"/>
+        <service android:exported="false" android:name="com.byazt.lj.CSJIndependentProcessDownloadService" android:process=":downloader" android:stopWithTask="true">
+            <intent-filter>
+                <action android:name="com.ss.android.socialbase.downloader.remote"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.activity.base.TTNativePageActivity" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.activity.base.TTWebPageActivity" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.activity.base.TTSevenScreenWebPageActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.activity.base.TTVideoWebPageActivity" android:windowSoftInputMode="stateHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.activity.base.TTVideoScrollWebPageActivity" android:windowSoftInputMode="stateHidden"/>
+        <activity android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.activity.base.TTDelegateActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.component.reward.activity.TTRewardVideoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.component.reward.activity.TTRewardVideoLandscapeActivity" android:screenOrientation="landscape"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.core.component.reward.activity.TTFullScreenVideoLandscapeActivity" android:screenOrientation="landscape"/>
+        <service android:exported="false" android:name="com.byazt.gt.BinderPoolService"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.byazt.dv.Stub_Standard_Activity" android:theme="@android:style/Theme.NoTitleBar" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|uiMode|screenSize" android:exported="false" android:launchMode="standard" android:name="com.byazt.dv.Stub_Standard_Portrait_Activity" android:screenOrientation="portrait" android:theme="@android:style/Theme.NoTitleBar" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.byazt.dv.Stub_Standard_Activity_T" android:theme="@android:style/Theme.Translucent" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|uiMode|screenSize" android:exported="false" android:launchMode="standard" android:name="com.byazt.dv.Stub_Standard_Landscape_Activity" android:screenOrientation="landscape" android:theme="@android:style/Theme.NoTitleBar" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:name="com.byazt.dv.Stub_Activity" android:theme="@android:style/Theme.NoTitleBar" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byazt.dv.Stub_SingleTask_Activity_T" android:theme="@android:style/Theme.Translucent" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byazt.dv.Stub_SingleTask_Activity" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <provider android:authorities="com.kugou.android.lite.pangle.servermanager.downloader.com.bytedance.sdk.openadsdk.adhost" android:exported="false" android:name="com.byazt.bz.DownloaderServerManager" android:process=":downloader"/>
+        <provider android:authorities="com.kugou.android.lite.pangle.servermanager.main" android:exported="false" android:name="com.byazt.bz.MainServerManager"/>
+        <provider android:authorities="com.kugou.android.lite.TTMultiProvider" android:exported="false" android:name="com.byazt.byx.TTMultiProvider"/>
+        <service android:exported="false" android:name="com.byazt.me.ApiDownloadHandlerService" android:stopWithTask="true"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.byazt.me.ApiDownloadHandleNotificationActivity"/>
+        <provider android:authorities="com.kugou.android.lite.pangle.servermanager.main" android:exported="false" android:name="com.byazt.ewn.MainServerManager"/>
+        <provider android:authorities="com.kugou.android.lite.pangle.provider.proxy.main" android:exported="false" android:name="com.byazt.bdh.MainProcessProviderProxy"/>
+        <provider android:authorities="com.kugou.android.lite.pangle.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.byazt.ae.FileProvider"/>
+        <activity android:exported="true" android:name="com.bytedance.android.openliveplugin.stub.activity.DouyinAuthorizeActivityProxy"/>
+        <activity android:exported="true" android:name="com.bytedance.android.openliveplugin.stub.activity.DouyinAuthorizeActivityLiveProcessProxy" android:process=":bytelive"/>
+        <provider android:authorities="com.kugou.android.lite.bytedance.android.openliveplugin.process.server.LiveServerManager" android:exported="false" android:name="com.bytedance.android.openliveplugin.process.server.LiveServerManager" android:process=":bytelive"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|colorMode" android:exported="false" android:name="com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait" android:screenOrientation="portrait" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|colorMode" android:exported="false" android:name="com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait2" android:screenOrientation="portrait" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|colorMode" android:exported="false" android:name="com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait3" android:screenOrientation="portrait" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|colorMode" android:exported="false" android:name="com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait4" android:screenOrientation="portrait" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|colorMode" android:exported="false" android:name="com.bytedance.android.openliveplugin.stub.activity.StubActivity$Activity_Portrait5" android:screenOrientation="portrait" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byted.live.lite.Activity_bytelive_singleTask4" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_bytelive_singleTop3" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_bytelive_singleTop2" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_bytelive_singleTop5" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_bytelive_singleTop4" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.byted.live.lite.Activity_bytelive_standard" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_bytelive_singleTop1" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byted.live.lite.Activity_bytelive_singleTask1" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_bytelive_singleTop6" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byted.live.lite.Activity_bytelive_singleTask2" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byted.live.lite.Activity_bytelive_singleTask3" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byted.live.lite.Activity_main_singleTask1" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byted.live.lite.Activity_main_singleTask2" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byted.live.lite.Activity_main_singleTask3" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.byted.live.lite.Activity_main_singleTask4" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.byted.live.lite.Activity_main_standard" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_main_singleTop1" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_main_singleTop2" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleInstance" android:name="com.byted.live.lite.Activity_main_singleInstance1" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_main_singleTop5" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_main_singleTop6" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_main_singleTop3" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.byted.live.lite.Activity_main_singleTop4" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenSize" android:exported="false" android:launchMode="singleInstance" android:name="com.byted.live.lite.Activity_bytelive_singleInstance1" android:process=":bytelive" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <provider android:authorities="com.kugou.android.lite.pangle.servermanager.bytelive.com.byted.live.lite" android:exported="false" android:name="com.byted.live.lite.ServerManager_bytelive" android:process=":bytelive"/>
+        <provider android:authorities="com.kugou.android.lite.pangle.servermanager.push.com.byted.live.lite" android:exported="false" android:name="com.byted.live.lite.ServerManager_push" android:process=":push"/>
+        <provider android:authorities="com.kugou.android.lite.pangle.servermanager.downloader.com.byted.live.lite" android:exported="false" android:name="com.byted.live.lite.ServerManager_downloader" android:process=":downloader"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:hardwareAccelerated="true" android:name="com.megvii.meglive_sdk.detect.fmp.FmpLivenessActivity" android:screenOrientation="portrait" android:theme="@style/p3"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:hardwareAccelerated="true" android:name="com.megvii.meglive_sdk.detect.action.ActionLivenessActivity" android:screenOrientation="portrait" android:theme="@style/p3"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.megvii.meglive_sdk.detect.color.FmpColorfulActivity" android:screenOrientation="portrait" android:theme="@style/p3"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.megvii.meglive_sdk.detect.guide.GrantActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.megvii.meglive_sdk.detect.agreement.UserAgreementActivity" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:launchMode="singleTask" android:name="com.xingin.xhssharesdk.core.XhsShareActivity" android:screenOrientation="behind" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.sina.weibo.sdk.web.WebActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:launchMode="singleTask" android:name="com.sina.weibo.sdk.share.ShareTransActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="com.sina.weibo.sdk.action.ACTION_SDK_REQ_ACTIVITY"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <provider android:authorities="com.kugou.android.lite.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.sina.weibo.sdk.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/i"/>
+        </provider>
+        <provider android:authorities="com.kugou.android.lite.lifecycle-process" android:exported="false" android:multiprocess="true" android:name="androidx.lifecycle.ProcessLifecycleOwnerInitializer"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTop" android:name="com.tencent.cloud.huiyansdkface.facelight.ui.FaceVerifyActivity" android:theme="@style/pf"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTop" android:name="com.tencent.cloud.huiyansdkface.facelight.ui.FaceGuideActivity" android:theme="@style/pc"/>
+        <activity android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTop" android:name="com.tencent.cloud.huiyansdkface.facelight.ui.FaceProtocalActivity" android:theme="@style/pf"/>
+        <meta-data android:name="android.webkit.WebView.EnableSafeBrowsing" android:value="true"/>
+        <meta-data android:name="wb_version_WbCloudFaceSdk" android:value="v6.2.0-15869951"/>
+        <meta-data android:name="kycgm_version" android:value="2.0.0"/>
+        <meta-data android:name="wb_version_WbCloudFaceLiveSdk" android:value="v6.2.0-15869951"/>
+        <activity android:exported="false" android:name="com.tme.lib_webcontain_core.debug.WebContainDebugActivity" android:theme="@style/kd"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:hardwareAccelerated="false" android:name="com.tme.lib_webcontain_core.contain.WebContainActivity" android:screenOrientation="portrait" android:theme="@style/kd" android:windowIsTranslucent="false" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <meta-data android:name="Hippy_Loader_Module" android:value="com.tme.lib_webcontain_hippy.core.loader.DefaultHippyLoaderModule"/>
+        <activity android:name="com.tme.lib_webcontain_hippy.demo.HippyActivity"/>
+        <activity android:name="com.tme.lib_webcontain_hippy.demo.MyActivity"/>
+        <activity android:name="com.tencent.kg.hippy.loader.ui.HippyDebugConfigActivity" android:screenOrientation="portrait"/>
+        <provider android:authorities="com.kugou.android.lite.hippy.loader" android:exported="false" android:name="com.tencent.kg.hippy.loader.HippyLoaderInitContentProvider"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.tme.karaoke.lib_remoteview.core.remote.RemoteZygoteActivity" android:process=":remote_view"/>
+        <service android:name="com.tme.karaoke.lib_remoteview.service.RemoteWebService" android:process=":remote_view"/>
+        <service android:name="com.tme.karaoke.lib_remoteview.service.MainWebService"/>
+        <service android:name="com.kwai.koom.javaoom.monitor.analysis.HeapAnalysisService" android:process=":heap_analysis"/>
+        <provider android:authorities="com.kugou.android.lite.fireeye-memory-lifecycle" android:enabled="true" android:exported="false" android:name="com.tme.fireeye.memory.lifecycle.MemoryLifecycleProvider"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.tencent.tdf.develop.TDFPreviewActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Light.NoTitleBar"/>
+        <receiver android:exported="true" android:name="com.tencent.qqmusic.sword.InstallCmdReceiver">
+            <intent-filter>
+                <action android:name="com.tencent.qqmusic.sword.INSTALL_CMD"/>
+                <action android:name="com.tencent.qqmusic.sword.CLEAN_AND_INSTALL_CMD"/>
+            </intent-filter>
+        </receiver>
+        <provider android:authorities="com.kugou.android.lite.pandoraprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.kugou.qmethod.pandoraex.provider.PandoraExProvider" android:permission="com.kugou.qmethod.permission.pandoraex"/>
+        <meta-data android:name="com.android.vending.splits" android:resource="@xml/splits0"/>
+    </application>
+</manifest>
