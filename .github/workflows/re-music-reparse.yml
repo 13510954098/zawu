@@ -5,6 +5,9 @@
 # 用于修正 analyze_apk.py 的 apkid 解析（apkid 3.x 的 {"files":[...]} 结构），无需重跑反编译。
 
 on:
+  push:
+    paths:
+      - .github/workflows/re-music-reparse.yml
   workflow_dispatch:
     inputs:
       app:
