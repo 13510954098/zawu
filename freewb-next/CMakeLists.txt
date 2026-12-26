@@ -23,8 +23,10 @@ add_custom_command(TARGET FreewbNext POST_BUILD
         "$<TARGET_FILE_DIR:FreewbNext>/freewb86.tsv"
 )
 
-add_executable(install installer/install.cpp)
-target_compile_definitions(install PRIVATE
+# 注意: 目标不能叫 install（与 cmake --install 保留目标冲突），输出文件名仍为 install.exe
+add_executable(freewb_install installer/install.cpp)
+set_target_properties(freewb_install PROPERTIES OUTPUT_NAME "install")
+target_compile_definitions(freewb_install PRIVATE
     UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX _CRT_SECURE_NO_WARNINGS _WIN32_WINNT=0x0A00)
-target_compile_options(install PRIVATE /W3 /utf-8)
-target_link_libraries(install PRIVATE ole32 uuid advapi32)
+target_compile_options(freewb_install PRIVATE /W3 /utf-8)
+target_link_libraries(freewb_install PRIVATE ole32 uuid advapi32)
