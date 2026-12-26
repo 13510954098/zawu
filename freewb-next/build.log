@@ -1,4 +1,4 @@
-=== freewb-next build 2026-12-26T11:16:25.6161901+00:00 sha=01b041eb5da44dbc8b669f3a0bb0bf3b654b8beb ===
+=== freewb-next build 2026-12-26T11:17:39.0850555+00:00 sha=493ce612d1e91fea2fc69d3fb0b3c71b46f4c3ff ===
 --- cmake version ---
 cmake version 4.5.0
 
@@ -14,38 +14,62 @@ dict entries: 136916
 -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
-CMake Error at CMakeLists.txt:26 (add_executable):
-  The target name "install" is reserved or not valid for certain CMake
-  features, such as generator expressions, and may result in undefined
-  behavior.
+-- Configuring done (17.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: D:/a/zawu/zawu/freewb-next/build
+configure rc1=0
+--- build ---
+MSBuild version 18.13.1-1.26561.2+ed0dd0e9b for .NET Framework
 
-
-CMake Error at CMakeLists.txt:27 (target_compile_definitions):
-  Cannot specify compile definitions for target "install" which is not built
-  by this project.
-
-
-CMake Error at CMakeLists.txt:29 (target_compile_options):
-  Cannot specify compile options for target "install" which is not built by
-  this project.
-
-
-CMake Error at CMakeLists.txt:30 (target_link_libraries):
-  Cannot specify link libraries for target "install" which is not built by
-  this project.
-
-
--- Configuring incomplete, errors occurred!
-configure rc1=1
---- configure attempt 2: -G 'Visual Studio 17 2022' -A x64 ---
-CMake Error at CMakeLists.txt:2 (project):
-  Generator
-
-    Visual Studio 17 2022
-
-  could not find any instance of Visual Studio.
-
-
-
--- Configuring incomplete, errors occurred!
-configure rc2=1
+  1>Checking Build System
+  Building Custom Rule D:/a/zawu/zawu/freewb-next/CMakeLists.txt
+  dllmain.cpp
+  textservice.cpp
+D:\a\zawu\zawu\freewb-next\src\dllmain.cpp(45,48): error C2259: 'CTextService': cannot instantiate abstract class [D:\a\zawu\zawu\freewb-next\build\FreewbNext.vcxproj]
+      D:\a\zawu\zawu\freewb-next\src\textservice.h(5,7):
+      see declaration of 'CTextService'
+      D:\a\zawu\zawu\freewb-next\src\dllmain.cpp(45,48):
+      due to following members:
+      D:\a\zawu\zawu\freewb-next\src\dllmain.cpp(45,48):
+      'HRESULT ITfThreadMgrEventSink::OnUninitDocumentMgr(ITfDocumentMgr *)': is abstract
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\msctf.h(1717,43):
+      see declaration of 'ITfThreadMgrEventSink::OnUninitDocumentMgr'
+  
+D:\a\zawu\zawu\freewb-next\src\dllmain.cpp(45,60): error C2259: 'CTextService': cannot instantiate abstract class [D:\a\zawu\zawu\freewb-next\build\FreewbNext.vcxproj]
+      D:\a\zawu\zawu\freewb-next\src\textservice.h(5,7):
+      see declaration of 'CTextService'
+      D:\a\zawu\zawu\freewb-next\src\dllmain.cpp(45,60):
+      due to following members:
+      D:\a\zawu\zawu\freewb-next\src\dllmain.cpp(45,60):
+      'HRESULT ITfThreadMgrEventSink::OnUninitDocumentMgr(ITfDocumentMgr *)': is abstract
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\msctf.h(1717,43):
+      see declaration of 'ITfThreadMgrEventSink::OnUninitDocumentMgr'
+  
+D:\a\zawu\zawu\freewb-next\src\textservice.cpp(125,31): error C2039: 'AdviseSink': is not a member of 'ITfThreadMgr' [D:\a\zawu\zawu\freewb-next\build\FreewbNext.vcxproj]
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\msctf.h(1076,5):
+      see declaration of 'ITfThreadMgr'
+  
+D:\a\zawu\zawu\freewb-next\src\textservice.cpp(150,26): error C2039: 'UnadviseSink': is not a member of 'ITfThreadMgr' [D:\a\zawu\zawu\freewb-next\build\FreewbNext.vcxproj]
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\msctf.h(1076,5):
+      see declaration of 'ITfThreadMgr'
+  
+D:\a\zawu\zawu\freewb-next\src\textservice.cpp(377,17): error C2039: 'StartComposition': is not a member of 'ITfContext' [D:\a\zawu\zawu\freewb-next\build\FreewbNext.vcxproj]
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\msctf.h(3416,5):
+      see declaration of 'ITfContext'
+  
+D:\a\zawu\zawu\freewb-next\src\textservice.cpp(377,17): error C2039: '__this': is not a member of 'ITfContext' [D:\a\zawu\zawu\freewb-next\build\FreewbNext.vcxproj]
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\msctf.h(3416,5):
+      see declaration of 'ITfContext'
+  
+  dict.cpp
+  candwin.cpp
+  Generating Code...
+  Building Custom Rule D:/a/zawu/zawu/freewb-next/CMakeLists.txt
+  install.cpp
+D:\a\zawu\zawu\freewb-next\installer\install.cpp(67,19): error C2660: 'ITfInputProcessorProfileMgr::RegisterProfile': function does not take 9 arguments [D:\a\zawu\zawu\freewb-next\build\freewb_install.vcxproj]
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\um\msctf.h(9201,43):
+      see declaration of 'ITfInputProcessorProfileMgr::RegisterProfile'
+      D:\a\zawu\zawu\freewb-next\installer\install.cpp(67,19):
+      while trying to match the argument list '(const CLSID, const wchar_t [6], int, const GUID, const wchar_t [6], nullptr, int, int, int)'
+  
+build rc=1
