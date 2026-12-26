@@ -4,6 +4,7 @@
 #include <msctf.h>
 #include <cstdio>
 #include <cstring>
+#include <cwchar>
 #include <string>
 
 static const CLSID kClsid =
@@ -64,8 +65,11 @@ static void RegisterTip()
                                   IID_ITfInputProcessorProfileMgr, (void**)&mgr);
     if (SUCCEEDED(hr) && mgr)
     {
-        hr = mgr->RegisterProfile(kClsid, L"新极点五笔", 0x0804, kProfile,
-                                  L"新极点五笔", nullptr, 0, 0, 0);
+        const wchar_t* desc = L"新极点五笔";
+        hr = mgr->RegisterProfile(kClsid, 0x0804, kProfile,
+                                  desc, (ULONG)wcslen(desc),
+                                  nullptr, 0, 0,
+                                  nullptr, 0, TRUE, 0);
         wprintf(L"[i] RegisterProfile hr=0x%08X\n", (unsigned)hr);
         mgr->Release();
     }
