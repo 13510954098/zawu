@@ -1,4 +1,4 @@
-=== freewb-next build 2026-12-26T11:21:10.2278397+00:00 sha=2c49aff1016187b17be42ee93e12cb9d177f5804 ===
+=== freewb-next build 2026-12-26T11:23:24.6737587+00:00 sha=bde3433c9461ec539f45cd600b3b06a8ecb874dc ===
 --- cmake version ---
 cmake version 4.5.0
 
@@ -14,7 +14,7 @@ dict entries: 136916
 -- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Enterprise/VC/Tools/MSVC/14.52.37025/bin/Hostx64/x64/cl.exe - skipped
 -- Detecting CXX compile features
 -- Detecting CXX compile features - done
--- Configuring done (13.8s)
+-- Configuring done (14.9s)
 -- Generating done (0.0s)
 -- Build files have been written to: D:/a/zawu/zawu/freewb-next/build
 configure rc1=0
