@@ -58,7 +58,7 @@ static void RunEdit(ITfContext* ctx, TfClientId tid, std::function<void(TfEditCo
 
 // ------------------------- CTextService -------------------------
 CTextService::CTextService()
-    : _cRef(1), _pThreadMgr(nullptr), _tid(0), _dwSinkCookie(TF_INVALID_COOKIE),
+    : _cRef(1), _pThreadMgr(nullptr), _pSource(nullptr), _tid(0), _dwSinkCookie(TF_INVALID_COOKIE),
       _pKeystrokeMgr(nullptr), _pContext(nullptr), _pComposition(nullptr),
       _page(0), _english(false)
 {
@@ -122,10 +122,14 @@ STDMETHODIMP CTextService::ActivateEx(ITfThreadMgr* ptim, TfClientId tid, DWORD)
     _pThreadMgr->AddRef();
     _tid = tid;
 
-    HRESULT hr = _pThreadMgr->AdviseSink(IID_ITfThreadMgrEventSink,
-                                         static_cast<ITfThreadMgrEventSink*>(this),
-                                         &_dwSinkCookie);
-    if (FAILED(hr)) _dwSinkCookie = TF_INVALID_COOKIE;
+    HRESULT hr = _pThreadMgr->QueryInterface(IID_PPV_ARGS(&_pSource));
+    if (SUCCEEDED(hr) && _pSource)
+    {
+        hr = _pSource->AdviseSink(IID_ITfThreadMgrEventSink,
+                                  static_cast<ITfThreadMgrEventSink*>(this),
+                                  &_dwSinkCookie);
+        if (FAILED(hr)) _dwSinkCookie = TF_INVALID_COOKIE;
+    }
 
     if (SUCCEEDED(_pThreadMgr->QueryInterface(IID_PPV_ARGS(&_pKeystrokeMgr))) && _pKeystrokeMgr)
     {
@@ -143,13 +147,18 @@ STDMETHODIMP CTextService::Deactivate()
         _pKeystrokeMgr->Release();
         _pKeystrokeMgr = nullptr;
     }
-    if (_pThreadMgr)
+    if (_pSource)
     {
         if (_dwSinkCookie != TF_INVALID_COOKIE)
         {
-            _pThreadMgr->UnadviseSink(_dwSinkCookie);
+            _pSource->UnadviseSink(_dwSinkCookie);
             _dwSinkCookie = TF_INVALID_COOKIE;
         }
+        _pSource->Release();
+        _pSource = nullptr;
+    }
+    if (_pThreadMgr)
+    {
         _pThreadMgr->Release();
         _pThreadMgr = nullptr;
     }
@@ -373,9 +382,26 @@ void CTextService::_UpdateComposition()
     RunEdit(ctx, _tid, [self, code](TfEditCookie ec) {
         if (!self->_pComposition)
         {
-            ITfComposition* comp = nullptr;
-            if (SUCCEEDED(self->_pContext->StartComposition(ec, &comp)) && comp)
-                self->_pComposition = comp;
+            ITfContextComposition* cc = nullptr;
+            if (SUCCEEDED(self->_pContext->QueryInterface(IID_PPV_ARGS(&cc))) && cc)
+            {
+                TF_SELECTION sel = {};
+                ULONG fetched = 0;
+                if (SUCCEEDED(self->_pContext->GetSelection(ec, TF_DEFAULT_SELECTION, 1, &sel, &fetched)) &&
+                    fetched > 0 && sel.range)
+                {
+                    ITfComposition* comp = nullptr;
+                    self->AddRef(); // StartComposition 的 sink 引用，组合终止时由 TSF 释放
+                    HRESULT hr = cc->StartComposition(ec, sel.range,
+                                                      static_cast<ITfCompositionSink*>(self), &comp);
+                    if (SUCCEEDED(hr) && comp)
+                        self->_pComposition = comp;
+                    else
+                        self->Release();
+                }
+                if (sel.range) sel.range->Release();
+                cc->Release();
+            }
         }
         if (self->_pComposition)
         {
