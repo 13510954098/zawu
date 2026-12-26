@@ -1,0 +1,85 @@
+name: freewb-next build
+
+on:
+  push:
+    paths:
+      - 'freewb-next/**'
+      - '.github/workflows/freewb-next-build.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 准备五笔86词库（开源 rime-wubi）
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $out = 'freewb-next\wubi86.dict.yaml'
+          $ok = $false
+          foreach ($u in @(
+            'https://raw.githubusercontent.com/rime/rime-wubi/master/wubi86.dict.yaml',
+            'https://raw.githubusercontent.com/rime/rime-wubi/main/wubi86.dict.yaml'
+          )) {
+            try {
+              Invoke-WebRequest -Uri $u -OutFile $out -UseBasicParsing
+              if ((Get-Item $out).Length -gt 100000) { $ok = $true; break }
+            } catch { Write-Host "download fail: $u :: $_" }
+          }
+          if (-not $ok) { throw '词库下载失败' }
+          python freewb-next\tools\make_dict.py $out freewb-next\src\freewb86.tsv
+          (Get-Content freewb-next\src\freewb86.tsv | Measure-Object -Line).Lines
+
+      - name: CMake 配置
+        run: cmake -S freewb-next -B freewb-next/build -A x64
+
+      - name: 编译
+        id: build
+        shell: pwsh
+        run: |
+          $log = 'freewb-next\build.log'
+          "=== freewb-next build $(Get-Date -Format o) ===" | Out-File -Encoding utf8 $log
+          cmake --build freewb-next/build --config Release 2>&1 | Tee-Object -FilePath $log -Append
+          $rc = $LASTEXITCODE
+          "rc=$rc" | Out-File -Encoding utf8 -Append $log
+          exit $rc
+
+      - name: 冒烟测试（安装器 + 注册表）
+        if: success()
+        shell: pwsh
+        run: |
+          & freewb-next\build\Release\install.exe
+          if ($LASTEXITCODE -ne 0) { throw "install.exe failed: $LASTEXITCODE" }
+          $p = 'HKLM:\SOFTWARE\Microsoft\CTF\TIP\{8F1B3E92-4C3A-4D7E-9B21-7C3E9D0A5B61}\LanguageProfile\0x00000804\{5E2E3B71-6B8D-4C2A-8E31-0F2B7AA9C123}'
+          if (-not (Test-Path $p)) { throw "TIP 注册表项不存在: $p" }
+          Get-ItemProperty $p | Format-List
+          & freewb-next\build\Release\install.exe uninstall
+          Write-Host 'installer smoke test OK'
+
+      - name: 回写构建日志
+        if: always()
+        shell: pwsh
+        run: |
+          git config user.name 'freewb-bot'
+          git config user.email 'freewb-bot@users.noreply.github.com'
+          git add -f freewb-next/build.log
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 0) { Write-Host 'no log change'; exit 0 }
+          git commit -m "freewb-next: build log (run $env:GITHUB_RUN_NUMBER)"
+          git push origin "HEAD:${{ github.ref_name }}"
+
+      - name: 上传产物
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: freewb-next-win-x64
+          path: |
+            freewb-next/build/Release/FreewbNext.dll
+            freewb-next/build/Release/install.exe
+            freewb-next/build/Release/freewb86.tsv
