@@ -110,3 +110,17 @@ jobs:
             freewb-next/build/Release/FreewbNext.dll
             freewb-next/build/Release/install.exe
             freewb-next/build/Release/freewb86.tsv
+
+      - name: 发布 Release（匿名可下载）
+        if: success()
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: freewb-next-latest
+          name: freewb-next latest
+          overwrite_files: true
+          body: |
+            新极点五笔 自动构建（run ${{ github.run_number }}，sha ${{ github.sha }}）
+          files: |
+            freewb-next/build/Release/FreewbNext.dll
+            freewb-next/build/Release/install.exe
+            freewb-next/build/Release/freewb86.tsv
