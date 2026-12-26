@@ -25,6 +25,7 @@ public:
 
     // ITfThreadMgrEventSink
     STDMETHODIMP OnInitDocumentMgr(ITfDocumentMgr* pdim) override { return S_OK; }
+    STDMETHODIMP OnUninitDocumentMgr(ITfDocumentMgr* pdim) override { return S_OK; }
     STDMETHODIMP OnSetFocus(ITfDocumentMgr* pdimFocus, ITfDocumentMgr* pdimPrevFocus) override;
     STDMETHODIMP OnPushContext(ITfContext* pic) override { return S_OK; }
     STDMETHODIMP OnPopContext(ITfContext* pic) override { return S_OK; }
@@ -52,6 +53,7 @@ private:
 
     LONG _cRef;
     ITfThreadMgr* _pThreadMgr;
+    ITfSource* _pSource;
     TfClientId _tid;
     DWORD _dwSinkCookie;
     ITfKeystrokeMgr* _pKeystrokeMgr;
