@@ -32008,9 +32008,9 @@
 12-19 07:22:16.028   493  2035 D CompatibilityChangeReporter: Compat change id reported: 149924527; UID 10167; state: ENABLED
 12-19 07:22:16.028   493  2035 D CompatibilityChangeReporter: Compat change id reported: 132649864; UID 10167; state: DISABLED
 12-19 07:22:16.075  1113  2694 I NearbyDiscovery: Show notifications: 0 total, no changes since last shown, no-op. [CONTEXT service_id=49 ]
-12-19 07:22:16.201  5316  5316 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:22:16.201  5316  5316 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:22:16.201  5316  5316 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:22:16.201  5316  5316 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:22:16.201  5316  5316 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:22:16.201  5316  5316 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:22:16.213   493  2035 W ActivityManager: Unable to start service Intent { cmp=com.deepseek.chat/com.ishumei.smantifraud.IServiceImp } U=0: not found
 12-19 07:22:16.214   493  2035 W ActivityManager: Unable to start service Intent { pkg=com.bmy.bimuyu cmp=com.android.keychain/.wgserver.wgService } U=0: not found
 12-19 07:22:16.214   493  2035 W ActivityManager: Unable to start service Intent { act=com.chinac.remote.action.BIND_THIRD_SERVICE pkg=com.android.smspush (has extras) } U=0: not found
@@ -32654,9 +32654,9 @@
 12-19 07:22:40.024  5681  5729 W m.deepseek.cha: Class guc failed lock verification and will run slower.
 12-19 07:22:40.024  5681  5729 W m.deepseek.cha: Common causes for lock verification issues are non-optimized dex code
 12-19 07:22:40.024  5681  5729 W m.deepseek.cha: and incorrect proguard optimizations.
-12-19 07:22:40.066  5681  5681 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:22:40.067  5681  5681 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:22:40.067  5681  5681 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:22:40.066  5681  5681 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:22:40.067  5681  5681 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:22:40.067  5681  5681 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:22:40.072   493   521 W ActivityManager: Unable to start service Intent { cmp=com.deepseek.chat/com.ishumei.smantifraud.IServiceImp } U=0: not found
 12-19 07:22:40.073   493  1864 W ActivityManager: Unable to start service Intent { pkg=com.bmy.bimuyu cmp=com.android.keychain/.wgserver.wgService } U=0: not found
 12-19 07:22:40.073   493  1864 W ActivityManager: Unable to start service Intent { act=com.chinac.remote.action.BIND_THIRD_SERVICE pkg=com.android.smspush (has extras) } U=0: not found
@@ -34115,9 +34115,9 @@
 12-19 07:23:05.186  6087  6177 W m.deepseek.cha: and incorrect proguard optimizations.
 12-19 07:23:05.186  6087  6087 E FlippedV2Impl: V2 invokeHiddenApiRestrictions success.
 12-19 07:23:05.214  6087  6245 D CompatibilityChangeReporter: Compat change id reported: 147600208; UID 10167; state: ENABLED
-12-19 07:23:05.216  6087  6087 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:23:05.216  6087  6087 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:23:05.216  6087  6087 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:23:05.216  6087  6087 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:23:05.216  6087  6087 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:23:05.216  6087  6087 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:23:05.229   493  2362 W ActivityManager: Unable to start service Intent { cmp=com.deepseek.chat/com.ishumei.smantifraud.IServiceImp } U=0: not found
 12-19 07:23:05.230   493  2362 W ActivityManager: Unable to start service Intent { pkg=com.bmy.bimuyu cmp=com.android.keychain/.wgserver.wgService } U=0: not found
 12-19 07:23:05.233   493  2362 W ActivityManager: Unable to start service Intent { act=com.chinac.remote.action.BIND_THIRD_SERVICE pkg=com.android.smspush (has extras) } U=0: not found
@@ -34502,9 +34502,9 @@
 12-19 07:23:34.339  6402  6468 E flipped : Attach current thread 0
 12-19 07:23:34.339  6402  6468 E flipped : Detach current thread 0
 12-19 07:23:34.339  6402  6402 E FlippedV2Impl: V2 invokeHiddenApiRestrictions success.
-12-19 07:23:34.381  6402  6402 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:23:34.381  6402  6402 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:23:34.382  6402  6402 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:23:34.381  6402  6402 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:23:34.381  6402  6402 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:23:34.382  6402  6402 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:23:34.387   493  2373 W ActivityManager: Unable to start service Intent { cmp=com.deepseek.chat/com.ishumei.smantifraud.IServiceImp } U=0: not found
 12-19 07:23:34.395   493  2373 W ActivityManager: Unable to start service Intent { pkg=com.bmy.bimuyu cmp=com.android.keychain/.wgserver.wgService } U=0: not found
 12-19 07:23:34.401   493  2373 W ActivityManager: Unable to start service Intent { act=com.chinac.remote.action.BIND_THIRD_SERVICE pkg=com.android.smspush (has extras) } U=0: not found
@@ -35045,9 +35045,9 @@
 12-19 07:24:41.983  6666  6746 E flipped : Attach current thread 0
 12-19 07:24:41.983  6666  6746 E flipped : Detach current thread 0
 12-19 07:24:41.983  6666  6666 E FlippedV2Impl: V2 invokeHiddenApiRestrictions success.
-12-19 07:24:42.018  6666  6666 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:24:42.018  6666  6666 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:24:42.018  6666  6666 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:24:42.018  6666  6666 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:24:42.018  6666  6666 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:24:42.018  6666  6666 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:24:42.022   493  1864 W ActivityManager: Unable to start service Intent { cmp=com.deepseek.chat/com.ishumei.smantifraud.IServiceImp } U=0: not found
 12-19 07:24:42.051   493   520 W ActivityManager: Unable to start service Intent { pkg=com.bmy.bimuyu cmp=com.android.keychain/.wgserver.wgService } U=0: not found
 12-19 07:24:42.067   493  1864 W ActivityManager: Unable to start service Intent { act=com.chinac.remote.action.BIND_THIRD_SERVICE pkg=com.android.smspush (has extras) } U=0: not found
@@ -35449,9 +35449,9 @@
 12-19 07:25:51.350  6931  7008 E flipped : Attach current thread 0
 12-19 07:25:51.350  6931  7008 E flipped : Detach current thread 0
 12-19 07:25:51.350  6931  6931 E FlippedV2Impl: V2 invokeHiddenApiRestrictions success.
-12-19 07:25:51.378  6931  6931 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:25:51.378  6931  6931 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:25:51.378  6931  6931 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:25:51.378  6931  6931 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:25:51.378  6931  6931 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:25:51.378  6931  6931 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:25:51.378   493  1716 W ActivityManager: Unable to start service Intent { cmp=com.deepseek.chat/com.ishumei.smantifraud.IServiceImp } U=0: not found
 12-19 07:25:51.385   493   773 W ActivityManager: Unable to start service Intent { pkg=com.bmy.bimuyu cmp=com.android.keychain/.wgserver.wgService } U=0: not found
 12-19 07:25:51.385   493   773 W ActivityManager: Unable to start service Intent { act=com.chinac.remote.action.BIND_THIRD_SERVICE pkg=com.android.smspush (has extras) } U=0: not found
@@ -35995,9 +35995,9 @@
 12-19 07:26:49.777   493   979 W ActivityManager: Unable to start service Intent { cmp=com.deepseek.chat/com.ishumei.smantifraud.IServiceImp } U=0: not found
 12-19 07:26:49.782   493   979 W ActivityManager: Unable to start service Intent { pkg=com.bmy.bimuyu cmp=com.android.keychain/.wgserver.wgService } U=0: not found
 12-19 07:26:49.782   493   979 W ActivityManager: Unable to start service Intent { act=com.chinac.remote.action.BIND_THIRD_SERVICE pkg=com.android.smspush (has extras) } U=0: not found
-12-19 07:26:49.796  7238  7238 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:26:49.796  7238  7238 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:26:49.796  7238  7238 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:26:49.796  7238  7238 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:26:49.796  7238  7238 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:26:49.796  7238  7238 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:26:49.797  7238  7300 I DrmUtils: found android.hardware.drm@1.0::IDrmFactory clearkey
 12-19 07:26:49.799  7238  7300 I DrmUtils: found android.hardware.drm@1.0::IDrmFactory default
 12-19 07:26:49.800  7238  7300 I DrmUtils: found android.hardware.drm@1.0::IDrmFactory widevine
@@ -36544,9 +36544,9 @@
 12-19 07:27:43.624  7456  7501 W m.deepseek.cha: Class guc failed lock verification and will run slower.
 12-19 07:27:43.624  7456  7501 W m.deepseek.cha: Common causes for lock verification issues are non-optimized dex code
 12-19 07:27:43.624  7456  7501 W m.deepseek.cha: and incorrect proguard optimizations.
-12-19 07:27:43.646  7456  7456 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:27:43.646  7456  7456 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:27:43.646  7456  7456 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:27:43.646  7456  7456 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:27:43.646  7456  7456 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:27:43.646  7456  7456 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:27:43.681  7456  7565 D CompatibilityChangeReporter: Compat change id reported: 147600208; UID 10167; state: ENABLED
 12-19 07:27:43.698   493  1881 W ActivityManager: Unable to start service Intent { cmp=com.deepseek.chat/com.ishumei.smantifraud.IServiceImp } U=0: not found
 12-19 07:27:43.698   493  1881 W ActivityManager: Unable to start service Intent { pkg=com.bmy.bimuyu cmp=com.android.keychain/.wgserver.wgService } U=0: not found

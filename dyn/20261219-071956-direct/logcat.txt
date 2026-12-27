@@ -31238,9 +31238,9 @@
 12-19 07:22:40.382   490  1892 W ActivityManager: Unable to start service Intent { act=com.chinac.remote.action.BIND_THIRD_SERVICE pkg=com.android.smspush (has extras) } U=0: not found
 12-19 07:22:40.608     0     0 I snd_hda_intel 0000: 00:02.0: IRQ timing workaround is activated for card #0. Suggest a bigger bdl_pos_adj.
 12-19 07:22:40.339   379   453 E FMQ     : grantorIdx must be less than 3
-12-19 07:22:40.397  4730  4730 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:22:40.397  4730  4730 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:22:40.397  4730  4730 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:22:40.397  4730  4730 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:22:40.397  4730  4730 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:22:40.397  4730  4730 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:22:40.399  4730  4730 W MicroMsg.SDK.WXApiImplV10: isWXAppInstalled ex:com.tencent.mm
 12-19 07:22:40.441  4730  5087 I DrmUtils: found android.hardware.drm@1.0::IDrmFactory clearkey
 12-19 07:22:40.447  4730  5087 I DrmUtils: found android.hardware.drm@1.0::IDrmFactory default
@@ -32339,9 +32339,9 @@
 12-19 07:23:43.886  5306  5371 I DrmUtils: found android.hardware.drm@1.0::IDrmFactory clearkey
 12-19 07:23:43.889  5306  5371 I DrmUtils: found android.hardware.drm@1.0::IDrmFactory default
 12-19 07:23:43.890  5306  5371 I DrmUtils: found android.hardware.drm@1.0::IDrmFactory widevine
-12-19 07:23:43.891  5306  5306 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:23:43.891  5306  5306 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:23:43.891  5306  5306 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:23:43.891  5306  5306 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:23:43.891  5306  5306 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:23:43.891  5306  5306 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:23:43.892  5306  5371 I DrmUtils: found android.hardware.drm@1.1::IDrmFactory clearkey
 12-19 07:23:43.892  5306  5371 I DrmUtils: found android.hardware.drm@1.1::IDrmFactory widevine
 12-19 07:23:43.892   490   518 W ActivityManager: Unable to start service Intent { act=com.asus.msa.action.ACCESS_DID cmp=com.asus.msa.SupplementaryDID/.SupplementaryDIDService } U=0: not found
@@ -33081,9 +33081,9 @@
 12-19 07:24:51.709   490  1850 W ActivityManager: Unable to start service Intent { cmp=com.samsung.android.deviceidservice/.DeviceIdService } U=0: not found
 12-19 07:24:51.709  5604  5700 E ActivityThread: Failed to find provider info for com.vivo.vms.IdProvider
 12-19 07:24:51.710   490  1850 W ActivityManager: Unable to start service Intent { act=com.bun.msa.action.bindto.service cmp=com.mdid.msa/.service.MsaIdService (has extras) } U=0: not found
-12-19 07:24:51.711  5604  5604 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:24:51.711  5604  5604 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:24:51.711  5604  5604 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:24:51.711  5604  5604 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:24:51.711  5604  5604 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:24:51.711  5604  5604 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:24:51.713  5604  5604 W MicroMsg.SDK.WXApiImplV10: isWXAppInstalled ex:com.tencent.mm
 12-19 07:24:51.722  5604  5718 E flipped : Attach current thread 0
 12-19 07:24:51.722  5604  5718 E flipped : Detach current thread 0
@@ -33509,9 +33509,9 @@
 12-19 07:25:50.088   490  1850 W ActivityManager: Unable to start service Intent { act=com.bun.msa.action.bindto.service cmp=com.mdid.msa/.service.MsaIdService (has extras) } U=0: not found
 12-19 07:25:50.089  5860  5920 I DrmUtils: found android.hardware.drm@1.3::IDrmFactory clearkey
 12-19 07:25:50.089  5860  5920 I DrmUtils: found android.hardware.drm@1.3::IDrmFactory widevine
-12-19 07:25:50.090  5860  5860 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:25:50.090  5860  5860 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:25:50.090  5860  5860 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:25:50.090  5860  5860 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:25:50.090  5860  5860 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:25:50.090  5860  5860 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:25:50.091  5860  5860 W MicroMsg.SDK.WXApiImplV10: isWXAppInstalled ex:com.tencent.mm
 12-19 07:25:50.183  5860  5894 W System  : Ignoring header moid because its value was null.
 12-19 07:25:50.190  5860  5943 W m.deepseek.cha: Class guc failed lock verification and will run slower.
@@ -34008,9 +34008,9 @@
 12-19 07:26:43.901   428   428 I keystore: del USRPKEY_KeyAttestation 10167
 12-19 07:26:43.901   428   428 I keystore: del USRCERT_KeyAttestation 10167
 12-19 07:26:43.901   428   428 I keystore: del CACERT_KeyAttestation 10167
-12-19 07:26:43.905  6123  6123 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 07:26:43.905  6123  6123 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 07:26:43.905  6123  6123 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 07:26:43.905  6123  6123 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 07:26:43.905  6123  6123 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 07:26:43.905  6123  6123 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 07:26:43.911  6123  6123 W MicroMsg.SDK.WXApiImplV10: isWXAppInstalled ex:com.tencent.mm
 12-19 07:26:44.009  6123  6198 W m.deepseek.cha: Class guc failed lock verification and will run slower.
 12-19 07:26:44.009  6123  6198 W m.deepseek.cha: Common causes for lock verification issues are non-optimized dex code

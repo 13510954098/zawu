@@ -33555,9 +33555,9 @@
 12-19 06:22:14.861  1148  5707 I Auth    : [AuthManaged,PasswordComplexityHelperImpl] Disabling com.google.android.gms.auth.managed.ui.SetNewPasswordActivity
 12-19 06:22:14.865  1148  3816 I GCoreUlr: WorldUpdater:android.location.PROVIDERS_CHANGED: Ensuring that reporting is stopped because of reasons: (no Google accounts)
 12-19 06:22:14.885  1148  3816 I GCoreUlr: Unbound from all signal providers.
-12-19 06:22:14.889  5626  5626 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false
-12-19 06:22:14.889  5626  5626 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
-12-19 06:22:14.889  5626  5626 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a2326c4bf5442ad, checkSignature = false, launchMode = 2
+12-19 06:22:14.889  5626  5626 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false
+12-19 06:22:14.889  5626  5626 D MicroMsg.PaySdk.WXFactory: createWXAPI, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
+12-19 06:22:14.889  5626  5626 D MicroMsg.SDK.WXApiImplV10: <init>, appId = wx5a23********42ad, checkSignature = false, launchMode = 2
 12-19 06:22:14.913  1148  5707 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:com.deepseek.chat flg=0x5000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
 12-19 06:22:14.917  1501  4670 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
 12-19 06:22:14.918  1501  4670 I MdiSyncModule: flag handling is skipping irrelevant intent.
