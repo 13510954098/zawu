@@ -1,0 +1,13 @@
+
+ProcessId       : 4580
+ParentProcessId : 6904
+Name            : pwsh.exe
+ExecutablePath  : C:\Program Files\PowerShell\7\pwsh.exe
+CommandLine     : "C:\Program Files\PowerShell\7\pwsh.exe" -ExecutionPolicy Bypass -File doubao-re/scripts/launch_plain.ps1
+
+ProcessId       : 3796
+ParentProcessId : 4580
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\launcher\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\launcher\Doubao.exe" 
+

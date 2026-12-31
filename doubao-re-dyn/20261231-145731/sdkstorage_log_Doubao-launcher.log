@@ -1,0 +1,18 @@
+2026-12-31 14:58:20.723 [INFO][ 3796][ 2472] [launcher] ------------ Log start -------------
+2026-12-31 14:58:20.723 [INFO][ 3796][ 2472] [launcher] CApplication::_InitLanguage, product language is 'auto'
+2026-12-31 14:58:20.723 [INFO][ 3796][ 2472] [launcher] CApplication::_InitLanguage, cmdline lauguage is ''
+2026-12-31 14:58:20.723 [INFO][ 3796][ 2472] [launcher] CApplication::_InitLanguage, use product lauguage 'auto'
+2026-12-31 14:58:20.723 [INFO][ 3796][ 2472] [launcher] CApplication::_InitLanguage, GetUserDefaultUILanguage return 0409, use system lauguage 'en'
+2026-12-31 14:58:20.723 [INFO][ 3796][ 2472] [launcher] Create single instance success.
+2026-12-31 14:58:20.724 [INFO][ 3796][ 2472] [launcher] CmdLine size is 0
+2026-12-31 14:58:20.725 [ERRO][ 3796][ 2472] [launcher] Read manifest.json failed, eeZDj/MiqB3ScZDCCLXDT3vK8xVrq0yi3k0hncCVrqQOFgccYiCF9DuYNDISoO262Tnz4+Kon4aD9NZWz0cavEKtEh2XjVeNW8N+8YSMOqWeWePs5wIMXLIZw8teJF6yq5/ntM1Uzd8girluy6rXp/0oUohEA7qAhmBrPSrQfEU=
+2026-12-31 14:58:20.725 [ERRO][ 3796][ 2472] [launcher] CLauncherApp::_LaunchExe, can't found main exe
+2026-12-31 14:58:56.705 [INFO][ 4036][ 3664] [launcher] ------------ Log start -------------
+2026-12-31 14:58:56.705 [INFO][ 4036][ 3664] [launcher] CApplication::_InitLanguage, product language is 'auto'
+2026-12-31 14:58:56.705 [INFO][ 4036][ 3664] [launcher] CApplication::_InitLanguage, cmdline lauguage is ''
+2026-12-31 14:58:56.705 [INFO][ 4036][ 3664] [launcher] CApplication::_InitLanguage, use product lauguage 'auto'
+2026-12-31 14:58:56.705 [INFO][ 4036][ 3664] [launcher] CApplication::_InitLanguage, GetUserDefaultUILanguage return 0409, use system lauguage 'en'
+2026-12-31 14:58:56.705 [INFO][ 4036][ 3664] [launcher] Create single instance success.
+2026-12-31 14:58:56.705 [INFO][ 4036][ 3664] [launcher] CmdLine size is 0
+2026-12-31 14:58:56.705 [ERRO][ 4036][ 3664] [launcher] Read manifest.json failed, eeZDj/MiqB3ScZDCCLXDT3vK8xVrq0yi3k0hncCVrqQOFgccYiCF9DuYNDISoO262Tnz4+Kon4aD9NZWz0cavEKtEh2XjVeNW8N+8YSMOqWeWePs5wIMXLIZw8teJF6yq5/ntM1Uzd8girluy6rXp/0oUohEA7qAhmBrPSrQfEU=
+2026-12-31 14:58:56.706 [ERRO][ 4036][ 3664] [launcher] CLauncherApp::_LaunchExe, can't found main exe

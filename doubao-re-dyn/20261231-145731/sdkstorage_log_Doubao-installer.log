@@ -1,0 +1,47 @@
+2026-12-31 14:57:59.436 [INFO][ 1248][ 9316] [install] ------------ Log start -------------
+2026-12-31 14:57:59.436 [INFO][ 1248][ 9316] [install] CmdLine:--quiet
+2026-12-31 14:57:59.436 [INFO][ 1248][ 9316] [install] CApplication::_InitLanguage, product language is 'auto'
+2026-12-31 14:57:59.436 [INFO][ 1248][ 9316] [install] CApplication::_InitLanguage, cmdline lauguage is ''
+2026-12-31 14:57:59.436 [INFO][ 1248][ 9316] [install] CApplication::_InitLanguage, use product lauguage 'auto'
+2026-12-31 14:57:59.436 [INFO][ 1248][ 9316] [install] CApplication::_InitLanguage, GetUserDefaultUILanguage return 0409, use system lauguage 'en'
+2026-12-31 14:57:59.437 [INFO][ 1248][ 9316] [install] CInstallApp::_InitUISkin
+2026-12-31 14:57:59.438 [INFO][ 1248][ 9316] [install] CInstallApp::_InitUISkin, SetDPIAwareness=1, error=0
+2026-12-31 14:57:59.440 [INFO][ 1248][ 9316] [install] saman command line install mode is 
+2026-12-31 14:57:59.440 [INFO][ 1248][ 9316] [install] saman old version install mode is 0
+2026-12-31 14:57:59.440 [INFO][ 1248][ 9316] [install] saman new install cur_user
+2026-12-31 14:57:59.440 [INFO][ 1248][ 9316] [install] saman install for cur_user, skip become admin
+2026-12-31 14:57:59.440 [ERRO][ 1248][ 9316] [install] Read manifest.json failed, path=manifest.json
+2026-12-31 14:57:59.440 [INFO][ 1248][ 9316] [install] CApplication::_RunInstallQuiet, install to p80D6bh2SEMq7lsbn+faIk8jdrsWqSj39xRPHvgrTNYlouK9NLOjBtSG4LlOpy2eInhhJEjZs2REd8Q8x7DGlg==
+2026-12-31 14:57:59.442 [ERRO][ 1248][ 9316] [install] CInstallTasks: done_callback is nullptr!
+2026-12-31 14:57:59.442 [INFO][ 1248][ 9316] [install] Stopping MuleService_582478 before install
+2026-12-31 14:57:59.442 [INFO][ 1248][ 9316] [install] MuleService_582478 service operation started, uninstall=0, timeout_ms=10000
+2026-12-31 14:57:59.442 [INFO][ 1248][ 9316] [install] MuleService_582478 service not installed
+2026-12-31 14:57:59.442 [INFO][ 1248][ 9316] [install] MuleService_582478 service operation finished, uninstall=0, error=0, elapsed_ms=0
+2026-12-31 14:57:59.442 [INFO][ 1248][ 9316] [install] MuleService_582478 stop result=0, continuing install
+2026-12-31 14:57:59.443 [INFO][ 1248][ 7612] [install] GetSymlinkRealPath uJmXlAUmnWL8YLpk7SfM7CD658/5f7XGJurPWx2Kl9hymO0x4wSPRlyOKDeiDGCheQmnV/aw7txfeEnmkAwTdQ/+GoUyGAgkUX6uT/2ptK6/sXQVq0hus5mgKZJoOW8ll09dx0c8UnKk7efxtplyBTgT6KRXEoraus+yNOk8JHQ=
+2026-12-31 14:57:59.450 [INFO][ 1248][ 7612] [install] GetSymlinkRealPath nAyfsaEqvss39xTXnzvb7uvYLGxWpOrmDRQKxdMxdaf/2CLA9J0ndWGQcSYAEGnAkKstNSFUyp0kKirmP/E9i7VKXzEJ32ML5x/xhOCqv9nPo+Hu0PuhgkhILtA7Vgvt6FTD0+DP1OLJBRhDemk3eVCy3fLWxz4di/NRypBoUF4=
+2026-12-31 14:57:59.455 [INFO][ 1248][ 7612] [install] process empty
+2026-12-31 14:57:59.455 [INFO][ 1248][ 9316] [install] kill process successfully
+2026-12-31 14:57:59.456 [WARN][ 1248][ 9316] [install] GetPeTag JH9CqepxHi83RNBDvVr384CmbAFO98w7u/dymmAnDXYVwS8XXf4ux8lwYm53Cd9TjprAbo9OKlHucjDEKW9NCg==
+2026-12-31 14:57:59.457 [WARN][ 1248][ 9316] [install] write installer_name to lB6NBnOgS2DHxedFlrG2kt9U139hSIpuJTon1favvwfoRpq7yhNQvlwKM72rYGxRFmbeyJU/vbd8NiUx6AYsKw== failed, error=0
+2026-12-31 14:57:59.458 [INFO][ 1248][ 9316] [install] InstallUtils::Install move sLveAWEd9LcPa0jaWwqqb+7bhagItj2whKHsZhMOKpvOL9fTZ/9hindV+x+n8XLKQTAepAwjBKWTzpgHgysYCZ0yKAeR0x+srf2zvGMJlbAcILK1qsa5A9WemPbOPfYnnOFEruugTiLcGjHgZ59HcvP6Cr8sfzYqPs3NA4bT5zI=
+2026-12-31 14:57:59.459 [INFO][ 1248][ 9316] [install] [sandbox_access_check] access already allowed; skip grant, UldlOQ/5b6GOidBJHyFeYDhBdLT1XNuJCUZddn5pQ8+Iom1xfHeHHo7VUEKBNdOiK5kw3/2eL7s0W10562VRNA==
+2026-12-31 14:58:06.356 [INFO][ 1248][ 4460] [install] device id changed, did = 2090598531091769
+2026-12-31 14:58:13.053 [INFO][ 1248][ 9316] [install] InstallUtils::Install unzip QFFIUKa5Te872nYHhtpJIJtpuq+Q6IAQDE4dfLgS4u4nbKF2NgToUgxDvHv4FfnL9zW+ZzinEA5wt6V7f+bVS9LT3dWIi/A2ktMSBOSBgON8pglHI0fbtWpQqMgcLH0rIurwiwI6QG0NIJocDa7KkWCfA/+GyJVz868TtXD6IPM=
+2026-12-31 14:58:26.154 [ERRO][ 1248][ 9316] [install] InstallUtils::UnzipDoctorApp not found Doctor.zip
+2026-12-31 14:58:26.158 [INFO][ 1248][ 9316] [install] Doubao Link Router installed and registered: kUKv17J9y5CVsnJjg+jnKWwlmIBhpBOZJqsiqp3brRFoCyQ2Znq1quSpQLB/nXlZUC0aOKpXPWb0PLMZBH70nkWYDNa5tDXAO68vVbEpf0Nid9K5X4566JwKPnJvmK8y7EtZoCEXhCGiXA9ttqN+eHTrYBrKwLMsHWQvWIc6fYY=
+2026-12-31 14:58:26.158 [INFO][ 1248][ 9316] [install] Replace uninstaller from THdUCIQo7O7sdtA/uFhdy5cko7fAWktXdwCN1r22e6xf6P69dLkPAl5z39J7Fw82lzDNmj+0y3NpRD4/dyTkBChORHy1QBoQXNmInGW38dMMDaGXfIvPQ35nBvNM0O+qjM7UuvklnFBq9GYSJQRAWSx6QUvp9y8l7xyYtTFVRUw/pbPQTcUqXePwnVBnNSYNW93eqB+tL8TevrLXmSeheHsFcQy++3JYKq2IAcrn4O0o9KmNf6PtEmfxqozAaGnz
+2026-12-31 14:58:26.158 [INFO][ 1248][ 9316] [install] Replace file THdUCIQo7O7sdtA/uFhdy5cko7fAWktXdwCN1r22e6xf6P69dLkPAl5z39J7Fw82lzDNmj+0y3NpRD4/dyTkBChORHy1QBoQXNmInGW38dMMDaGXfIvPQ35nBvNM0O+qjM7UuvklnFBq9GYSJQRAWSx6QUvp9y8l7xyYtTFVRUw/pbPQTcUqXePwnVBnNSYNW93eqB+tL8TevrLXmSeheHsFcQy++3JYKq2IAcrn4O0o9KmNf6PtEmfxqozAaGnz
+2026-12-31 14:58:26.160 [INFO][ 1248][ 9316] [install] Replace launcher from j3Sv8ZImusCa7yeJYEWo+feXMyFORux3rPoYbIUvCX+L/jfcZCr07omKRN1AUlHevny1DRu2gzgclZNsMBaePnCrAFFup3t7QGs4iGNQmRGNjr0AZEl9M0FdnCPTVHjR/guCr970PfWwuRN18mTCMtvgqPIgm7QT+I7V+Mj9SEISFe5Wi6eS6RCpLBjvs/Zwm3ZnPGLP5tZS9njmCpp52CZcfDSMmDSYGDL+Qlepvo1lOfOilFmHRDp14ULXJsI8
+2026-12-31 14:58:26.160 [INFO][ 1248][ 9316] [install] Replace file j3Sv8ZImusCa7yeJYEWo+feXMyFORux3rPoYbIUvCX+L/jfcZCr07omKRN1AUlHevny1DRu2gzgclZNsMBaePnCrAFFup3t7QGs4iGNQmRGNjr0AZEl9M0FdnCPTVHjR/guCr970PfWwuRN18mTCMtvgqPIgm7QT+I7V+Mj9SEISFe5Wi6eS6RCpLBjvs/Zwm3ZnPGLP5tZS9njmCpp52CZcfDSMmDSYGDL+Qlepvo1lOfOilFmHRDp14ULXJsI8
+2026-12-31 14:58:26.161 [INFO][ 1248][ 9316] [install] launcher/uninstaller extracted successfully.
+2026-12-31 14:58:26.161 [INFO][ 1248][ 9316] [install] InstallUtils::Install write version to q+dWYfTHAgeMiu+D5mf1i7UQFtsgnaMHOM58puJorxP97pFxOjbD6Zihllhf4MtKvTZfsMXIkzklHJXtRkMwIA==
+2026-12-31 14:58:26.162 [ERRO][ 1248][ 9316] [install] Not find channel in setup file
+2026-12-31 14:58:26.164 [INFO][ 1248][ 9316] [install] InstallUtils::Install create desktop icon lwOLn7/P8y50dGKkCVqs+RQZeU+8TzQxjYi9oeDbE+GwNEPCOGBT7s51Scg5Ix1hxhzPt+XRbb2JL5MComgBwg==
+2026-12-31 14:58:26.261 [INFO][ 1248][ 9316] [install] InstallUtils::Install create start menu d+kCFAplYyA86263Zz/n1pyJCyMD+9EYCxLbQz270UDicK03vyzmBxK3ppdpyiV7NshpUrqWNXFWniXvSEaT8lYkw30M4TYnvOtjK5hglfz5QWmsSIhP3gdSMUks4LoFYfuiks7bmCGJIO+FZv1Tb2MEpHJEzQWOf8C1m2jH3Uw=
+2026-12-31 14:58:26.263 [INFO][ 1248][ 9316] [install] Add Install Reg to fZD/OJf7gmBCwVRcHzqtX6IO0ysOm9P/P14X4C4jXQRccsEIgjirCExlNxun/WBoH5sGnZHqyOW64/g8KsPzJg==
+2026-12-31 14:58:26.264 [INFO][ 1248][ 9316] [install] Add Uninstall Reg to oLitAmP971RX4vm890HtLPDXBggnm47bHkVpVsv36KnzSCpyj/tbcujZ2gD9Meri8xOCYouDfqzoLsbxYhZvdg==
+2026-12-31 14:58:26.264 [INFO][ 1248][ 9316] [install] UpdateRegistry, save invite code
+2026-12-31 14:58:26.264 [INFO][ 1248][ 9316] [install] no invite code in exe name 'Doubao_installer_2.41.16', skip
+2026-12-31 14:58:26.264 [INFO][ 1248][ 9316] [install] no invite code flag in clipboard, skip
+2026-12-31 14:58:26.264 [INFO][ 1248][ 9316] [install] quiet install success

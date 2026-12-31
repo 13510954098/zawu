@@ -1,0 +1,13 @@
+
+ProcessId       : 7392
+ParentProcessId : 6816
+Name            : pwsh.exe
+ExecutablePath  : C:\Program Files\PowerShell\7\pwsh.exe
+CommandLine     : "C:\Program Files\PowerShell\7\pwsh.exe" -ExecutionPolicy Bypass -File doubao-re/scripts/launch_debug.ps1
+
+ProcessId       : 4036
+ParentProcessId : 7392
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\launcher\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\launcher\Doubao.exe" --remote-debugging-port=9222 --remote-allow-origins=* --enable-logging --v=1
+

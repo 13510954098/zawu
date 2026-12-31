@@ -1,0 +1,11 @@
+
+Entry                                                             Name                                                              Data
+-----                                                             ----                                                              ----
+geo.prod.do.dsp.mp.microsoft.com                                  geo.prod.do.dsp.mp.microsoft.com                                  geo.prod.do.dsp.trafficmanager.net
+geo.prod.do.dsp.mp.microsoft.com                                  geo.prod.do.dsp.trafficmanager.net                                array502.prod.do.dsp.mp.microsoft.com
+geo.prod.do.dsp.mp.microsoft.com                                  array502.prod.do.dsp.mp.microsoft.com                             72.153.5.96
+runnervm8z2it.xz011o03u0dexljngu5kafoich.gx.internal.cloudapp.net runnervm8z2it.xz011o03u0dexljngu5kafoich.gx.internal.cloudapp.net 10.1.0.32
+runnervm8z2it.xz011o03u0dexljngu5kafoich.gx.internal.cloudapp.net                                                                   
+32.0.1.10.in-addr.arpa                                            32.0.1.10.in-addr.arpa.                                           runnervm8z2it.xz011o03u0dexljngu5kafoich.gx.internal.cloudapp.net
+runnervm8z2it                                                     runnervm8z2it                                                     runnervm8z2it.xz011o03u0dexljngu5kafoich.gx.internal.cloudapp.net
+

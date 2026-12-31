@@ -1,0 +1,2 @@
+APP_EXE=C:\Users\runneradmin\AppData\Local\Doubao\Application\app\launcher\Doubao.exe
+DIR=C:\Users\runneradmin\AppData\Local\Doubao\Application\app\launcher

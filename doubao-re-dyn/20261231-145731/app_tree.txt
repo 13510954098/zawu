@@ -1,0 +1,6 @@
+
+FullName                                                                          Length LastWriteTime
+--------                                                                          ------ -------------
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\launcher\Doubao.exe    1687880 12/31/2026 2:58:15 PM
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\launcher\uninstall.exe 2315080 12/31/2026 2:58:15 PM
+

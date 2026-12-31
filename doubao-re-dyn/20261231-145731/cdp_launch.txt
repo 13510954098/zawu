@@ -1,0 +1,2 @@
+launched pid=4036
+cdp_ok=False after 90s

@@ -1,0 +1,148 @@
+=== C:\Users\runneradmin\AppData\Local\Doubao ===
+
+FullName                                                                                            Length
+--------                                                                                            ------
+C:\Users\runneradmin\AppData\Local\Doubao\Application                                               
+C:\Users\runneradmin\AppData\Local\Doubao\User Data                                                 
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app                                           
+C:\Users\runneradmin\AppData\Local\Doubao\Application\Doubao.exe                                    1687880
+C:\Users\runneradmin\AppData\Local\Doubao\Application\Doubao.ini                                    3
+C:\Users\runneradmin\AppData\Local\Doubao\Application\icon.ico                                      128048
+C:\Users\runneradmin\AppData\Local\Doubao\Application\uninstall.exe                                 2315080
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\aha_doctor                                
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\av                                        
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\cloud-desktop                             
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\effects                                   
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\launcher                                  
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\local_webcontents                         
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\locales                                   
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\model                                     
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\mule_remote                               
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\pip                                       
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\RTCSDK_RES                                
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\sbox                                      
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\sdks                                      
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\task-mode-resource                        
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\terminal_conpty                           
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\vm_sdk                                    
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\147.0.7727.149.manifest                   228
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\agent_infra.dll                           10960272
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\aha_net.dll                               2826640
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\aha_vod_upload_wrapper.dll                1035152
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\audioeffect.dll                           13942672
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\avcodec-61.dll                            7804304
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\avfilter-10.dll                           5626768
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\avformat-61.dll                           3366288
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\avutil-59.dll                             1449360
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\bdticket.dll                              1629584
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\bytertc_nico_extension.dll                582544
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\bytertc_vp8codec_extension.dll            3950992
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\bytevc0.dll                               808336
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\cccreator.dll                             87106448
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\concrt140.dll                             322672
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\d3dcompiler_47.dll                        4741488
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\deviceregister_shared.dll                 300944
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\doctor_sdk.dll                            605072
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\doubao_100_percent.pak                    4469739
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\doubao_200_percent.pak                    5658479
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao_browser_proxy.exe                  2405776
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao_elf.dll                            2833808
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao_proxy.exe                          2276240
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\doubao_wer_lite.dll                       165776
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao_wer.dll                            121744
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\doubao-code.ico                           35931
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\doubao-markdown.ico                       30350
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.dll                                343556496
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe                                5342608
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\DoubaoLinkRouter.exe                      2951056
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\DoubaoMMT.dll                             10776976
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\dxcompiler.dll                            25702800
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\dxil.dll                                  1509760
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\ffmpeg_cc.dll                             464784
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\ffmpeg.dll                                3091344
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\file_search_host.exe                      3108240
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\file_utils_host.exe                       5123984
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\First Run                                 8
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\ghelper.exe                               4163472
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\icon_file-csv-v2_colorful.ico             42505
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\icon_file-excel-v2_colorful.ico           42641
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\icon_file-ppt-v2_colorful.ico             35799
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\icon_file-word-v2_colorful.ico            39822
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\icon.ico                                  128048
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\icudt72.dll                               15248
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\icudtl.dat                                10823952
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\icuin72.dll                               2246544
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\icuuc72.dll                               1767824
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\image_viewer_icon.png                     12412
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\jazz.dll                                  1394064
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\lark_settings                             2323964
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\lib_lightgbm.dll                          3660176
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\libbytevc1enc.dll                         3164560
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\libEGL.dll                                515984
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\libGLESv2.dll                             7866768
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\liblark_resource_encrypt.dll              611728
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\liblark.dll                               203607440
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\libsimplelog.dll                          349584
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\libvecrptor.dll                           105360
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\libvpl.dll                                494480
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\logifier_retrieval.dll                    1863568
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Logo.png                                  47692
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\manifest.json                             6219
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\mcp_helper.dll                            18787216
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\metasecml.dll                             5620600
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Microsoft.WindowsAppRuntime.Bootstrap.dll 193464
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\msvcp140_codecvt_ids.dll                  21536
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\msvcp140.dll                              575568
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\omni_av_c.dll                             9414032
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\openh264-4.dll                            1328528
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\pb_server.desc                            2326118
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\pb.desc                                   1814493
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\pc_push.dll                               24207248
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\pip_main.exe                              3212176
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\pip_remote.dll                            1499024
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\pip_sdk.dll                               1914768
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\pthreadVC2-mt.dll                         469904
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\pthreadVC2.dll                            96656
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\push_detect.exe                           191376
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\repair.exe                                5176720
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\resources.pak                             14762134
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\RTCFFmpeg.dll                             7121296
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\secure-proxy-ipc32.dll                    536952
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\secure-proxy-ipc64.dll                    704376
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\secure-proxy-runtime.dll                  8198520
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\shellext.dll                              501136
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\shellextcore.dll                          798608
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\simplelog.dll                             349584
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\SmallLogo.png                             16543
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\sscronet.dll                              10131856
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\swresample-5.dll                          200080
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\swscale-8.dll                             854416
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\ttdaemon.exe                              277392
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\ttwinrt.dll                               84880
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\update.exe                                2714000
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\vcomp140.dll                              192112
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\vcruntime140_1.dll                        49776
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\vcruntime140.dll                          120400
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\veuetsdkwrapper.dll                       193424
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\vk_swiftshader_icd.json                   106
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\vk_swiftshader.dll                        5454736
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\voixcap.dll                               2256272
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\VolcEngineRTC.dll                         49582480
+C:\Users\runneradmin\AppData\Local\Doubao\Application\app\vulkan-1.dll                              952208
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer                                       
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage                                     
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\channel_name                                    0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\installer_name                                  24
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer\applog.cache2                         507
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer\applog.db2                            1811
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer\custom.db2                            16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage\log                                 
+
+=== C:\Users\runneradmin\AppData\Local\DoubaoLinkRouter ===
+
+FullName                                                                             Length
+--------                                                                             ------
+C:\Users\runneradmin\AppData\Local\DoubaoLinkRouter\bin                              
+C:\Users\runneradmin\AppData\Local\DoubaoLinkRouter\bin\2.41.16                      
+C:\Users\runneradmin\AppData\Local\DoubaoLinkRouter\bin\2.41.16\DoubaoLinkRouter.exe 2951056
+

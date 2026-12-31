@@ -1,0 +1,12 @@
+
+FullName                                                                    Length LastWriteTime
+--------                                                                    ------ -------------
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer                      12/31/2026 2:58:26 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage                    12/31/2026 2:57:59 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\channel_name            0      12/31/2026 2:57:59 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\installer_name          24     12/31/2026 2:58:26 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer\applog.cache2 507    12/31/2026 2:58:07 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer\applog.db2    1811   12/31/2026 2:58:26 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer\custom.db2    16     12/31/2026 2:58:05 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage\log                12/31/2026 2:58:20 PM
+
