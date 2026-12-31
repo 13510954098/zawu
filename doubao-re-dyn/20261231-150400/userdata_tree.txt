@@ -1,0 +1,203 @@
+
+FullName                                                                                             Length  LastWriteTime
+--------                                                                                             ------  -------------
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ActorSafetyLists                                         12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\aha                                                      12/31/2026 3:05:19 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\aha-ipc-files                                            12/31/2026 3:05:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ahanet                                                   12/31/2026 3:06:55 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\AmountExtractionHeuristicRegexes                         12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\bdticket                                                 12/31/2026 3:05:27 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\CaptchaProviders                                         12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\CertificateRevocation                                    12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\component_crx_cache                                      12/31/2026 3:05:26 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Crashpad                                                 12/31/2026 3:05:16 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Crowd Deny                                               12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default                                                  12/31/2026 3:07:02 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\extensions_crx_cache                                     12/31/2026 3:05:33 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\FileTypePolicies                                         12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\FirstPartySetsPreloaded                                  12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\gecko_cache                                              12/31/2026 3:06:10 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GraphiteDawnCache                                        12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GrShaderCache                                            12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\hyphen-data                                              12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer                                                12/31/2026 3:05:12 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\MEIPreload                                               12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Monitor                                                  12/31/2026 3:05:19 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\OnDeviceHeadSuggestModel                                 12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\OptimizationHints                                        12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\OriginTrials                                             12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\PKIMetadata                                              12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\PrivacySandboxAttestationsPreloaded                      12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\repair                                                   12/31/2026 3:05:19 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Safe Browsing                                            12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\SafetyTips                                               12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\saman_shell_db_storage                                   12/31/2026 3:05:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sandbox_runtime                                          12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage                                              12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\segmentation_platform                                    12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ShaderCache                                              12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\SSLErrorAssistant                                        12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Subresource Filter                                       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Tea                                                      12/31/2026 3:05:19 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\TrustTokenKeyCommitments                                 12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ttnet                                                    12/31/2026 3:06:26 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\update                                                   12/31/2026 3:06:32 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\update_data                                              12/31/2026 3:05:16 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\WasmTtsEngine                                            12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ZxcvbnData                                               12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\channel_name                                     0       12/31/2026 3:04:47 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\First Runner                                     0       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\first_party_sets.db                              49152   12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\first_party_sets.db-journal                      0       12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\installer_name                                   24      12/31/2026 3:05:11 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Last Browser                                     136     12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Last Version                                     14      12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Local State                                      7831    12/31/2026 3:07:02 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\lockfile                                         0       12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\saman_app_state                                  157     12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\saman_update_info                                716     12/31/2026 3:06:32 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Variations                                       86      12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\aha\slardar_reporter                                     12/31/2026 3:05:19 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\aha\users                                                12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ahanet\prefs                                             12/31/2026 3:07:04 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ahanet\tt_file_st                                        12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ahanet\node_race_results                         41      12/31/2026 3:06:55 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ahanet\server.json                               49564   12/31/2026 3:05:55 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ahanet\tt_net_config.config                      129     12/31/2026 3:06:32 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ahanet\version                                   4       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\bdticket\BDTicketData                                    12/31/2026 3:05:27 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\component_crx_cache\metadata.json                13      12/31/2026 3:05:26 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Crashpad\attachments                                     12/31/2026 3:05:16 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Crashpad\reports                                         12/31/2026 3:05:16 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Crashpad\sdk_dumps                                       12/31/2026 3:05:16 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Crashpad\saman_oneshot_clean_lock                0       12/31/2026 3:05:16 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Crashpad\settings.dat                            40      12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\.doubao                                          12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillAiModelCache                             12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillStrikeDatabase                           12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\blob_storage                                     12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\BudgetDatabase                                   12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Cache                                            12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\chrome_cart_db                                   12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\ClientCertificates                               12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\cloud_config                                     12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Code Cache                                       12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\commerce_subscription_db                         12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnGraphiteCache                                12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnWebGPUCache                                  12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discount_infos_db                                12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discounts_db                                     12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DoubaoStorage                                    12/31/2026 3:05:27 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Rules                                  12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Scripts                                12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension State                                  12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Feature Engagement Tracker                       12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GCM Store                                        12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GPUCache                                         12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\IndexedDB                                        12/31/2026 3:05:30 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Local Extension Settings                         12/31/2026 3:05:19 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Local Storage                                    12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network                                          12/31/2026 3:07:04 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\parcel_tracking_db                               12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\PersistentOriginTrials                           12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Platform Notifications                           12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Safe Browsing Network                            12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_db_storage                           12/31/2026 3:05:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_persistent_storage_v1                12/31/2026 3:05:53 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\sandbox_envs_dir                                 12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Segmentation Platform                            12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Service Worker                                   12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Session Storage                                  12/31/2026 3:05:53 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Shared Dictionary                                12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\shared_proto_db                                  12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Site Characteristics Database                    12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Sync Data                                        12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\WebStorage                                       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Ab_Vid_Info_State                        449     12/31/2026 3:05:53 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Account Web Data                         77824   12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Account Web Data-journal                 0       12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Affiliation Database                     53248   12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Affiliation Database-journal             0       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\BookmarkMergedSurfaceOrdering            6       12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DIPS                                     4096    12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DIPS-wal                                 45352   12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Favicons                                 20480   12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Favicons-journal                         0       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Google Profile.ico                       181056  12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\heavy_ad_intervention_opt_out.db         16384   12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\heavy_ad_intervention_opt_out.db-journal 0       12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\History                                  163840  12/31/2026 3:06:02 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\History-journal                          0       12/31/2026 3:06:02 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\LOCK                                     0       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\LOG                                      0       12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\LOG.old                                  0       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Login Data                               40960   12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Login Data For Account                   40960   12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Login Data For Account-journal           0       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Login Data-journal                       0       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Preferences                              13535   12/31/2026 3:07:02 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\PreferredApps                            33      12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\README                                   184     12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Remote_State                             148344  12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Remote_State_Aha_Chromium                10670   12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Secure Preferences                       13430   12/31/2026 3:06:02 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\ServerCertificate                        20480   12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\ServerCertificate-journal                0       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\SharedStorage                            4096    12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\SharedStorage-wal                        0       12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Shortcuts                                20480   12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Shortcuts-journal                        0       12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Top Sites                                20480   12/31/2026 3:05:33 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Top Sites-journal                        0       12/31/2026 3:05:33 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Web Data                                 157696  12/31/2026 3:05:57 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Web Data-journal                         0       12/31/2026 3:05:57 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\extensions_crx_cache\metadata.json               13      12/31/2026 3:05:33 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\gecko_cache\f27e9d719abe85bee2e0e7362cd12035             12/31/2026 3:06:08 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\gecko_cache\gecko2.db                            16384   12/31/2026 3:06:10 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GraphiteDawnCache\data_0                         8192    12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GraphiteDawnCache\data_1                         270336  12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GraphiteDawnCache\data_2                         8192    12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GraphiteDawnCache\data_3                         8192    12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GraphiteDawnCache\index                          262512  12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GrShaderCache\data_0                             8192    12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GrShaderCache\data_1                             270336  12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GrShaderCache\data_2                             8192    12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GrShaderCache\data_3                             8192    12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\GrShaderCache\index                              262512  12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer\applog.cache2                          507     12/31/2026 3:04:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer\applog.db2                             1811    12/31/2026 3:05:12 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Installer\custom.db2                             16      12/31/2026 3:04:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Monitor\parfait                                          12/31/2026 3:05:19 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Monitor\CACHE                                    51      12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\repair\cache                                             12/31/2026 3:05:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\repair\report                                            12/31/2026 3:05:19 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\repair\record.json                               158     12/31/2026 3:06:02 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\saman_shell_db_storage\000003.log                178     12/31/2026 3:05:29 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\saman_shell_db_storage\CURRENT                   16      12/31/2026 3:05:29 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\saman_shell_db_storage\LOCK                      0       12/31/2026 3:05:29 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\saman_shell_db_storage\LOG                       0       12/31/2026 3:05:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\saman_shell_db_storage\LOG.old                   0       12/31/2026 3:05:29 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\saman_shell_db_storage\MANIFEST-000001           41      12/31/2026 3:05:29 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sandbox_runtime\.cache                                   12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sandbox_runtime\.cache-cleanup                           12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage\log                                          12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage\settings                                     12/31/2026 3:05:56 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage\common.db                            4096    12/31/2026 3:05:18 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage\common.db-shm                        32768   12/31/2026 3:05:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage\common.db-wal                        2715112 12/31/2026 3:05:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage\disk_cleanup_config                  967     12/31/2026 3:05:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\sdk_storage\last_version                         7       12/31/2026 3:05:54 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\segmentation_platform\ukm_db                     49152   12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\segmentation_platform\ukm_db-wal                 0       12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ShaderCache\data_0                               8192    12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ShaderCache\data_1                               270336  12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ShaderCache\data_2                               8192    12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ShaderCache\data_3                               8192    12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ShaderCache\index                                262512  12/31/2026 3:05:16 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Subresource Filter\Unindexed Rules                       12/31/2026 3:05:17 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Tea\common                                               12/31/2026 3:05:23 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Tea\tea.db                                               12/31/2026 3:05:52 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ttnet\prefs                                              12/31/2026 3:06:46 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\ttnet\version                                    4       12/31/2026 3:06:26 PM
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\update\update_download                                   12/31/2026 3:06:32 PM
+

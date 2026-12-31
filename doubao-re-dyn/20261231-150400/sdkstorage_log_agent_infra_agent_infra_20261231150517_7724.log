@@ -1,0 +1,9 @@
+[2026-12-31T15:05:17.869+00:00](7724|4280)[I][agent_infra.cpp:357]  ### agent_infra_create_object called, version: 0.0.0.279 ###
+[2026-12-31T15:05:17.874+00:00](7724|4280)[I][cua_command_executor.cpp:48] cua command executor: library path=aha_cua.dll
+[2026-12-31T15:05:17.875+00:00](7724|4280)[I][agent_infra_object.cpp:63] agent_infra invoke, method=local_runtime:is_supported, sdk_call_id=cua-Neotix::sandbox::runtime_support-2bdcf6ca-33bb-4660-ab91-8bb7db2bdcdf, task_id=1
+[2026-12-31T15:05:17.875+00:00](7724|2420)[I][local_runtime_module.cpp:185] tool install source state updated, sandbox_switch=true, enabled=false, tool_count=0, health_record_count=0, config_version_len=0
+[2026-12-31T15:05:17.901+00:00](7724|2420)[I][local_runtime_module.cpp:139] runtime policy updated, probe_enabled=true, background_limit=32, user_env_timeout_ms=60000, runtime_probe_timeout_ms=90000, probe_startup_timeout_ms=40000
+[2026-12-31T15:05:19.239+00:00](7724|4556)[I][sbox_sdk_wrapper_win.cpp:82] query sbox sdk support info, success=true
+[2026-12-31T15:05:19.239+00:00](7724|2420)[I][agent_infra.cpp:110] agent_infra invoke result, task_id=1, result_bytes=68, ok=true, category=0, code=0, sub_code=0
+[2026-12-31T15:05:20.540+00:00](7724|2420)[I][local_runtime_module.cpp:185] tool install source state updated, sandbox_switch=true, enabled=true, tool_count=4, health_record_count=0, config_version_len=19
+[2026-12-31T15:05:26.308+00:00](7724|2420)[I][local_runtime_module.cpp:139] runtime policy updated, probe_enabled=true, background_limit=256, user_env_timeout_ms=60000, runtime_probe_timeout_ms=90000, probe_startup_timeout_ms=40000

@@ -1,0 +1,46 @@
+
+Entry                                                             Name                                                              Data
+-----                                                             ----                                                              ----
+www.doubao.com                                                    www.doubao.com                                                    www.doubao.com.bytedns3.com
+www.doubao.com                                                    www.doubao.com.bytedns3.com                                       www.doubao.com.c.dsa.cdnbuild.net
+www.doubao.com                                                    www.doubao.com.c.dsa.cdnbuild.net                                 l7-online-creative-global-v6.s.dsa.cdnbuild.net
+www.doubao.com                                                    l7-online-creative-global-v6.s.dsa.cdnbuild.net                   98.96.213.145
+www.doubao.com                                                    l7-online-creative-global-v6.s.dsa.cdnbuild.net                   98.96.242.53
+edu.ntp.org.cn                                                    edu.ntp.org.cn                                                    120.197.116.202
+edu.ntp.org.cn                                                    edu.ntp.org.cn                                                    202.118.1.130
+edu.ntp.org.cn                                                    edu.ntp.org.cn                                                    116.13.10.10
+edu.ntp.org.cn                                                    edu.ntp.org.cn                                                    202.112.31.197
+edu.ntp.org.cn                                                    edu.ntp.org.cn                                                    202.112.29.82
+edu.ntp.org.cn                                                    edu.ntp.org.cn                                                    202.118.1.81
+runnervm8z2it.dseg3sy5hbjujonnysed2u5fse.gx.internal.cloudapp.net                                                                   
+runnervm8z2it.dseg3sy5hbjujonnysed2u5fse.gx.internal.cloudapp.net runnervm8z2it.dseg3sy5hbjujonnysed2u5fse.gx.internal.cloudapp.net 10.1.0.196
+cn.ntp.org.cn                                                     cn.ntp.org.cn                                                     120.197.116.202
+runnervm8z2it                                                     runnervm8z2it                                                     runnervm8z2it.dseg3sy5hbjujonnysed2u5fse.gx.internal.cloudapp.net
+time1.cloud.tencent.com                                           time1.cloud.tencent.com                                           119.28.230.190
+196.0.1.10.in-addr.arpa                                           196.0.1.10.in-addr.arpa.                                          runnervm8z2it.dseg3sy5hbjujonnysed2u5fse.gx.internal.cloudapp.net
+dig.bdurl.net                                                     dig.bdurl.net                                                     dig.bdurl.net.w.cdngslb.com
+dig.bdurl.net                                                     dig.bdurl.net.w.cdngslb.com                                       dig.bdurl.net.queniuyk.com
+dig.bdurl.net                                                     dig.bdurl.net.queniuyk.com                                        8.45.176.210
+dig.bdurl.net                                                     dig.bdurl.net.queniuyk.com                                        8.45.176.211
+dig.bdurl.net                                                     dig.bdurl.net.queniuyk.com                                        8.45.176.212
+dig.bdurl.net                                                     dig.bdurl.net.queniuyk.com                                        8.45.176.205
+dig.bdurl.net                                                     dig.bdurl.net.queniuyk.com                                        8.45.176.206
+dig.bdurl.net                                                     dig.bdurl.net.queniuyk.com                                        8.45.176.207
+dig.bdurl.net                                                     dig.bdurl.net.queniuyk.com                                        8.45.176.208
+dig.bdurl.net                                                     dig.bdurl.net.queniuyk.com                                        8.45.176.209
+mssdk.bytedance.com                                               mssdk.bytedance.com                                               mssdk.bytedance.com.bytedns1.com
+mssdk.bytedance.com                                               mssdk.bytedance.com.bytedns1.com                                  mssdk.bytedance.com.w.cdngslb.com
+mssdk.bytedance.com                                               mssdk.bytedance.com.w.cdngslb.com                                 mssdk.bytedance.com.queniukw.com
+mssdk.bytedance.com                                               mssdk.bytedance.com.queniukw.com                                  163.181.60.202
+mssdk.bytedance.com                                               mssdk.bytedance.com.queniukw.com                                  163.181.60.203
+mssdk.bytedance.com                                               mssdk.bytedance.com.queniukw.com                                  163.181.60.204
+mssdk.bytedance.com                                               mssdk.bytedance.com.queniukw.com                                  163.181.60.205
+mssdk.bytedance.com                                               mssdk.bytedance.com.queniukw.com                                  163.181.60.206
+mssdk.bytedance.com                                               mssdk.bytedance.com.queniukw.com                                  163.181.60.208
+mssdk.bytedance.com                                               mssdk.bytedance.com.queniukw.com                                  155.102.177.57
+mssdk.bytedance.com                                               mssdk.bytedance.com.queniukw.com                                  163.181.60.201
+wss100-normal.doubao.com                                          wss100-normal.doubao.com                                          direct.frontier-doubao-broker-v4.lf.bytelb.net
+wss100-normal.doubao.com                                          direct.frontier-doubao-broker-v4.lf.bytelb.net                    122.14.229.150
+ntp1.aliyun.com                                                   ntp1.aliyun.com                                                   ntp1.aliyun.com.gds.alibabadns.com
+ntp1.aliyun.com                                                   ntp1.aliyun.com.gds.alibabadns.com                                118.31.40.99
+

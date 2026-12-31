@@ -1,0 +1,26 @@
+[ {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@7dfbffb1cc4581a26abd0057b0a8b36695607ae1/inspector.html?ws=127.0.0.1:9222/devtools/page/4BB933764B206CC931AFA166FE0FF530",
+   "id": "4BB933764B206CC931AFA166FE0FF530",
+   "title": "豆包",
+   "type": "page",
+   "url": "doubao://doubao-launcher/chat?viewId=101",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/page/4BB933764B206CC931AFA166FE0FF530"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@7dfbffb1cc4581a26abd0057b0a8b36695607ae1/inspector.html?ws=127.0.0.1:9222/devtools/page/D44E3ED2D732C36BA151129C98641939",
+   "id": "D44E3ED2D732C36BA151129C98641939",
+   "title": "doubao://doubao-background",
+   "type": "page",
+   "url": "doubao://doubao-background/",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/page/D44E3ED2D732C36BA151129C98641939"
+}, {
+   "description": "",
+   "devtoolsFrontendUrl": "https://chrome-devtools-frontend.appspot.com/serve_rev/@7dfbffb1cc4581a26abd0057b0a8b36695607ae1/inspector.html?ws=127.0.0.1:9222/devtools/page/E7DBA3C0585A7770D1FB9E04D19832F5",
+   "id": "E7DBA3C0585A7770D1FB9E04D19832F5",
+   "title": "豆包",
+   "type": "page",
+   "url": "doubao://doubao-chat/chat",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/page/E7DBA3C0585A7770D1FB9E04D19832F5"
+} ]
+

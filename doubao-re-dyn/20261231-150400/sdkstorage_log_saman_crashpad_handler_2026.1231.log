@@ -1,0 +1,7 @@
+[1231/150516.614:INFO:aha\third_party\crashpad\handler\handler_main_saman.cc(195):crashpad-handler] HandlerMainSaman::Initialized begin
+[1231/150516.622:INFO:aha\third_party\crashpad\handler\handler_main_saman.cc(307):crashpad-handler] HandlerMainSaman::Initialized end
+[1231/150516.623:INFO:aha\components\agent_infra\agent_infra_crash_dump_monitor.cc(49):crashpad-handler] [agent_infra] crash dump monitor started, startup_delay_min=1, interval_hours=1, dir=sdk_dumps, reports_dir=agent_infra_report
+[1231/150552.158:INFO:aha\third_party\crashpad\handler\handler_main_saman.cc(195):crashpad-handler] HandlerMainSaman::Initialized begin
+[1231/150552.167:INFO:aha\third_party\crashpad\handler\handler_main_saman.cc(307):crashpad-handler] HandlerMainSaman::Initialized end
+[1231/150552.169:INFO:aha\components\agent_infra\agent_infra_crash_dump_monitor.cc(49):crashpad-handler] [agent_infra] crash dump monitor started, startup_delay_min=1, interval_hours=1, dir=sdk_dumps, reports_dir=agent_infra_report
+[1231/150652.169:INFO:aha\components\agent_infra\agent_infra_crash_dump_monitor.cc(83):crashpad-handler] [agent_infra] crash dump scan completed, pending_count=0
