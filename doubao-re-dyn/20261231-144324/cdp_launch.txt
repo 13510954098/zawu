@@ -1,0 +1,2 @@
+launched pid=6380
+cdp_ok=True after 0s

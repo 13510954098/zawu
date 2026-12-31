@@ -1,0 +1,935 @@
+
+FullName                                                                                                               Length    LastWriteTime
+--------                                                                                                               ------    -------------
+D:\a\zawu\zawu\app_extracted\aha_doctor                                                                                          12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\av                                                                                                  12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop                                                                                       12/21/2026 10:35:14 AM
+D:\a\zawu\zawu\app_extracted\effects                                                                                             12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\launcher                                                                                            12/21/2026 10:35:27 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents                                                                                   12/21/2026 10:35:22 AM
+D:\a\zawu\zawu\app_extracted\locales                                                                                             12/21/2026 10:35:21 AM
+D:\a\zawu\zawu\app_extracted\model                                                                                               12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\mule_remote                                                                                         12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\pip                                                                                                 12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES                                                                                          12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\sbox                                                                                                12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\sdks                                                                                                12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource                                                                                  12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\terminal_conpty                                                                                     12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk                                                                                              12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\147.0.7727.149.manifest                                                                   228       12/14/2026 8:13:22 PM
+D:\a\zawu\zawu\app_extracted\agent_infra.dll                                                                           10960272  12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\aha_net.dll                                                                               2826640   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\aha_vod_upload_wrapper.dll                                                                1035152   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\audioeffect.dll                                                                           13942672  12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\avcodec-61.dll                                                                            7804304   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\avfilter-10.dll                                                                           5626768   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\avformat-61.dll                                                                           3366288   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\avutil-59.dll                                                                             1449360   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\bdticket.dll                                                                              1629584   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\bytertc_nico_extension.dll                                                                582544    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\bytertc_vp8codec_extension.dll                                                            3950992   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\bytevc0.dll                                                                               808336    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\cccreator.dll                                                                             87106448  12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\concrt140.dll                                                                             322672    12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\d3dcompiler_47.dll                                                                        4741488   1/26/2026 10:18:40 PM
+D:\a\zawu\zawu\app_extracted\deviceregister_shared.dll                                                                 300944    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\doctor_sdk.dll                                                                            605072    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\doubao_100_percent.pak                                                                    4469739   12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\doubao_200_percent.pak                                                                    5658479   12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\Doubao_browser_proxy.exe                                                                  2405776   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\Doubao_elf.dll                                                                            2833808   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\Doubao_proxy.exe                                                                          2276240   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\doubao_wer_lite.dll                                                                       165776    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\Doubao_wer.dll                                                                            121744    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\doubao-code.ico                                                                           35931     12/14/2026 11:23:06 AM
+D:\a\zawu\zawu\app_extracted\doubao-markdown.ico                                                                       30350     12/14/2026 11:23:06 AM
+D:\a\zawu\zawu\app_extracted\Doubao.dll                                                                                343556496 12/21/2026 10:35:32 AM
+D:\a\zawu\zawu\app_extracted\Doubao.exe                                                                                5342608   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\DoubaoLinkRouter.exe                                                                      2951056   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\DoubaoMMT.dll                                                                             10776976  12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\dxcompiler.dll                                                                            25702800  12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\dxil.dll                                                                                  1509760   1/26/2026 10:18:44 PM
+D:\a\zawu\zawu\app_extracted\ffmpeg_cc.dll                                                                             464784    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\ffmpeg.dll                                                                                3091344   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\file_search_host.exe                                                                      3108240   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\file_utils_host.exe                                                                       5123984   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\First Run                                                                                 8         12/14/2026 11:13:14 AM
+D:\a\zawu\zawu\app_extracted\ghelper.exe                                                                               4163472   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\icon_file-csv-v2_colorful.ico                                                             42505     12/14/2026 11:23:06 AM
+D:\a\zawu\zawu\app_extracted\icon_file-excel-v2_colorful.ico                                                           42641     12/14/2026 11:23:06 AM
+D:\a\zawu\zawu\app_extracted\icon_file-ppt-v2_colorful.ico                                                             35799     12/14/2026 11:23:06 AM
+D:\a\zawu\zawu\app_extracted\icon_file-word-v2_colorful.ico                                                            39822     12/14/2026 11:23:06 AM
+D:\a\zawu\zawu\app_extracted\icon.ico                                                                                  128048    12/14/2026 7:17:06 PM
+D:\a\zawu\zawu\app_extracted\icudt72.dll                                                                               15248     12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\icudtl.dat                                                                                10823952  12/14/2026 11:15:34 AM
+D:\a\zawu\zawu\app_extracted\icuin72.dll                                                                               2246544   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\icuuc72.dll                                                                               1767824   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\image_viewer_icon.png                                                                     12412     12/14/2026 11:23:06 AM
+D:\a\zawu\zawu\app_extracted\jazz.dll                                                                                  1394064   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\lark_settings                                                                             2323964   12/21/2026 10:18:04 AM
+D:\a\zawu\zawu\app_extracted\lib_lightgbm.dll                                                                          3660176   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\libbytevc1enc.dll                                                                         3164560   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\libEGL.dll                                                                                515984    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\libGLESv2.dll                                                                             7866768   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\liblark_resource_encrypt.dll                                                              611728    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\liblark.dll                                                                               203607440 12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\libsimplelog.dll                                                                          349584    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\libvecrptor.dll                                                                           105360    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\libvpl.dll                                                                                494480    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\logifier_retrieval.dll                                                                    1863568   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\Logo.png                                                                                  47692     12/14/2026 11:13:16 AM
+D:\a\zawu\zawu\app_extracted\manifest.json                                                                             6219      12/21/2026 10:27:24 AM
+D:\a\zawu\zawu\app_extracted\mcp_helper.dll                                                                            18787216  12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\metasecml.dll                                                                             5620600   12/14/2026 11:19:54 AM
+D:\a\zawu\zawu\app_extracted\Microsoft.WindowsAppRuntime.Bootstrap.dll                                                 193464    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\msvcp140_codecvt_ids.dll                                                                  21536     4/3/2024 9:56:18 AM
+D:\a\zawu\zawu\app_extracted\msvcp140.dll                                                                              575568    1/17/2025 11:52:00 PM
+D:\a\zawu\zawu\app_extracted\omni_av_c.dll                                                                             9414032   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\openh264-4.dll                                                                            1328528   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\pb_server.desc                                                                            2326118   12/14/2026 11:13:02 AM
+D:\a\zawu\zawu\app_extracted\pb.desc                                                                                   1814493   12/21/2026 10:17:52 AM
+D:\a\zawu\zawu\app_extracted\pc_push.dll                                                                               24207248  12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\pip_main.exe                                                                              3212176   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\pip_remote.dll                                                                            1499024   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\pip_sdk.dll                                                                               1914768   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\pthreadVC2-mt.dll                                                                         469904    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\pthreadVC2.dll                                                                            96656     12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\push_detect.exe                                                                           191376    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\repair.exe                                                                                5176720   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\resources.pak                                                                             14762134  12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\RTCFFmpeg.dll                                                                             7121296   12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\secure-proxy-ipc32.dll                                                                    536952    12/14/2026 11:19:22 AM
+D:\a\zawu\zawu\app_extracted\secure-proxy-ipc64.dll                                                                    704376    12/14/2026 11:19:22 AM
+D:\a\zawu\zawu\app_extracted\secure-proxy-runtime.dll                                                                  8198520   12/14/2026 11:19:22 AM
+D:\a\zawu\zawu\app_extracted\shellext.dll                                                                              501136    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\shellextcore.dll                                                                          798608    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\simplelog.dll                                                                             349584    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\SmallLogo.png                                                                             16543     12/14/2026 11:13:16 AM
+D:\a\zawu\zawu\app_extracted\sscronet.dll                                                                              10131856  12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\swresample-5.dll                                                                          200080    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\swscale-8.dll                                                                             854416    12/21/2026 10:35:30 AM
+D:\a\zawu\zawu\app_extracted\ttdaemon.exe                                                                              277392    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\ttwinrt.dll                                                                               84880     12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\update.exe                                                                                2714000   12/21/2026 10:35:32 AM
+D:\a\zawu\zawu\app_extracted\vcomp140.dll                                                                              192112    12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\vcruntime140_1.dll                                                                        49776     1/17/2025 11:52:00 PM
+D:\a\zawu\zawu\app_extracted\vcruntime140.dll                                                                          120400    1/17/2025 11:52:00 PM
+D:\a\zawu\zawu\app_extracted\veuetsdkwrapper.dll                                                                       193424    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\vk_swiftshader_icd.json                                                                   106       12/14/2026 7:25:48 PM
+D:\a\zawu\zawu\app_extracted\vk_swiftshader.dll                                                                        5454736   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\voixcap.dll                                                                               2256272   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\VolcEngineRTC.dll                                                                         49582480  12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\vulkan-1.dll                                                                              952208    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config                                                                                   12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\resources                                                                                12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\aha_doctor.exe                                                                 9608592   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\applogrs.dll                                                                   841616    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\perfctrl.dll                                                                   301720    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\task_host.exe                                                                  410000    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\xperf.exe                                                                      436880    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs                                                                             12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\3partyAppDetect.dat                                                     168431    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\BrandDetect.dat                                                         101325    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\BrowserPlugin.dat                                                       451       12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\ModuleDetect.dat                                                        76014     12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\SoftwareDetect.dat                                                      19842     12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Alpha_RSA_GlobalSign Root CA - R6                                           12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Alpha_RSA_GlobalSign Root R46                                               12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Digicert_ECC_DigiCert Global Root G3                                        12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Digicert_ECC_DigiCert TLS ECC P384 Root G5                                  12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Digicert_RSA_DigiCert Global Root G2                                        12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Digicert_RSA_DigiCert TLS RSA4096 Root G5                                   12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Globbalsign_ECC_GlobalSign ECC Root CA - R5                                 12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Globbalsign_ECC_GlobalSign Root E46                                         12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Globbalsign_RSA_GlobalSign Root CA - R3                                     12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Globbalsign_RSA_GlobalSign Root R46                                         12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Sectigo_ECC_Sectigo Public Server Authentication Root E46                   12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\Sectigo_RSA_Sectigo Public Server Authentication Root R46                   12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\vTrus_RSA_Certum Trusted Network CA                                         12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\vTrus_RSA_Certum Trusted Root CA                                            12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\DigiCert Global Root G2.crt                                       914       12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\DigiCert Global Root G3.crt                                       579       12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\config\certs\GlobalSign.crt                                                    867       12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\resources\lang                                                                           12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\resources\themes                                                                         12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\resources\lang\en_US                                                                     12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\resources\lang\ja_JP                                                                     12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\resources\lang\zh_CN                                                                     12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\resources\themes\doctor                                                                  12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\resources\themes\public                                                                  12/21/2026 10:35:14 AM
+D:\a\zawu\zawu\app_extracted\aha_doctor\resources\themes\global.xml                                                    24837     12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\av\domains                                                                                          12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\av\model                                                                                            12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\av\domains\mmt_server_domains_prod.json                                                   400       12/14/2026 11:20:16 AM
+D:\a\zawu\zawu\app_extracted\av\domains\mmt_server_domains_test.json                                                   370       12/14/2026 11:20:16 AM
+D:\a\zawu\zawu\app_extracted\av\model\advance_6k_kalman_fp16_res_for_asr_v4.model                                      679972    12/14/2026 11:20:16 AM
+D:\a\zawu\zawu\app_extracted\av\model\advance_6k_kalman_fp16_res_for_asr_v5.1.model                                    680060    12/14/2026 11:20:16 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\AhaMuleLocalSDK.dll                                                         6670736   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\cllamaengine.dll                                                            22360976  12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\libcrypto-3-x64.dll                                                         5282704   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\libssl-3-x64.dll                                                            879504    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\LogTransport.dll                                                            2231184   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\openh264-4.dll                                                              1328528   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\pthreadVC2-mt.dll                                                           469904    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\RTCFFmpeg.dll                                                               5832080   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\sdkreporter.dll                                                             1382800   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\cloud-desktop\zlib1.dll                                                                   102288    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\effects\blur_background                                                                             12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty                                                                               12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle                                                                               12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect                                                                            12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border                                                                            12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\AmazingFeature                                                              12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\algorithmConfig.json                                              1050      12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\config.json                                                       341       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\AmazingFeature\material                                                     12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\AmazingFeature\mesh                                                         12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\AmazingFeature\rt                                                           12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\AmazingFeature\texture                                                      12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\AmazingFeature\xshader                                                      12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\AmazingFeature\content.json                                       95        12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\AmazingFeature\main.scene                                         1925      12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\blur_background\AmazingFeature\sticker.config                                     235       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\big_eye                                                                       12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\microdermabrasion                                                             12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\thin_face                                                                     12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\whitening                                                                     12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\big_eye\AmazingFeature                                                        12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\big_eye\algorithmConfig.json                                        983       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\big_eye\config.json                                                 532       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\microdermabrasion\AmazingFeature                                              12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\microdermabrasion\algorithmConfig.json                              1094      12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\microdermabrasion\config.json                                       702       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\thin_face\amazingfeature                                                      12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\thin_face\config.json                                               253       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\whitening\AmazingFeature_3                                                    12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\whitening\algorithmConfig.json                                      1327      12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_beauty\whitening\config.json                                               442       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998                                                           12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\algorithmConfig.json                                                410       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\config.json                                                         298       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998\lua                                                       12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998\material                                                  12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998\mesh                                                      12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998\rt                                                        12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998\xshader                                                   12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998\algorithmConfig.json                            410       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998\content.json                                    145       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998\main.scene                                      2084      12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_circle\AmazingFeature_2998\sticker.config                                  276       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998                                                        12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\config.json                                                      259       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998\lua                                                    12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998\material                                               12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998\mesh                                                   12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998\rt                                                     12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998\xshader                                                12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998\algorithmConfig.json                         394       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998\content.json                                 125       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998\main.scene                                   2104      12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\camera_roundrect\AmazingFeature_2998\sticker.config                               275       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998                                                        12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\algorithmConfig.json                                             363       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\config.json                                                      280       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\lua                                                    12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\material                                               12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\mesh                                                   12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\rt                                                     12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\xshader                                                12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\algorithmConfig.json                         410       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\content.json                                 125       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\lua-meta.json                                2         12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\LuaRTTI.MarkGen.lua                          0         12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\main.scene                                   2086      12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\effects\roundrect_border\AmazingFeature_2998\sticker.config                               276       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\launcher\Doubao.exe                                                                       1687880   12/21/2026 10:32:32 AM
+D:\a\zawu\zawu\app_extracted\launcher\uninstall.exe                                                                    2315080   12/21/2026 10:32:32 AM
+D:\a\zawu\zawu\app_extracted\locales\af.pak                                                                            568856    12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\locales\am.pak                                                                            906457    12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\locales\ar.pak                                                                            1008920   12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\locales\bg.pak                                                                            1033693   12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\locales\bn.pak                                                                            1315304   12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\locales\ca.pak                                                                            643670    12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\locales\cs.pak                                                                            656105    12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\locales\da.pak                                                                            599841    12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\locales\de.pak                                                                            648403    12/21/2026 10:26:50 AM
+D:\a\zawu\zawu\app_extracted\locales\el.pak                                                                            1132935   12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\en-GB.pak                                                                         518773    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\en-US.pak                                                                         523670    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\es-419.pak                                                                        631021    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\es.pak                                                                            628171    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\et.pak                                                                            577143    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\fa.pak                                                                            931396    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\fi.pak                                                                            583601    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\fil.pak                                                                           660685    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\fr.pak                                                                            684614    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\gu.pak                                                                            1307066   12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\he.pak                                                                            822647    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\hi.pak                                                                            1391711   12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\hr.pak                                                                            636036    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\hu.pak                                                                            679936    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\id.pak                                                                            566037    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\it.pak                                                                            625812    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\ja.pak                                                                            755151    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\kn.pak                                                                            1487711   12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\ko.pak                                                                            642818    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\lt.pak                                                                            689381    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\lv.pak                                                                            686714    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\ml.pak                                                                            1535513   12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\mr.pak                                                                            1276913   12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\ms.pak                                                                            595042    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\nb.pak                                                                            571098    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\nl.pak                                                                            594348    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\pl.pak                                                                            661555    12/21/2026 10:26:52 AM
+D:\a\zawu\zawu\app_extracted\locales\pt-BR.pak                                                                         619312    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\pt-PT.pak                                                                         625231    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\ro.pak                                                                            646075    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\ru.pak                                                                            1061289   12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\sk.pak                                                                            666913    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\sl.pak                                                                            639054    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\sr.pak                                                                            974713    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\sv.pak                                                                            576438    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\sw.pak                                                                            608653    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\ta.pak                                                                            1531816   12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\te.pak                                                                            1415787   12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\th.pak                                                                            1207191   12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\tr.pak                                                                            618916    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\uk.pak                                                                            1057461   12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\ur.pak                                                                            916429    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\vi.pak                                                                            736517    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\zh-CN.pak                                                                         531196    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\locales\zh-TW.pak                                                                         525989    12/21/2026 10:26:54 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps                                                                              12/21/2026 10:35:22 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\biz                                                                               12/21/2026 10:35:23 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions                                                                        12/21/2026 10:35:27 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\doubao-office                                                                12/21/2026 10:35:22 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\entry-audio-recorder                                                         12/21/2026 10:35:22 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\entry-main                                                                   12/21/2026 10:35:22 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\entry-moa                                                                    12/21/2026 10:35:22 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\office-runtime-worker                                                        12/21/2026 10:35:22 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\8485c99ecf006386.wasm                                              36677     12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\env.json                                                           145       12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\doubao-office\current_version                                      6         12/21/2026 10:18:24 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\doubao-office\doubao_office.pak                                    118081971 12/21/2026 10:18:44 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\doubao-office\lark_export.dll                                      54521744  12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\doubao-office\main.js                                              2921857   12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\doubao-office\manifest.json                                        270       12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\doubao-office\office_version                                       216       12/21/2026 10:17:56 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\entry-audio-recorder\main.js                                       1873264   12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\entry-audio-recorder\manifest.json                                 102       12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\entry-main\main.js                                                 1388631   12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\entry-main\manifest.json                                           92        12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\entry-moa\main.js                                                  3399256   12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\entry-moa\manifest.json                                            91        12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\office-runtime-worker\slides-runtime                                         12/21/2026 10:35:22 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\office-runtime-worker\editor_server_version                        13        12/21/2026 10:18:24 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\office-runtime-worker\editor-server.dll                            152464    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\office-runtime-worker\editor-server.exe                            5997968   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\office-runtime-worker\main.js                                      5577107   12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\office-runtime-worker\manifest.json                                103       12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\apps\office-runtime-worker\word-image.dylib                             67344     12/21/2026 10:17:46 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\biz\ahalets                                                                       12/21/2026 10:35:23 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\biz\biz.pak                                                             213164089 12/21/2026 10:20:56 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\biz\env.json                                                            145       12/21/2026 10:17:52 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\biz\ahalets\doubao                                                                12/21/2026 10:35:23 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\biz\ahalets\office                                                                12/21/2026 10:35:23 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views                                                               12/21/2026 10:35:27 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\rpa-component-extension                                                12/21/2026 10:35:27 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments                                                           12/21/2026 10:35:21 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\_locales                                                      12/21/2026 10:35:27 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\assets                                                        12/21/2026 10:35:23 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\configs                                                       12/21/2026 10:35:23 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\static                                                        12/21/2026 10:35:27 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\deploy.yml                                          611       12/21/2026 10:17:42 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\env.json                                            145       12/21/2026 10:17:44 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\manifest.json                                       2869      12/21/2026 10:17:42 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\modern.config.json                                  15697     12/21/2026 10:17:42 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\options.html                                        1693      12/21/2026 10:17:42 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\popup.html                                          669       12/21/2026 10:17:44 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\route.json                                          1600      12/21/2026 10:17:44 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\side_panel.html                                     2740      12/21/2026 10:17:42 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\stats.meta.json                                     4175      12/21/2026 10:17:44 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\ai-views\translate-settings.html                             909       12/21/2026 10:17:42 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\rpa-component-extension\icons                                          12/21/2026 10:35:27 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\rpa-component-extension\background.js                        350376    12/14/2026 11:13:02 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\rpa-component-extension\manifest.json                        1333      12/14/2026 11:13:02 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\rpa-component-extension\popup.html                           4907      12/14/2026 11:13:02 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\rpa-component-extension\popup.js                             19810     12/14/2026 11:13:02 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\icons                                                     12/21/2026 10:35:21 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\verifycenter                                              12/21/2026 10:35:21 AM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\005ec742121f8025.svg                            861       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\00f8ceaedb52a3bf.png                            3175      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\017960ec92f3da01.png                            78648     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\050ffa0fea8a2340.svg                            1502      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\05b7366f77e6a21a.svg                            1273      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\08c89623337149dc.svg                            2569      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\0b62ce3524ef88cc.svg                            2569      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\0b7a672a99afa81a.png                            20268     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\0bc6d1b75051ba71.png                            466       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1042.js                                         8853      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\104df1261311ee5a.png                            24287     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1060.js                                         306       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1112.css                                        10446     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1112.js                                         33518     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1153.js                                         393       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1204.js                                         4377      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1238.js                                         218       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1338.js                                         10059     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1355.js                                         4864      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1412.css                                        65402     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1412.js                                         98666     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1418.js                                         265       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1480.js                                         396       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1523.js                                         69279     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1559.js                                         396       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1578.js                                         8349      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1648.js                                         8397      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1756.css                                        8162      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1756.js                                         171       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1766.css                                        3793      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1766.js                                         3567      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\17b56a627c99f8b0.svg                            937       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\17bb4c547ca5f6ab.svg                            1341      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1844.js                                         6755      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\187a7f5cc6d57fb1.module.wasm                    49104     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1905.js                                         308       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1917.js                                         4320      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1919.js                                         599       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1955.js                                         214       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1996.js                                         10161     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1a280ad0b1a9fb42.png                            59738     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1d081c117d1e5b4d.svg                            2557      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1e54ae77682bfcc4.svg                            590       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1f06eea08de0d886.svg                            1809      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1f7f38c258d2c0b3.png                            665593    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\1ff82a4f6b9b4771.svg                            861       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2073.js                                         11563     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2115.js                                         7945      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2127.js                                         1138      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2139.js                                         256       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2150.js                                         4971      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\216a01b5eaa0a0da.svg                            6996      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2240.js                                         669       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2267.js                                         1060      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\22b81aed99d08064.svg                            3589      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\231.js                                          4554      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2310.js                                         580       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\24.js                                           117747    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2454.js                                         668       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\246.js                                          7954      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2523.js                                         614       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2552.js                                         8367      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2612.js                                         45794     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2634.js                                         617       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2704.js                                         6307      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2713.js                                         8399      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2716.js                                         400       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2820.js                                         8349      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2821.js                                         197       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2836.css                                        1256      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2836.js                                         553754    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2909.js                                         214       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2910.js                                         319       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2948.js                                         8293      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2954.js                                         436       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2d0298075b74a31e.svg                            1725      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\2e35f30e4817f094.svg                            1080      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3012.js                                         4726      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3109.js                                         368       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3271.js                                         5561      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3338.js                                         4832      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3344.js                                         9139      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\339.js                                          120207    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3590a544d9a696da.png                            23468     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3605.js                                         1137      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3692.js                                         663       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3706.js                                         17677     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\37669427fa2c116c.svg                            1679      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3806.js                                         398       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\383.js                                          8398      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3916.js                                         8251      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3927.js                                         8742      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\3945.js                                         7373      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\403.js                                          113503    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4066.js                                         332       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4210.js                                         10208     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4286.js                                         407       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\42e6443b3d4433e9.png                            18312     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4326.js                                         204       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4351.js                                         410       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\438.js                                          254       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4396.js                                         419       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4463.js                                         6611      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4477.js                                         5373      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4482.js                                         7196      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4519.js                                         256       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4555.js                                         8177      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4573.js                                         401       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4579.js                                         17507     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4663.js                                         6599      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4716.js                                         9838      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4759.js                                         599       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4774.js                                         8399      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\477852e9f07a0a32.png                            16840     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4819.js                                         2060      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4835.js                                         6527      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4836.js                                         628       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4854.js                                         8317      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4908.js                                         5000      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4910.js                                         395       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4932.js                                         8040      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4d599042be79d7e2.png                            34036     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\4e29f8577ec83415.svg                            1080      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5050.js                                         11759     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5092.js                                         229       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5126.js                                         5379      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5159.js                                         9251      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5233.js                                         211863    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5289.js                                         7364      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5332.js                                         17627     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5338.js                                         8223      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5369.css                                        8782      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5369.js                                         45231     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\536c8a003f2a5043.png                            24943     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5372.js                                         2062      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\537d8a319f68f37d.svg                            812       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5391.js                                         7323      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5394.js                                         396       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5410.js                                         8244      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5529019703677ba6.png                            17959     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5591.js                                         7313      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5594.js                                         279       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\55e116969805bd5d.png                            15355     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5617.js                                         367       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5838.js                                         858       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5868.js                                         641       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5924.js                                         8349      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5973df4a5928b23c.svg                            777       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5985.js                                         3339      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5988.js                                         8273      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5b3e899056a03683.png                            21195     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\5bb0863bcda89517.svg                            1076      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6058.js                                         394       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6084.js                                         7318      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\624.js                                          10008     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6276.js                                         8803      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6317.js                                         8348      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6593.js                                         7995      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\65b45402cd35f8e3.svg                            2661      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6621.js                                         9200      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6630.js                                         8297      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6636.js                                         7392      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6647.js                                         8014      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6729.js                                         7812      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\67b086c95c7960f2.svg                            1834      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\68.js                                           609       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\690.js                                          194       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\692.js                                          11808     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6d6051a27e4123c8.png                            23300     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\6e936f1825e1e446.svg                            1721      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7007.js                                         325       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7180.js                                         396       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7203.js                                         229       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\727.js                                          12043     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7275.js                                         7173      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\72810fef4e545ab0.svg                            6885      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7287.js                                         632       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7361.js                                         322       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7370.js                                         8397      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7423.js                                         8349      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7518.css                                        1986      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7518.js                                         1409      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7552.js                                         421       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7556.js                                         613       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7574.js                                         7369      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7614.js                                         279       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7615.js                                         319       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7619.js                                         212273    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7652.js                                         7080      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7687.js                                         817       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\76fc9157a6ffe1e6.svg                            681       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7729.js                                         393       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7770.js                                         11072     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7812.js                                         8399      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\7c3ce0a0568ed4f9.svg                            937       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8038.js                                         626       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\804d95e8ce2a0d97.svg                            928       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8058.js                                         7279      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8158.js                                         396       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8233.js                                         1755      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\829a2c3ab2b385ef.svg                            2381      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\838.js                                          8396      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8409.js                                         393       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8412.js                                         4826      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8472.js                                         66717     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8474.js                                         8349      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\853.js                                          8791      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8545.js                                         396       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8589.js                                         8227      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\86393d367e2113bf.svg                            4507      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\867.js                                          4206      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8726.js                                         8090      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8742.js                                         29726     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8745.js                                         319       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\87ea1f42878ee1a0.svg                            709       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8838.js                                         282       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8972.js                                         402       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\899e7ca3c339ce5d.png                            21523     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8a8f60ada9ff9967.svg                            777       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\8ce81f45fc14b2d3.png                            17997     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9037.js                                         6513      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9047.js                                         337       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9122.js                                         627       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9124.js                                         7904      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9125.js                                         395       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9178.js                                         7115      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9226.js                                         695       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\92a222eebc60aa7b.svg                            1273      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9341.js                                         7661      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\93d0772d53dd98f1.png                            52287     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9442.js                                         417       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9474.js                                         624       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9487.js                                         4353      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\94f747ce21dabd52.svg                            590       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\967aa504de792042.svg                            1280      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9702.js                                         265       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9719.js                                         4263      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\973.js                                          627       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9739.js                                         467       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9795.css                                        238439    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9795.js                                         2670161   12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9854.js                                         396       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9906.js                                         4796      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9936.js                                         8349      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9979.css                                        2974      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9979.js                                         3570      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9aa6d7b421fe96d3.png                            68751     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9cd0afef2f64dcb0.svg                            1721      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\9df2987d35b83d36.png                            17389     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\a40e2d65dfadf32f.png                            24825     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\a7ec21f3c0ffda50.svg                            928       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\a8ac815a3d390aaf.svg                            5208      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\a97186472159959f.png                            679       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\ac4219f7d535c3ed.svg                            430       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\b29b797b9759ad46.svg                            1502      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\b46e2087b6c39123.svg                            5223      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\b8bc4b4144977fe1.svg                            1679      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\background-0.1.26.js                            97412     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\biz_mention_panel.css                           23792     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\biz_mention_panel.js                            780215    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\bot_profile.css                                 11711     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\bot_profile.js                                  683320    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\c0f3be7144052342.svg                            681       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\c449dd84fb9aa91a.png                            2482      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\c5fca468f1dad24d.svg                            1389      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\c8357931e7cab08e.svg                            1341      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\cde75fd476dc0c4c.svg                            430       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\cncs_sm4_gcm_wasm.js                            2398      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\comment-realtime.js                             390511    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\comment-sdk.css                                 100982    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\common_report_tea.js                            81870     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\content.css                                     660       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\content.js                                      1200702   12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\copy-preview-styles.css                         1434      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\copy-preview-styles.js                          526       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\d01879f7c7d5fb6b.png                            545347    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\d3a5d5cc9e01c443.png                            17094     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\d486164458d5e7eb.png                            26641     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\d966fa83aa47390c.svg                            3561      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\dbca214d2d00c025.svg                            1389      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\dc4853e6cc421403.svg                            812       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\doubao_user_profile.js                          587       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\f6c728c74d80c84d.png                            57477     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\fbe13745e8881660.svg                            709       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\fd84ff798c5e03c9.svg                            1735      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\fecfd2d9e0b09218.svg                            1058      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\ff19638567aa8d60.svg                            2395      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\manifest.json                                   1886      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\profile-styles.css                              7463      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\profile-styles.js                               528       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\pure-filled-icon.js                             573949    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\reaction-styles.css                             58050     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\reaction-styles.js                              1560      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\realtime.html                                   160       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\side-panel-bootstrap.js                         456       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\side-panel-layout.css                           19371     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\side-panel-theme.css                            4469      12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\side-panel.css                                  286089    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\side-panel.js                                   8019242   12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\sidepanel.html                                  872       12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\universe-components.css                         384877    12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\universe-light.css                              48214     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\user_profile.css                                29725     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\user_profile.js                                 1008150   12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\local_webcontents\extensions\web-comments\viewer.css                                      76650     12/16/2026 7:24:28 PM
+D:\a\zawu\zawu\app_extracted\model\bach                                                                                          12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\model\mattingmodel                                                                                  12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\model\SAMI                                                                                          12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\model\skin_seg                                                                                      12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\model\ttfacemodel                                                                                   12/21/2026 10:35:17 AM
+D:\a\zawu\zawu\app_extracted\model\bach\algorithmConfig.json                                                           827       12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\model\bach\tt_c1_small_v8.0_size0.model                                                   691056    12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\model\mattingmodel\tt_matting_v15.0.model                                                 207111    12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\model\SAMI\aec44k_v1.2.model                                                              891564    12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\model\skin_seg\tt_skin_seg_v5.0.model                                                     260961    12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\model\ttfacemodel\tt_face_extra_v14.0.model                                               575554    12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\model\ttfacemodel\tt_face_v11.0.model                                                     911266    12/14/2026 12:23:40 PM
+D:\a\zawu\zawu\app_extracted\mule_remote\parfait                                                                                 12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-convert-l1-1-0.dll                                             27088     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-environment-l1-1-0.dll                                         22976     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-filesystem-l1-1-0.dll                                          22976     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-heap-l1-1-0.dll                                                22968     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-locale-l1-1-0.dll                                              22976     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-math-l1-1-0.dll                                                31144     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-private-l1-1-0.dll                                             76216     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-runtime-l1-1-0.dll                                             27064     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-stdio-l1-1-0.dll                                               27048     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-string-l1-1-0.dll                                              27048     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-time-l1-1-0.dll                                                22968     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\api-ms-win-crt-utility-l1-1-0.dll                                             22976     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\d3dcompiler_47.dll                                                            4741560   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\libcrypto-3-x64.dll                                                           5282704   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\libssl-3-x64.dll                                                              879504    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\LogTransport.dll                                                              2231184   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\msvcp140_1.dll                                                                35768     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\msvcp140_atomic_wait.dll                                                      57792     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\msvcp140.dll                                                                  643512    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\MuleApi.dll                                                                   882576    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\MuleClipboard.exe                                                             633744    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\MuleCursor.exe                                                                779152    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\MuleHost.exe                                                                  3541392   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\MuleInput.exe                                                                 825744    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\MuleIPC.dll                                                                   61328     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\MuleMonitor.exe                                                               680336    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\MuleService.exe                                                               620944    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\MuleVideo.exe                                                                 884112    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\openh264-4.dll                                                                1328528   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\pthreadVC2-mt.dll                                                             469904    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\RemoteCore.dll                                                                381840    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\RTCFFmpeg.dll                                                                 5832080   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\sdkreporter.dll                                                               1382800   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\sllamaengine.dll                                                              25176464  12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\sscronet.dll                                                                  10120080  12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\ucrtbase.dll                                                                  1362368   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\vcruntime140_1.dll                                                            50112     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\vcruntime140.dll                                                              178616    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\zlib1.dll                                                                     102288    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\parfait\announcement.txt                                                      60877     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\parfait\artifacts.json                                                        653       12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\parfait\Dbghelp.dll                                                           1915792   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\parfait\MuleHostParfaitBridge.dll                                             148880    12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\parfait\parfait_crash_handler.exe                                             1344400   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\parfait\parfait_info.txt                                                      378       12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\parfait\parfait_wer.dll                                                       23440     12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\mule_remote\parfait\parfait.dll                                                           1325968   12/14/2026 11:19:44 AM
+D:\a\zawu\zawu\app_extracted\pip\cursor-blue-white.png                                                                 19353     12/14/2026 11:16:38 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models                                                                                   12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\common_ainr.model                                                       1181671   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\crn.model                                                               265152    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\deresecho.model                                                         1507782   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\fullbandnr.model                                                        373476    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\howlnr.model                                                            375425    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\newreverbnr.model                                                       1698201   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\pdns_freq.model                                                         1487848   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\pdns_global_emb.model                                                   5476726   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\pdns_local_emb.model                                                    16625     12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\pdns_se.model                                                           3500010   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\pdns_time.model                                                         1532536   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\quality_v1.model                                                        61086     12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\reverbnr.model                                                          1697799   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\rooms_v2.model                                                          180966    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\rooms_v3.model                                                          866764    12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\RTCSDK_RES\models\speaker_encoder1.model                                                  1320810   12/14/2026 11:20:14 AM
+D:\a\zawu\zawu\app_extracted\sbox\x64                                                                                            12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\sbox\x86                                                                                            12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\sbox\sbox_sdk.dll                                                                         2826128   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sbox\x64\aiep_ipc.dll                                                                     577936    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sbox\x64\aiep_sbox.dll                                                                    791440    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sbox\x64\run_helper.exe                                                                   682384    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sbox\x86\aiep_ipc.dll                                                                     435600    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sbox\x86\aiep_sbox.dll                                                                    605072    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sbox\x86\run_helper.exe                                                                   545680    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sdks\aha_cua                                                                                        12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\sdks\computer_recording                                                                             12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\sdks\gcu_runtime                                                                                    12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\sdks\aha_cua\resources                                                                              12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\sdks\aha_cua\aha_cua.dll                                                                  8892816   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sdks\aha_cua\resources\icon                                                                         12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\sdks\computer_recording\aha_cua_record.dll                                                5443984   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sdks\computer_recording\recording_to_message.enc                                          93515     12/14/2026 8:06:36 PM
+D:\a\zawu\zawu\app_extracted\sdks\gcu_runtime\node_modules                                                                       12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\sdks\gcu_runtime\share                                                                              12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\sdks\gcu_runtime\gcu_runtime.dll                                                          768400    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\sdks\gcu_runtime\node_modules\@aha-kit                                                              12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\sdks\gcu_runtime\node_modules\.stamp                                                      0         12/14/2026 7:56:16 PM
+D:\a\zawu\zawu\app_extracted\sdks\gcu_runtime\share\licenses                                                                     12/21/2026 10:35:13 AM
+D:\a\zawu\zawu\app_extracted\sdks\gcu_runtime\share\.stamp                                                             0         12/14/2026 7:56:16 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages                                                                  12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle                                                                   12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use                                                  12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use_speedup                                          12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime                                                      12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\seed_browser_use                                                 12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\seed_computer_use                                                12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\seed_computer_use_ax                                             12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\__init__.py                            1418      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_api.py                                63197     12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_common.py                             8993      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_content.py                            23544     12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_finalizer.py                          708       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_native.py                             14040     12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_observation.py                        9839      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_profile.py                            716       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_refs.py                               1528      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_routes.py                             14705     12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_seed.py                               1289      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_snapshot.py                           30238     12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_transport.py                          9394      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_url_display.py                        1286      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use\_wire.py                               2392      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use_speedup\__init__.py                    524       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use_speedup\_api.py                        2157      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\aha_browser_use_speedup\_profile.py                    371       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\browser                                              12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\computer_use                                         12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\computer_use_ax                                      12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\modules                                              12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\transport                                            12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\__init__.py                                549       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\cell.py                                    16663     12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\debug_trace.py                             16570     12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\envelope.py                                22511     12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\finalizers.py                              749       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\gac_profile.py                             5220      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\runner.py                                  6442      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\utils.py                                   1913      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\gac_runtime\wire.py                                    5860      12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\seed_browser_use\__init__.py                           357       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\seed_browser_use\_gac_profile.py                       262       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\seed_computer_use\__init__.py                          361       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\python-packages\seed_computer_use_ax\__init__.py                       227       12/14/2026 8:13:26 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages                                                          12/21/2026 10:35:20 AM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\manifest.json                                           92142     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\base-772984f6fd3a8ae0ae7d2422cd7c2bfa.tar.zst  131956227 12/14/2026 8:14:02 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\dlc-58fd7e1cbb042f971695d0d55d686547.tar.zst   3277445   12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\dlc-77319353a8b0dadf54b0c7c39a694301.tar.zst   2996281   12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\dlc-8eb79392a0fe2f0018e1dd9b13e7fcfb.tar.zst   2378050   12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\dlc-b4616804da0eceaeb257efe77243b781.tar.zst   12570329  12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-03f46290c7650b31db23f6877d03f3f1.tar.zst 59313     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-04efc9b5e86febea5c6a36bdbdd60c8a.tar.zst 191938    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-068c872a1b2e26ca08ab0471942629a7.tar.zst 4722      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-07a16e5147205fa9fec46e9a0ce2b1b6.tar.zst 65289     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-0c8be9bfc2052546cec8b0d3975e758d.tar.zst 72460     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-1075a66d1c43ccb41f893e63da3f03ab.tar.zst 3554      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-11f4eb36ff6db00d0f777640b3399c0a.tar.zst 27152     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-162abd1b431ca8a919cb789e99bfa9ac.tar.zst 21136     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-174f78647d2675445abb44465091a2c5.tar.zst 68953     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-1992af7da09dc3993dcd4275ad8eb296.tar.zst 5035      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-19db5236a644d0c76b374cc6a6bbded6.tar.zst 77648     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-1ab5d2d9e320b5cb6a976e7576731cc5.tar.zst 24412     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-1b829dbcceed51946d1818878147c5ef.tar.zst 2216      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-1bdbbec6ffe82817bdee68671358d30c.tar.zst 4963      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-1e0e748676bf8fe7515dc4e7e29aa716.tar.zst 54339     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-1fb68bc1bcde66a1b86252d9bc03582a.tar.zst 56379     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-20e3766ad8fb124b8954c92d224c8be4.tar.zst 31667     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-21c512090f0835609fe857249c9e8b26.tar.zst 268090    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-2499d6e3547da37d2ea1002b9e1306f9.tar.zst 101419    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-253b0c7e9c12a8c01e70032d9ff9cba1.tar.zst 60222     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-26f37c02a463996a9538c52d37c4648b.tar.zst 1278796   12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-29d42b9137ed90bd0560ea8a10fd4e1b.tar.zst 6768      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-2b0a890d5f894e67129752d39ad48046.tar.zst 22014     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-301fcf4076bb4bdf56a447e46639a4db.tar.zst 192404    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-3058d93dbecb2cd4fe7e566667b1ce86.tar.zst 33194     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-307b16fb29def6301288386e52c7641f.tar.zst 69371     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-329343bb8178bc9c4c8d251defa5ffdd.tar.zst 19257     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-35c6a682b08cbf23969a4f3996d1b08f.tar.zst 31448     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-37ea8c3f1bacfc13054a4cc7ffd511c9.tar.zst 16415     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-390d66e59ec2c5cf60e44f69ed23057c.tar.zst 274727    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-3e3633a0f69eec98dafa7252ad37898c.tar.zst 1678      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-3f14ba5e0d80260db8683704daf73f62.tar.zst 16581     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-3f75caa4bb1075a7ee6cd98b7c58d1a4.tar.zst 26163     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-41d6a9accc8d38a358dca6c5a078128a.tar.zst 41414     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-4239ffc671d6a55ecbf2665a95380c0d.tar.zst 38089     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-43005462714b2c730ab50fdca8ee070b.tar.zst 167676    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-45b7a35e6e9dfb9523c14d4efab265bc.tar.zst 9779      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-4db05d9e39e42ff244bd93d5e03d881f.tar.zst 259740    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-4fd6a456371764c0b93f9d8c3fdebe7f.tar.zst 14015     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-59e7c295d58020c41e615d1fdcde503d.tar.zst 1758215   12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-5f718a4b162bb56ecc8e68531b870ce4.tar.zst 98514     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-61e549236da3532d5b06fe1a672573ae.tar.zst 30615     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-628259b5d325717a8876e78a416b9d27.tar.zst 54641     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-632c46af194e879b6e2aa89666ba17f2.tar.zst 164019    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-6426ad61894851f0dab9d5882fa93dd2.tar.zst 77716     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-66abbdc3846d4e4f6364b1ed5f738044.tar.zst 18043     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-69a90743c9a0192d11f20b164d418476.tar.zst 57410     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-69c591dcd67d2c9f25646001e8805a16.tar.zst 26648     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-6d858efc0ce8cc9896dbe9781696d31b.tar.zst 12715     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-6ee35b9114b4f89354dc98e0548ae085.tar.zst 79992     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-781d61fa6fb419d900a361a1587078c9.tar.zst 46676     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-7913f07fe14630bc5cd38d649bacdbce.tar.zst 36040     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-7accff769061dd554458712cb7a35177.tar.zst 13337     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-7ad3a972e45074b89c49e4de3a041876.tar.zst 204042    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-7c6b2168f3b73dc7ec00c8af2d6caed4.tar.zst 35758     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-8536bc98dd86420896a48427b988fddb.tar.zst 6453      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-856f7a81e44c1cb11d1fca7312785d76.tar.zst 101039    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-85aaa73b59b47992f7f84fa921f9a825.tar.zst 180640    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-898e0b4667a01156691d96fa68093e02.tar.zst 6898      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-8c180f51c18b5b1f1023085daff5d89c.tar.zst 7368      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-8c57fc3ffd781de6d0e62f2e17e9fcde.tar.zst 17755     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-9028ffad4926ec061cc2374c5fc084db.tar.zst 89425     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-907650a4060a547b901a0df342f136f4.tar.zst 930       12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-93efb7aea031e90cc196904a482cf696.tar.zst 17503     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-9484b21f4a00f2c04f15522af05fca4b.tar.zst 14070     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-9bbd9ec12e79b6459bbcdf584a002d39.tar.zst 200442    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-9c9814fd4975275d14755f28c6511484.tar.zst 89033     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-a0a7f4dbfb630b84c40471530f12d07b.tar.zst 866       12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-a0c8342143143aa9e281b218260e9046.tar.zst 2329      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-a23912d19d56fed154378624e88551d6.tar.zst 5839      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-a5cee3430682d2b2621eb3181faaa37b.tar.zst 8498      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-a6008f82914c186410c06e82b41e4c47.tar.zst 19581     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-abbf5c688b66cb2d935287c483a3a16d.tar.zst 627249    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-b3101ae5b58ac1501116822573f2293c.tar.zst 57189     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-b4b0cf06e22f1cf8cbea9ee6e62f4a82.tar.zst 215404    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-b84fc301034357851ec9749e718a92aa.tar.zst 13635     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-b92942c0fb561590fd1082918854dc1e.tar.zst 6782      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-c0eb48e3c9c1be687b8ca38b014b7751.tar.zst 25253     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-c72a5315b718b392733eddf5f92805f1.tar.zst 637962    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-c74bdf83e9b9fe3fd099eda49e1ed35d.tar.zst 5686      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-c9e83d335bf014ca501bd9e8defa0138.tar.zst 9299      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-ca032231e8a3dcee1829244675c61942.tar.zst 24997     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-cd4c23bfdeed0986bc405999b1c3189b.tar.zst 25791     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-cdc6f9d5b3363e16df8b703eaa04871c.tar.zst 30736     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-cfe997cdfc9a734f2770b994c5da008d.tar.zst 23107     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-d27463c30480a385bcf2d204e3653037.tar.zst 29860     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-d4c4a365335c97c42288ce22149a730d.tar.zst 304999    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-d4fdc5f1e3c72a28b94f8586ceb2471a.tar.zst 92787     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-d5f09c90eb58c279f1a4d985f71a4345.tar.zst 12282     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-d792a2d8ef78ab0bf8695c89d9a5c3a7.tar.zst 58469     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-de21b5e5beaf9aed67adc9c4347f1d0e.tar.zst 65021     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-e0f9025ada09bc533e2faeeb425315fd.tar.zst 6263      12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-e3e1e058a8f35e33028b08a3c3950afb.tar.zst 32903     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-e5be9a1ac0e8d52cb3301d8284479df3.tar.zst 214029    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-e67f3d021b8793e473b58e88a7d516bf.tar.zst 16293     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-eaf82f27788ed1602aa7474a13bf124e.tar.zst 28946     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-ee88a2e478b98346f6c639249b3574d7.tar.zst 55331     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-f353bbdf25e24b3f223dcd090e5dd9af.tar.zst 67037     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-f5bbc7f290e6423a38593506b98cb37a.tar.zst 120496    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-f71c01a0291efa40b6b4d9606ae75d3e.tar.zst 28067     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-f94248ae450b0a05a339f64787bfab51.tar.zst 30778     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-f9fd9abbdc48254fc3a14e12f1350531.tar.zst 266158    12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-fa95c0504542ae4ead9fe9c4181b92e5.tar.zst 1266269   12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-fc9b36effd98f003c6baef6959bbe0b6.tar.zst 26478     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\task-mode-resource\runtime-bundle\packages\skill-ff67194b04f0ded86887d77ee8d77dd2.tar.zst 28526     12/14/2026 8:14:04 PM
+D:\a\zawu\zawu\app_extracted\terminal_conpty\conpty.dll                                                                109920    12/14/2026 11:19:08 AM
+D:\a\zawu\zawu\app_extracted\terminal_conpty\OpenConsole.exe                                                           1066296   12/14/2026 11:19:08 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk\x64                                                                                          12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk\x86                                                                                          12/21/2026 10:35:19 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk\vm_sdk.dll                                                                         3124112   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk\x64\aiep_ipc.dll                                                                   578448    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk\x64\aiep_vm.dll                                                                    1224592   12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk\x64\run_helper.exe                                                                 682384    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk\x86\aiep_ipc.dll                                                                   435600    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk\x86\aiep_vm.dll                                                                    979344    12/21/2026 10:35:31 AM
+D:\a\zawu\zawu\app_extracted\vm_sdk\x86\run_helper.exe                                                                 545680    12/21/2026 10:35:31 AM
+

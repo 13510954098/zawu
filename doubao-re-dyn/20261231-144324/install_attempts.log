@@ -1,0 +1,39 @@
+=== attempt arg: /S ===
+=== attempt arg: --quiet ===
+installer exited code=0 after 24s arg=--quiet
+=== attempt arg: quiet_install ===
+=== attempt arg: /quiet ===
+installer exited code=0 after 28s arg=/quiet
+=== attempt arg: --command=quiet_install ===
+installer exited code=0 after 18s arg=--command=quiet_install
+=== attempt arg: /quiet_install ===
+--- registry scan ---
+
+HKEY_CURRENT_USER\Software\Doubao
+    LocaleName    REG_SZ    Doubao
+    InstallDir    REG_SZ    C:\Users\runneradmin\AppData\Local\Doubao\Application\
+    ExeFileName    REG_SZ    Doubao.exe
+    DataDir    REG_SZ    C:\Users\runneradmin\AppData\Local\Doubao\User Data
+
+HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\Doubao
+    DisplayName    REG_SZ    Doubao
+    UninstallString    REG_SZ    "C:\Users\runneradmin\AppData\Local\Doubao\Application\uninstall.exe"
+    DisplayIcon    REG_SZ    "C:\Users\runneradmin\AppData\Local\Doubao\Application\icon.ico"
+
+HKEY_CURRENT_USER\Software\Classes\doubao
+    (Default)    REG_SZ    URL:doubao
+
+HKEY_CURRENT_USER\Software\Classes\doubao\DefaultIcon
+    (Default)    REG_SZ    "C:\Users\runneradmin\AppData\Local\DoubaoLinkRouter\bin\2.41.16\DoubaoLinkRouter.exe",0
+
+HKEY_CURRENT_USER\Software\Classes\doubao\shell\open\command
+    (Default)    REG_SZ    "C:\Users\runneradmin\AppData\Local\DoubaoLinkRouter\bin\2.41.16\DoubaoLinkRouter.exe" --single-argument %1
+
+HKEY_CURRENT_USER\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MuiCache
+    D:\a\_temp\Doubao_installer_2.41.16.exe.FriendlyAppName    REG_SZ    Doubao Installer
+    D:\a\_temp\Doubao_installer_2.41.16.exe.ApplicationCompany    REG_SZ    Beijing Chuntian Zhiyun Technology Co., Ltd.
+
+End of search: 15 match(es) found.
+
+End of search: 0 match(es) found.
+--- find Doubao.exe ---

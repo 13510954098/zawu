@@ -1,0 +1,47 @@
+
+LocaleName   : Doubao
+InstallDir   : C:\Users\runneradmin\AppData\Local\Doubao\Application\
+ExeFileName  : Doubao.exe
+Version      : 2.41.16
+DataDir      : C:\Users\runneradmin\AppData\Local\Doubao\User Data
+PSPath       : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Doubao
+PSParentPath : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software
+PSChildName  : Doubao
+PSDrive      : HKCU
+PSProvider   : Microsoft.PowerShell.Core\Registry
+
+
+LocaleName   : Doubao
+InstallDir   : C:\Users\runneradmin\AppData\Local\Doubao\Application\
+ExeFileName  : Doubao.exe
+Version      : 2.41.16
+DataDir      : C:\Users\runneradmin\AppData\Local\Doubao\User Data
+PSPath       : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\doubao
+PSParentPath : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software
+PSChildName  : doubao
+PSDrive      : HKCU
+PSProvider   : Microsoft.PowerShell.Core\Registry
+
+
+    Hive: HKEY_CURRENT_USER\Software
+
+Name                           Property
+----                           --------
+Doubao                         LocaleName  : Doubao
+                               InstallDir  : C:\Users\runneradmin\AppData\Local\Doubao\Application\
+                               ExeFileName : Doubao.exe
+                               Version     : 2.41.16
+                               DataDir     : C:\Users\runneradmin\AppData\Local\Doubao\User Data
+
+
+DisplayName     : Doubao
+UninstallString : "C:\Users\runneradmin\AppData\Local\Doubao\Application\uninstall.exe"
+DisplayIcon     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\icon.ico"
+DisplayVersion  : 2.41.16
+Publisher       : Beijing Chuntian Zhiyun Technology Co., Ltd.
+PSPath          : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\Doubao
+PSParentPath    : Microsoft.PowerShell.Core\Registry::HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall
+PSChildName     : Doubao
+PSDrive         : HKCU
+PSProvider      : Microsoft.PowerShell.Core\Registry
+

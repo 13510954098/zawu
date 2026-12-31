@@ -1,0 +1,2 @@
+APP_EXE=D:\a\zawu\zawu\app_extracted\Doubao.exe
+DIR=D:\a\zawu\zawu\app_extracted

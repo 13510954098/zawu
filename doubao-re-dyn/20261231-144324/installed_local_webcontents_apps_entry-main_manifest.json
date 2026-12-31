@@ -1,0 +1,6 @@
+{
+  "name": "entry-main",
+  "automatic_start": true,
+  "type": "web",
+  "main": "main.js"
+}
