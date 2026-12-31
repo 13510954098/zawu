@@ -18,14 +18,19 @@ if (Test-Path $ud) {
   if (Test-Path $logdir) {
     Get-ChildItem $logdir -File -ErrorAction SilentlyContinue | ForEach-Object {
       try {
-        $dst = Join-Path out ('log_' + $_.Name + '.gz')
-        $in = [System.IO.File]::OpenRead($_.FullName)
+        $dst = Join-Path out ('rawlog_' + $_.Name)
+        $in = [System.IO.File]::Open($_.FullName, 'Open', 'Read', ([System.IO.FileShare]::ReadWrite -bor [System.IO.FileShare]::Delete))
         $outfs = [System.IO.File]::Create($dst)
-        $gz = New-Object System.IO.Compression.GZipStream($outfs, [System.IO.Compression.CompressionLevel]::Optimal)
-        $in.CopyTo($gz); $gz.Close(); $outfs.Close(); $in.Close()
-      } catch {}
+        $in.CopyTo($outfs); $outfs.Close(); $in.Close()
+      } catch { "logcopy err $_ $($_.Name)" | Out-File -Append out/logcopy_err.txt }
     }
   }
+  foreach ($f in @('Default\Preferences', 'Default\Secure Preferences')) {
+    $src = Join-Path $ud $f
+    if (Test-Path $src) { Copy-Item $src (Join-Path out ('ud_' + ($f -replace '[\\ ]', '_'))) -ErrorAction SilentlyContinue }
+  }
+  $defdir = Join-Path $ud 'Default'
+  if (Test-Path $defdir) { Get-ChildItem $defdir -Depth 1 -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-File -Width 400 out/userdata_default_tree.txt }
   $cfgdir = Join-Path $ud 'sdk_storage'
   if (Test-Path $cfgdir) {
     Get-ChildItem $cfgdir -Recurse -Depth 2 -File -ErrorAction SilentlyContinue | Where-Object { $_.Length -lt 2000000 } | Select-Object -First 60 | ForEach-Object {
