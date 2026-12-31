@@ -7,15 +7,36 @@ try {
   $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size)
   $bmp.Save("$((Get-Location).Path)\out\desktop_dbg.png")
 } catch { "screenshot err $_" | Out-File out/screenshot_err2.txt }
-Get-ChildItem "$env:APPDATA","$env:LOCALAPPDATA" -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'doubao|saman|lark|bytedance|cici|dola' } | ForEach-Object {
-  $logdirs = Get-ChildItem $_.FullName -Recurse -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'log' } | Select-Object -First 6
-  foreach ($ld in $logdirs) {
-    "=== $($ld.FullName) ===" | Out-File -Append out/logs.txt
-    Get-ChildItem $ld.FullName -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 8 | ForEach-Object {
-      "--- $($_.FullName) ($($_.Length)) ---" | Out-File -Append out/logs.txt
-      try { Get-Content $_.FullName -TotalCount 60 -ErrorAction SilentlyContinue | Out-File -Append out/logs.txt } catch {}
+$ud = "$env:LOCALAPPDATA\Doubao\User Data"
+if (Test-Path $ud) {
+  Get-ChildItem $ud -Depth 1 -ErrorAction SilentlyContinue | Select-Object FullName,Length,LastWriteTime | Format-Table -AutoSize | Out-File -Width 400 out/userdata_tree.txt
+  foreach ($f in @('Local State', 'Preferences', 'First Run','Last Version','local_state.json')) {
+    $src = Join-Path $ud $f
+    if (Test-Path $src) { Copy-Item $src (Join-Path out ('ud_' + ($f -replace ' ', '_'))) -ErrorAction SilentlyContinue }
+  }
+  $logdir = Join-Path $ud 'sdk_storage\log'
+  if (Test-Path $logdir) {
+    Get-ChildItem $logdir -File -ErrorAction SilentlyContinue | ForEach-Object {
+      try {
+        $dst = Join-Path out ('log_' + $_.Name + '.gz')
+        $in = [System.IO.File]::OpenRead($_.FullName)
+        $outfs = [System.IO.File]::Create($dst)
+        $gz = New-Object System.IO.Compression.GZipStream($outfs, [System.IO.Compression.CompressionLevel]::Optimal)
+        $in.CopyTo($gz); $gz.Close(); $outfs.Close(); $in.Close()
+      } catch {}
+    }
+  }
+  $cfgdir = Join-Path $ud 'sdk_storage'
+  if (Test-Path $cfgdir) {
+    Get-ChildItem $cfgdir -Recurse -Depth 2 -File -ErrorAction SilentlyContinue | Where-Object { $_.Length -lt 2000000 } | Select-Object -First 60 | ForEach-Object {
+      $rel = $_.FullName.Substring($cfgdir.Length).TrimStart('\') -replace '[\\/:]', '_'
+      Copy-Item $_.FullName (Join-Path out ('sdkstorage_' + $rel)) -ErrorAction SilentlyContinue
     }
   }
 }
+$roam = "$env:APPDATA\Doubao"
+if (Test-Path $roam) { Get-ChildItem $roam -File -ErrorAction SilentlyContinue | ForEach-Object { Copy-Item $_.FullName (Join-Path out ('roaming_' + $_.Name)) -ErrorAction SilentlyContinue } }
+$appRoot = if ($env:APP_EXE) { Split-Path $env:APP_EXE } else { '' }
+if ($appRoot -and (Test-Path (Join-Path $appRoot 'Doubao.ini'))) { Copy-Item (Join-Path $appRoot 'Doubao.ini') out/Doubao.ini -ErrorAction SilentlyContinue }
 Get-Process | Where-Object { $_.Path -like '*Doubao*' -or $_.ProcessName -match '^(Doubao|ttdaemon|push_detect|ghelper)' } | ForEach-Object { try { Stop-Process -Id $_.Id -Force -ErrorAction SilentlyContinue } catch {} }
 Start-Sleep -Seconds 2

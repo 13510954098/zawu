@@ -3,13 +3,32 @@ const WebSocket = require('ws');
 
 async function getJson(url) { const r = await fetch(url); return r.json(); }
 
+function rpc(wsUrl, calls, timeoutMs) {
+  return new Promise((resolve) => {
+    const ws = new WebSocket(wsUrl, { perMessageDeflate: false });
+    const results = {};
+    let next = 0, done = false, timer = null;
+    const finish = () => { if (done) return; done = true; clearTimeout(timer); try { ws.close(); } catch (e) {} resolve(results); };
+    const sendNext = () => {
+      if (next >= calls.length) { finish(); return; }
+      const c = calls[next];
+      const id = next + 1;
+      ws.send(JSON.stringify({ id, method: c.method, params: c.params || {} }));
+    };
+    ws.on('open', sendNext);
+    ws.on('message', (m) => { try { const j = JSON.parse(m); if (j.id && calls[j.id - 1]) { results[calls[j.id - 1].key] = j.result !== undefined ? j.result : j.error; next++; sendNext(); } } catch (e) {} });
+    ws.on('error', (e) => { results.__error = String(e); finish(); });
+    timer = setTimeout(finish, timeoutMs || 30000);
+  });
+}
+
 function evalOn(wsUrl, expr, id) {
   return new Promise((resolve) => {
     const ws = new WebSocket(wsUrl, { perMessageDeflate: false });
     let done = false;
     const finish = (v) => { if (done) return; done = true; try { ws.close(); } catch (e) {} resolve(v); };
-    ws.on('open', () => { ws.send(JSON.stringify({ id: id || 1, method: 'Runtime.evaluate', params: { expression: expr, returnByValue: true, awaitPromise: true } })); });
-    ws.on('message', (m) => { try { const j = JSON.parse(m); if (j.id === (id || 1)) finish(j); } catch (e) {} });
+    ws.on('open', () => { ws.send(JSON.stringify({ id: 1, method: 'Runtime.evaluate', params: { expression: expr, returnByValue: true, awaitPromise: true } })); });
+    ws.on('message', (m) => { try { const j = JSON.parse(m); if (j.id === 1) finish(j); } catch (e) {} });
     ws.on('error', (e) => finish({ error: String(e) }));
     setTimeout(() => finish({ error: 'timeout' }), 15000);
   });
@@ -32,31 +51,55 @@ function shotOn(wsUrl) {
 
 const SCRIPT = `(function(){
   var o = {};
-  try {
-    o.href = location.href; o.origin = location.origin; o.title = document.title;
-    o.ua = navigator.userAgent; o.langs = navigator.languages; o.platform = navigator.platform;
-    o.winKeyCount = Object.keys(window).length;
-    o.winKeys = Object.keys(window).slice(0, 3000);
-    try { o.localStorageKeys = Object.keys(localStorage).slice(0,300); o.localStorageSample = {}; Object.keys(localStorage).slice(0,40).forEach(function(k){ o.localStorageSample[k] = String(localStorage.getItem(k)).slice(0,300); }); } catch(e){ o.lsErr = String(e); }
-    try { o.sessionStorageKeys = Object.keys(sessionStorage).slice(0,200); } catch(e){ o.ssErr = String(e); }
-    try { o.cookieNames = document.cookie.split('; ').filter(Boolean).map(function(x){return x.split('=')[0]}).slice(0,80); } catch(e){ o.ckErr = String(e); }
-    o.process = (typeof process !== 'undefined' && process) ? { type: process.type, versions: process.versions, argv: (process.argv||[]).slice(0,20) } : null;
-    o.requireType = typeof require; o.moduleType = typeof module; o.globalType = typeof global;
-    o.neotix = typeof window.neotix;
-    if (window.neotix) { try { o.neotixKeys = Object.keys(window.neotix).slice(0,300); } catch(e){} }
-    o.bridge = Object.keys(window).filter(function(k){ return /neotix|saman|doubao|aha|bridge|native|webview|electron|ipc/i.test(k); }).slice(0,200);
-    o.scripts = Array.prototype.slice.call(document.scripts,0,30).map(function(s){return s.src || ('inline:'+ (s.textContent||'').length)});
-    o.frames = window.frames.length;
-  } catch(e) { o.topErr = String(e); }
+  function attempt(k, fn){ try { o[k] = fn(); } catch(e){ o[k] = '__ERR__ ' + String(e); } }
+  attempt('href', function(){ return location.href; });
+  attempt('origin', function(){ return location.origin; });
+  attempt('title', function(){ return document.title; });
+  attempt('ua', function(){ return navigator.userAgent; });
+  attempt('langs', function(){ return navigator.languages; });
+  attempt('platform', function(){ return navigator.platform; });
+  attempt('uaData', function(){ return navigator.userAgentData ? {brands: navigator.userAgentData.brands, mobile: navigator.userAgentData.mobile, platform: navigator.userAgentData.platform} : null; });
+  attempt('hw', function(){ return {hardwareConcurrency: navigator.hardwareConcurrency, deviceMemory: navigator.deviceMemory, webdriver: navigator.webdriver, onLine: navigator.onLine}; });
+  attempt('winKeyCount', function(){ return Object.keys(window).length; });
+  attempt('winKeys', function(){ return Object.keys(window); });
+  attempt('neotix', function(){ return { type: typeof window.neotix, keys: window.neotix ? Object.keys(window.neotix) : null }; });
+  attempt('aha_api', function(){ return { type: typeof window._aha_api, keys: window._aha_api ? Object.keys(window._aha_api) : null }; });
+  attempt('saman', function(){ return { type: typeof window.saman, keys: window.saman ? Object.keys(window.saman).slice(0,200) : null }; });
+  attempt('JSBridge', function(){ return { type: typeof window.JSBridge, keys: window.JSBridge ? Object.keys(window.JSBridge).slice(0,200) : null }; });
+  attempt('Native2JSBridge', function(){ return { type: typeof window.Native2JSBridge, keys: window.Native2JSBridge ? Object.keys(window.Native2JSBridge).slice(0,200) : null }; });
+  attempt('ToutiaoJSBridge', function(){ return { type: typeof window.ToutiaoJSBridge, keys: window.ToutiaoJSBridge ? Object.keys(window.ToutiaoJSBridge).slice(0,200) : null }; });
+  attempt('native_extensions', function(){ return window.__neotix_native_extensions__; });
+  attempt('bridgeLikeKeys', function(){ return Object.keys(window).filter(function(k){ return /neotix|saman|doubao|aha|bridge|native|webview|electron|ipc|samantha|toutiao/i.test(k); }); });
+  attempt('process', function(){ return (typeof process !== 'undefined' && process) ? { type: process.type, versions: process.versions } : null; });
+  attempt('require', function(){ return typeof require + '/' + typeof module + '/' + typeof global; });
+  attempt('localStorage', function(){ var ks = Object.keys(localStorage); var sample = {}; ks.slice(0,120).forEach(function(k){ sample[k] = String(localStorage.getItem(k)).slice(0,1000); }); return { keys: ks, sample: sample }; });
+  attempt('sessionStorage', function(){ var ks = Object.keys(sessionStorage); var sample = {}; ks.slice(0,80).forEach(function(k){ sample[k] = String(sessionStorage.getItem(k)).slice(0,500); }); return { keys: ks, sample: sample }; });
+  attempt('cookie', function(){ return document.cookie; });
+  attempt('scripts', function(){ return Array.prototype.slice.call(document.scripts,0,40).map(function(s){return s.src || ('inline:'+ (s.textContent||'').length)}); });
+  attempt('frames', function(){ return window.frames.length; });
+  attempt('resources', function(){ var es = performance.getEntriesByType('resource'); return { count: es.length, items: es.slice(0,300).map(function(e){ return { name: e.name.slice(0,240), type: e.initiatorType, dur: Math.round(e.duration), size: e.transferSize }; }) }; });
   return JSON.stringify(o);
 })()`;
 
 (async () => {
-  const out = {};
-  try { out.version = await getJson('http://127.0.0.1:9222/json/version'); } catch (e) { out.version = String(e); }
+  const out = { ts: new Date().toISOString() };
+  let version = null;
+  try { version = await getJson('http://127.0.0.1:9222/json/version'); out.version = version; } catch (e) { out.versionErr = String(e); }
+  if (version && version.webSocketDebuggerUrl) {
+    out.browser = await rpc(version.webSocketDebuggerUrl, [
+      { key: 'version', method: 'Browser.getVersion' },
+      { key: 'targets', method: 'Target.getTargets' },
+      { key: 'cookies', method: 'Storage.getCookies' },
+      { key: 'processInfo', method: 'SystemInfo.getProcessInfo' }
+    ], 20000);
+    if (out.browser && out.browser.cookies && Array.isArray(out.browser.cookies.cookies)) {
+      out.cookiesSummary = out.browser.cookies.cookies.map(c => ({ name: c.name, domain: c.domain, path: c.path, secure: c.secure, httpOnly: c.httpOnly, expires: c.expires, size: (c.value||'').length, valuePrefix: String(c.value||'').slice(0,24) }));
+      delete out.browser.cookies;
+    }
+  }
   let targets = [];
   try { targets = await getJson('http://127.0.0.1:9222/json/list'); } catch (e) { out.targetsErr = String(e); }
-  out.targets = targets;
+  out.jsonTargets = targets.map(t => ({ id: t.id, type: t.type, url: t.url, title: t.title, description: t.description, attached: t.attached }));
   out.pages = [];
   let i = 0;
   for (const t of targets) {
@@ -73,15 +116,6 @@ const SCRIPT = `(function(){
     }
     out.pages.push(rec);
   }
-  try {
-    const nt = await getJson('http://127.0.0.1:9229/json/list');
-    out.nodeTargets = nt;
-    if (nt.length && nt[0].webSocketDebuggerUrl) {
-      const expr = `JSON.stringify({argv:process.argv, execArgv:process.execArgv, versions:process.versions, execPath:process.execPath, resourcesPath:process.resourcesPath, cwd:process.cwd(), title:process.title, pid:process.pid, ppid:process.ppid, envKeys:Object.keys(process.env), platform:process.platform, arch:process.arch, mainModule: (process.mainModule && process.mainModule.filename) || null, modulePaths: module.paths, loadedModules: Object.keys(require.cache||{}).slice(0,300)})`;
-      const r = await evalOn(nt[0].webSocketDebuggerUrl, expr, 1);
-      try { out.nodeEval = (r && r.result && r.result.result && typeof r.result.result.value === 'string') ? JSON.parse(r.result.result.value) : r; } catch (e) { out.nodeEval = r; }
-    }
-  } catch (e) { out.nodeErr = String(e); }
   fs.writeFileSync('out/cdp_probe.json', JSON.stringify(out, null, 1));
-  console.log('probe done targets=' + targets.length);
+  console.log('probe done targets=' + targets.length + ' cookies=' + (out.cookiesSummary ? out.cookiesSummary.length : -1));
 })().catch((e) => { console.error(e); process.exitCode = 1; });

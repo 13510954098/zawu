@@ -74,7 +74,7 @@ jobs:
         timeout-minutes: 10
         run: pwsh -ExecutionPolicy Bypass -File doubao-re/scripts/launch_plain.ps1
 
-      - name: Launch with remote debugging (CDP + inspector)
+      - name: Launch with remote debugging (CDP)
         shell: pwsh
         timeout-minutes: 12
         run: pwsh -ExecutionPolicy Bypass -File doubao-re/scripts/launch_debug.ps1
