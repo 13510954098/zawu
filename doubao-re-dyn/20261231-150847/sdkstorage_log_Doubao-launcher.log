@@ -1,0 +1,22 @@
+2026-12-31 15:09:47.945 [INFO][ 1596][ 1060] [launcher] ------------ Log start -------------
+2026-12-31 15:09:47.946 [INFO][ 1596][ 1060] [launcher] CApplication::_InitLanguage, product language is 'auto'
+2026-12-31 15:09:47.946 [INFO][ 1596][ 1060] [launcher] CApplication::_InitLanguage, cmdline lauguage is ''
+2026-12-31 15:09:47.946 [INFO][ 1596][ 1060] [launcher] CApplication::_InitLanguage, use product lauguage 'auto'
+2026-12-31 15:09:47.946 [INFO][ 1596][ 1060] [launcher] CApplication::_InitLanguage, GetUserDefaultUILanguage return 0409, use system lauguage 'en'
+2026-12-31 15:09:47.946 [INFO][ 1596][ 1060] [launcher] Create single instance success.
+2026-12-31 15:09:47.947 [INFO][ 1596][ 1060] [launcher] CmdLine size is 0
+2026-12-31 15:09:47.948 [INFO][ 1596][ 1060] [launcher] CLauncherApp::_LaunchExe, found exe LWhWj98Z7WyWwLZLaCRyJsLLrFWcZbhHN0/xTE8GydzaUcG44ge/dDZEZYnk6AA2uKHYc3Uk8hxDvxFpLFAmMQ==
+2026-12-31 15:09:47.948 [INFO][ 1596][ 1060] [launcher] Launch app tAn64SuhtLvYVWRrWIbQEOeXfZFq/Ov3Cl6DS6psDUktQfVrG/52k4H0VFIHIkniGmbWElI6NV6lcPpegSWN2JeigekbWR9HqrbXquNoboXScXkfxn5cXAhbEmqDXgmMdV/5MJ39ZDdv9IEhnLBD6cShaJszQiztUc8zsR3/cME= * --start_time=1798729787947
+2026-12-31 15:09:47.953 [INFO][ 1596][ 1060] [launcher] Doubao.ini no change
+2026-12-31 15:09:47.953 [INFO][ 1596][ 1060] [launcher] Delete electron directory except app
+2026-12-31 15:10:23.603 [INFO][ 6060][ 6076] [launcher] ------------ Log start -------------
+2026-12-31 15:10:23.603 [INFO][ 6060][ 6076] [launcher] CApplication::_InitLanguage, product language is 'auto'
+2026-12-31 15:10:23.603 [INFO][ 6060][ 6076] [launcher] CApplication::_InitLanguage, cmdline lauguage is ''
+2026-12-31 15:10:23.603 [INFO][ 6060][ 6076] [launcher] CApplication::_InitLanguage, use product lauguage 'auto'
+2026-12-31 15:10:23.603 [INFO][ 6060][ 6076] [launcher] CApplication::_InitLanguage, GetUserDefaultUILanguage return 0409, use system lauguage 'en'
+2026-12-31 15:10:23.603 [INFO][ 6060][ 6076] [launcher] Create single instance success.
+2026-12-31 15:10:23.603 [INFO][ 6060][ 6076] [launcher] CmdLine size is 0
+2026-12-31 15:10:23.603 [INFO][ 6060][ 6076] [launcher] CLauncherApp::_LaunchExe, found exe LWhWj98Z7WyWwLZLaCRyJsLLrFWcZbhHN0/xTE8GydzaUcG44ge/dDZEZYnk6AA2uKHYc3Uk8hxDvxFpLFAmMQ==
+2026-12-31 15:10:23.603 [INFO][ 6060][ 6076] [launcher] Launch app tAn64SuhtLvYVWRrWIbQEOeXfZFq/Ov3Cl6DS6psDUktQfVrG/52k4H0VFIHIkniGmbWElI6NV6lcPpegSWN2JeigekbWR9HqrbXquNoboXScXkfxn5cXAhbEmqDXgmMdV/5MJ39ZDdv9IEhnLBD6cShaJszQiztUc8zsR3/cME= * --start_time=1798729823603
+2026-12-31 15:10:23.605 [INFO][ 6060][ 6076] [launcher] Doubao.ini no change
+2026-12-31 15:10:23.605 [INFO][ 6060][ 6076] [launcher] Delete electron directory except app

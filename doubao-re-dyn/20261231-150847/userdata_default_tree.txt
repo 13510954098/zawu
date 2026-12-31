@@ -1,0 +1,224 @@
+
+FullName                                                                                                              Length
+--------                                                                                                              ------
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\.doubao                                                   
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillAiModelCache                                      
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillStrikeDatabase                                    
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\blob_storage                                              
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\BudgetDatabase                                            
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Cache                                                     
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\chrome_cart_db                                            
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\ClientCertificates                                        
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\cloud_config                                              
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Code Cache                                                
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\commerce_subscription_db                                  
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnGraphiteCache                                         
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnWebGPUCache                                           
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discount_infos_db                                         
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discounts_db                                              
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DoubaoStorage                                             
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Rules                                           
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Scripts                                         
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension State                                           
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Feature Engagement Tracker                                
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GCM Store                                                 
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GPUCache                                                  
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\IndexedDB                                                 
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Local Extension Settings                                  
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Local Storage                                             
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network                                                   
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\parcel_tracking_db                                        
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\PersistentOriginTrials                                    
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Platform Notifications                                    
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Safe Browsing Network                                     
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_db_storage                                    
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_persistent_storage_v1                         
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\sandbox_envs_dir                                          
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Segmentation Platform                                     
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Service Worker                                            
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Session Storage                                           
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Shared Dictionary                                         
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\shared_proto_db                                           
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Site Characteristics Database                             
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Sync Data                                                 
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\WebStorage                                                
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Ab_Vid_Info_State                                         467
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Account Web Data                                          77824
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Account Web Data-journal                                  0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Affiliation Database                                      53248
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Affiliation Database-journal                              0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\BookmarkMergedSurfaceOrdering                             6
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DIPS                                                      4096
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DIPS-wal                                                  45352
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Favicons                                                  20480
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Favicons-journal                                          0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Google Profile.ico                                        181056
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\heavy_ad_intervention_opt_out.db                          16384
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\heavy_ad_intervention_opt_out.db-journal                  0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\History                                                   163840
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\History-journal                                           0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\LOCK                                                      0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\LOG                                                       0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\LOG.old                                                   0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Login Data                                                40960
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Login Data For Account                                    40960
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Login Data For Account-journal                            0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Login Data-journal                                        0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Preferences                                               13536
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\PreferredApps                                             33
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\README                                                    184
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Remote_State                                              148382
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Remote_State_Aha_Chromium                                 10670
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Secure Preferences                                        13430
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\ServerCertificate                                         20480
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\ServerCertificate-journal                                 0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\SharedStorage                                             4096
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\SharedStorage-wal                                         0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Shortcuts                                                 20480
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Shortcuts-journal                                         0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Top Sites                                                 20480
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Top Sites-journal                                         0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Web Data                                                  157696
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Web Data-journal                                          0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\.doubao\agent_mode                                        
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillAiModelCache\LOCK                                 0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillAiModelCache\LOG                                  0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillAiModelCache\LOG.old                              0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillStrikeDatabase\LOCK                               0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillStrikeDatabase\LOG                                0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\AutofillStrikeDatabase\LOG.old                            0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\blob_storage\ffa29417-a225-4fd1-9cd0-d24a80f14fd9         
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\BudgetDatabase\LOCK                                       0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\BudgetDatabase\LOG                                        0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\BudgetDatabase\LOG.old                                    0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Cache\Cache_Data                                          
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Cache\No_Vary_Search                                      
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\chrome_cart_db\LOCK                                       0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\chrome_cart_db\LOG                                        0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\chrome_cart_db\LOG.old                                    0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\ClientCertificates\LOCK                                   0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\ClientCertificates\LOG                                    0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\ClientCertificates\LOG.old                                0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\cloud_config\cloud_config.json                            60
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Code Cache\js                                             
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Code Cache\wasm                                           
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Code Cache\webui_js                                       
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\commerce_subscription_db\LOCK                             0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\commerce_subscription_db\LOG                              0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\commerce_subscription_db\LOG.old                          0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnGraphiteCache\data_0                                  8192
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnGraphiteCache\data_1                                  270336
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnGraphiteCache\data_2                                  8192
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnGraphiteCache\data_3                                  8192
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnGraphiteCache\index                                   262512
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnWebGPUCache\data_0                                    8192
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnWebGPUCache\data_1                                    270336
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnWebGPUCache\data_2                                    8192
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnWebGPUCache\data_3                                    8192
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DawnWebGPUCache\index                                     262512
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discounts_db\LOCK                                         0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discounts_db\LOG                                          0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discounts_db\LOG.old                                      0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discount_infos_db\LOCK                                    0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discount_infos_db\LOG                                     0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\discount_infos_db\LOG.old                                 0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\DoubaoStorage\Aida                                        
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Rules\000003.log                                152
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Rules\CURRENT                                   16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Rules\LOCK                                      0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Rules\LOG                                       0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Rules\MANIFEST-000001                           41
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Scripts\000003.log                              76
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Scripts\CURRENT                                 16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Scripts\LOCK                                    0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Scripts\LOG                                     0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension Scripts\MANIFEST-000001                         41
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension State\000003.log                                576
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension State\CURRENT                                   16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension State\LOCK                                      0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension State\LOG                                       0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension State\LOG.old                                   0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Extension State\MANIFEST-000001                           41
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Feature Engagement Tracker\AvailabilityDB                 
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Feature Engagement Tracker\EventDB                        
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GCM Store\Encryption                                      
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GPUCache\data_0                                           8192
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GPUCache\data_1                                           270336
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GPUCache\data_2                                           8192
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GPUCache\data_3                                           8192
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\GPUCache\index                                            262512
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\IndexedDB\chrome_doubao-background_0.indexeddb.leveldb    
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\IndexedDB\chrome_doubao-chat_0.indexeddb.leveldb          
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\IndexedDB\chrome_doubao-launcher_0.indexeddb.leveldb      
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Local Extension Settings\obkcimipmjdkghadnfcjojepocldeggd 
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Local Extension Settings\okbmmmmdjniddmeiclcmdbmobclmhbfa 
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Local Storage\leveldb                                     
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\Cookies                                           20480
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\Cookies-journal                                   0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\Device Bound Sessions                             20480
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\Device Bound Sessions-journal                     0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\Network Persistent State                          2899
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\NetworkDataMigrated                               0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\Reporting and NEL                                 36864
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\Reporting and NEL-journal                         0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\SCT Auditing Pending Reports                      2
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\Trust Tokens                                      36864
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Network\Trust Tokens-journal                              0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\parcel_tracking_db\LOCK                                   0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\parcel_tracking_db\LOG                                    0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\parcel_tracking_db\LOG.old                                0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\PersistentOriginTrials\LOCK                               0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\PersistentOriginTrials\LOG                                0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\PersistentOriginTrials\LOG.old                            0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Platform Notifications\000003.log                         0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Platform Notifications\CURRENT                            16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Platform Notifications\LOCK                               0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Platform Notifications\LOG                                0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Platform Notifications\LOG.old                            0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Platform Notifications\MANIFEST-000001                    41
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Safe Browsing Network\NetworkDataMigrated                 0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Safe Browsing Network\Safe Browsing Cookies               20480
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Safe Browsing Network\Safe Browsing Cookies-journal       0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_db_storage\000003.log                         534
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_db_storage\CURRENT                            16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_db_storage\LOCK                               0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_db_storage\LOG                                0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_db_storage\LOG.old                            0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_db_storage\MANIFEST-000001                    41
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_persistent_storage_v1\000003.log              0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_persistent_storage_v1\CURRENT                 16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_persistent_storage_v1\LOCK                    0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_persistent_storage_v1\LOG                     0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\saman_shell_persistent_storage_v1\MANIFEST-000001         41
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\sandbox_envs_dir\envs                                     
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Segmentation Platform\SegmentInfoDB                       
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Segmentation Platform\SignalDB                            
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Segmentation Platform\SignalStorageConfigDB               
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Service Worker\Database                                   
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Service Worker\ScriptCache                                
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Session Storage\000003.log                                2004
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Session Storage\CURRENT                                   16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Session Storage\LOCK                                      0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Session Storage\LOG                                       0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Session Storage\LOG.old                                   0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Session Storage\MANIFEST-000001                           41
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Shared Dictionary\cache                                   
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Shared Dictionary\db                                      45056
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Shared Dictionary\db-journal                              0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\shared_proto_db\metadata                                  
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\shared_proto_db\000003.log                                11463
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\shared_proto_db\CURRENT                                   16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\shared_proto_db\LOCK                                      0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\shared_proto_db\LOG                                       0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\shared_proto_db\LOG.old                                   0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\shared_proto_db\MANIFEST-000001                           41
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Site Characteristics Database\000003.log                  40
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Site Characteristics Database\CURRENT                     16
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Site Characteristics Database\LOCK                        0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Site Characteristics Database\LOG                         0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Site Characteristics Database\LOG.old                     0
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Site Characteristics Database\MANIFEST-000001             41
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\Sync Data\LevelDB                                         
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\WebStorage\QuotaManager                                   40960
+C:\Users\runneradmin\AppData\Local\Doubao\User Data\Default\WebStorage\QuotaManager-journal                           0
+

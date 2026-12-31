@@ -1,0 +1,13 @@
+{
+   "text_picker": {
+      "global_config": {
+         "block_app_list": [  ],
+         "block_url_list": [  ],
+         "enable": true,
+         "modify_version": "2.41.16",
+         "user_action_time": "1798729791734"
+      },
+      "pid": "6980",
+      "raw_input_hwnd": "0x1026a"
+   }
+}

@@ -1,0 +1,120 @@
+
+ProcessId       : 6580
+ParentProcessId : 5964
+Name            : pwsh.exe
+ExecutablePath  : C:\Program Files\PowerShell\7\pwsh.exe
+CommandLine     : "C:\Program Files\PowerShell\7\pwsh.exe" -ExecutionPolicy Bypass -File doubao-re/scripts/launch_debug.ps1
+
+ProcessId       : 9172
+ParentProcessId : 6060
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --remote-debugging-port=9222 --remote-allow-origins=* --enable-logging --v=1 --start_time=1798729823603
+
+ProcessId       : 2036
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe --type=crashpad-handler "--user-data-dir=C:\Users\runneradmin\AppData\Local\Doubao\User Data" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler "--database=C:\Users\runneradmin\AppData\Local\Doubao\User Data\Crashpad" --annotation=plat=Win64 --annotation=prod=Doubao --annotation=ver=147.0.7727.149 --initial-client-data=0x11c,0x120,0x124,0xac,0x128,0x7fff921a36b8,0x7fff921a37d0,0x7fff921a38e8
+
+ProcessId       : 5224
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=gpu-process --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --enable-exception-guard-sandbox --no-pre-read-main-dll --gpu-preferences=SAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAAQAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAQAAAAAAAAABAAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=1812,i,9039529117010548495,2652316791506203639,262144 
+                  --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708988185955192 --enable-logging=handle --log-file=2152 --v=1 --mojo-platform-channel-handle=2096 --minidump-handle=2036 --richdump-handle=84 /prefetch:2
+
+ProcessId       : 9880
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --process-display-name="Network Service" --lang=zh-CN --service-sandbox-type=none --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --enable-exception-guard-sandbox --no-pre-read-main-dll --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=2248,i,15046825887666243039,10870756146555456626,524288 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 
+                  --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708989122997041 --enable-logging=handle --log-file=2332 --v=1 --mojo-platform-channel-handle=2328 --minidump-handle=2420 --richdump-handle=2444 /prefetch:11
+
+ProcessId       : 932
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --process-display-name="Storage Service" --lang=zh-CN --service-sandbox-type=service --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --no-pre-read-main-dll --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=2612,i,6395327194123570289,2273023377877814064,524288 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 
+                  --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708990060038890 --enable-logging=handle --log-file=2632 --v=1 --mojo-platform-channel-handle=2628 /prefetch:13
+
+ProcessId       : 5916
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=utility --utility-sub-type=bdmssdk.mojom.BdmssdkService --process-display-name=BdmssdkService --lang=zh-CN --service-sandbox-type=none --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --no-pre-read-main-dll --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=3564,i,5844871425163320057,10550318122494469463,524288 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 
+                  --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708990997080739 --enable-logging=handle --log-file=3516 --v=1 --mojo-platform-channel-handle=3108 /prefetch:14
+
+ProcessId       : 7608
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=renderer --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --enable-exception-guard-sandbox --no-pre-read-main-dll --remote-debugging-port=9222 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=7 --time-ticks-at-unix-epoch=-1798729613630610 --web_business=unknown --launch-time-ticks=210274034 --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 
+                  --metrics-shmem-handle=3824,i,17529392160131743871,11098438419366750958,2097152 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708992871164437 --enable-logging=handle --log-file=3832 --v=1 --janus-binding-table=3060,i,11439404588861005999,16114748016044986571,100462 
+                  --mojo-platform-channel-handle=3828 --minidump-handle=3836 --richdump-handle=3840 /prefetch:1
+
+ProcessId       : 5468
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=renderer --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --enable-exception-guard-sandbox --no-pre-read-main-dll --remote-debugging-port=9222 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=6 --time-ticks-at-unix-epoch=-1798729613630610 --web_business=unknown --launch-time-ticks=210276465 --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 
+                  --metrics-shmem-handle=3856,i,465735135956636911,5437109441253260776,2097152 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708991934122588 --enable-logging=handle --log-file=3908 --v=1 --janus-binding-table=3060,i,11439404588861005999,16114748016044986571,100462 --mojo-platform-channel-handle=3904 
+                  --minidump-handle=3916 --richdump-handle=3920 /prefetch:1
+
+ProcessId       : 7936
+ParentProcessId : 9172
+Name            : aha_doctor.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\aha_doctor\aha_doctor.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\aha_doctor\aha_doctor.exe" --ipc-suffix-key=service_9172 --run-as-service --brand=Doubao
+
+ProcessId       : 5828
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=utility --utility-sub-type=backend.mojom.Service --process-display-name="Backend Service" --lang=zh-CN --service-sandbox-type=none --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --no-pre-read-main-dll --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=4336,i,5743454854736590968,2974652376068779629,524288 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 
+                  --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708993808206286 --enable-logging=handle --log-file=5200 --v=1 --mojo-platform-channel-handle=4840 /prefetch:14
+
+ProcessId       : 7708
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=utility --utility-sub-type=jsrt.mojom.Service --process-display-name="JSRuntime Service" --lang=zh-CN --service-sandbox-type=none --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --no-pre-read-main-dll --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=4484,i,14090527931877034836,15465477658362233749,524288 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 
+                  --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708995682289984 --enable-logging=handle --log-file=5564 --v=1 --janus-binding-table=3060,i,11439404588861005999,16114748016044986571,100462 --mojo-platform-channel-handle=5560 /prefetch:14
+
+ProcessId       : 3060
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=renderer --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --enable-exception-guard-sandbox --no-pre-read-main-dll --remote-debugging-port=9222 --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=9 --time-ticks-at-unix-epoch=-1798729613630610 --web_business=unknown --launch-time-ticks=210375013 --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 
+                  --metrics-shmem-handle=4420,i,17188276591789736372,3315645589244459379,2097152 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708994745248135 --enable-logging=handle --log-file=5512 --v=1 --janus-binding-table=3060,i,11439404588861005999,16114748016044986571,100462 
+                  --mojo-platform-channel-handle=5508 --minidump-handle=5516 --richdump-handle=5520 /prefetch:1
+
+ProcessId       : 1788
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=utility --utility-sub-type=jsrt.mojom.Service --process-display-name=JSRuntime_Service_Moa --lang=zh-CN --service-sandbox-type=none --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --no-pre-read-main-dll --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=4480,i,5495275217195431144,3846225249405544395,524288 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 
+                  --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708996619331833 --enable-logging=handle --log-file=5580 --v=1 --janus-binding-table=3060,i,11439404588861005999,16114748016044986571,100462 --mojo-platform-channel-handle=5528 /prefetch:14
+
+ProcessId       : 6172
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=utility --utility-sub-type=agent_infra.mojom.AgentInfraProcess --process-display-name="AgentInfra Process" --lang=zh-CN --service-sandbox-type=none --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --no-pre-read-main-dll --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=4792,i,7616230435577508435,16574456048439274805,524288 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 
+                  --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708997556373682 --enable-logging=handle --log-file=5524 --v=1 --mojo-platform-channel-handle=4748 /prefetch:14
+
+ProcessId       : 9412
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=renderer --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --enable-exception-guard-sandbox --no-pre-read-main-dll --remote-debugging-port=9222 --disable-gpu-compositing --video-capture-use-gpu-memory-buffer --lang=zh-CN --device-scale-factor=1 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=14 --time-ticks-at-unix-epoch=-1798729613630610 --web_business=unknown --launch-time-ticks=218984483 
+                  --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=6904,i,12375306215549159457,1722533319506932951,2097152 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190708999430457380 --enable-logging=handle --log-file=6880 --v=1 
+                  --janus-binding-table=3060,i,11439404588861005999,16114748016044986571,100462 --mojo-platform-channel-handle=6616 --minidump-handle=7016 --richdump-handle=6708 /prefetch:1
+
+ProcessId       : 5872
+ParentProcessId : 9172
+Name            : Doubao.exe
+ExecutablePath  : C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe
+CommandLine     : "C:\Users\runneradmin\AppData\Local\Doubao\Application\app\Doubao.exe" --type=utility --utility-sub-type=saman.push.mojom.PushServerService --process-display-name=PushServerService --lang=zh-CN --service-sandbox-type=none --string-annotations=saman_app_start_uptime_us=210004109,saman_auto_launch=false --no-pre-read-main-dll --smc-metadata=2140,5500329838034601200,12137498370762145887,20971520 --metrics-shmem-handle=7528,i,8722709222076092308,7751997489845768031,524288 --field-trial-handle=2132,i,1494400459149095066,9482761486680450731,262144 
+                  --enable-features=AllowSoftwareGLFallbackDueToCrashes,WebUICodeCache --disable-features=NonBlockingOsClipboardReads --variations-seed-version --pseudonymization-salt-handle=2144,i,13269270546254629156,6823977290778728609,4 --trace-process-track-uuid=3190709001304541078 --enable-logging=handle --log-file=7752 --v=1 --mojo-platform-channel-handle=7604 /prefetch:14
+

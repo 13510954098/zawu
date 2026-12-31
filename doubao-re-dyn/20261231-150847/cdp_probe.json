@@ -1,0 +1,2780 @@
+{
+ "ts": "2026-12-31T15:11:12.488Z",
+ "version": {
+  "Browser": "Chrome/147.0.7727.149",
+  "Protocol-Version": "1.3",
+  "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+  "V8-Version": "14.7.173.30",
+  "WebKit-Version": "537.36 (@7dfbffb1cc4581a26abd0057b0a8b36695607ae1)",
+  "webSocketDebuggerUrl": "ws://127.0.0.1:9222/devtools/browser/e3c520fb-9933-4b0c-88b9-c2a3cb089fca"
+ },
+ "browser": {
+  "version": {
+   "protocolVersion": "1.3",
+   "product": "Chrome/147.0.7727.149",
+   "revision": "@7dfbffb1cc4581a26abd0057b0a8b36695607ae1",
+   "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+   "jsVersion": "14.7.173.30"
+  },
+  "targets": {
+   "targetInfos": [
+    {
+     "targetId": "F83951156177820C3615C01665DBEFD5",
+     "type": "page",
+     "title": "doubao://doubao-background",
+     "url": "doubao://doubao-background/",
+     "attached": false,
+     "canAccessOpener": false,
+     "browserContextId": "9C0392A1371C77C4E36E7A7DE6910782"
+    },
+    {
+     "targetId": "A175F0B4078D9AEFDEB9B73134AA4995",
+     "type": "page",
+     "title": "豆包",
+     "url": "doubao://doubao-chat/chat",
+     "attached": false,
+     "canAccessOpener": false,
+     "browserContextId": "9C0392A1371C77C4E36E7A7DE6910782"
+    },
+    {
+     "targetId": "5BDD82E2457C462C364680EC2CDB9A3F",
+     "type": "page",
+     "title": "豆包",
+     "url": "doubao://doubao-launcher/chat?viewId=101",
+     "attached": false,
+     "canAccessOpener": false,
+     "browserContextId": "9C0392A1371C77C4E36E7A7DE6910782"
+    }
+   ]
+  },
+  "processInfo": {
+   "processInfo": [
+    {
+     "type": "browser",
+     "id": 9172,
+     "cpuTime": 5.0556
+    },
+    {
+     "type": "renderer",
+     "id": 9412,
+     "cpuTime": 0.093281
+    },
+    {
+     "type": "renderer",
+     "id": 3060,
+     "cpuTime": 6.510537
+    },
+    {
+     "type": "renderer",
+     "id": 7608,
+     "cpuTime": 1.972505
+    },
+    {
+     "type": "renderer",
+     "id": 5468,
+     "cpuTime": 7.600668
+    },
+    {
+     "type": "GPU",
+     "id": 5224,
+     "cpuTime": 0.322867
+    },
+    {
+     "type": "network.mojom.NetworkService",
+     "id": 9880,
+     "cpuTime": 1.337689
+    },
+    {
+     "type": "storage.mojom.StorageService",
+     "id": 932,
+     "cpuTime": 0.337081
+    },
+    {
+     "type": "bdmssdk.mojom.BdmssdkService",
+     "id": 5916,
+     "cpuTime": 2.008053
+    },
+    {
+     "type": "backend.mojom.Service",
+     "id": 5828,
+     "cpuTime": 0.537264
+    },
+    {
+     "type": "jsrt.mojom.Service",
+     "id": 7708,
+     "cpuTime": 1.549404
+    },
+    {
+     "type": "jsrt.mojom.Service",
+     "id": 1788,
+     "cpuTime": 0.891344
+    },
+    {
+     "type": "agent_infra.mojom.AgentInfraProcess",
+     "id": 6172,
+     "cpuTime": 0.048829
+    },
+    {
+     "type": "saman.push.mojom.PushServerService",
+     "id": 5872,
+     "cpuTime": 0.194435
+    }
+   ]
+  }
+ },
+ "cookiesSummary": [
+  {
+   "name": "odin_tt",
+   "domain": ".doubao.com",
+   "path": "/",
+   "secure": false,
+   "httpOnly": true,
+   "expires": 1830265824.498598,
+   "size": 160,
+   "valuePrefix": "b5fd8e7408cc1345780f36f1"
+  },
+  {
+   "name": "ttwid",
+   "domain": ".doubao.com",
+   "path": "/",
+   "secure": true,
+   "httpOnly": true,
+   "expires": 1830265833.109388,
+   "size": 127,
+   "valuePrefix": "1%7C1NaJbJM2_V_vfR6MicEv"
+  },
+  {
+   "name": "passport_csrf_token",
+   "domain": ".doubao.com",
+   "path": "/",
+   "secure": true,
+   "httpOnly": false,
+   "expires": 1803913839.20433,
+   "size": 32,
+   "valuePrefix": "815ad24bb8ca3a375eaf0659"
+  },
+  {
+   "name": "passport_csrf_token_default",
+   "domain": ".doubao.com",
+   "path": "/",
+   "secure": false,
+   "httpOnly": false,
+   "expires": 1803913839.204476,
+   "size": 32,
+   "valuePrefix": "815ad24bb8ca3a375eaf0659"
+  },
+  {
+   "name": "user_token",
+   "domain": ".doubao.com",
+   "path": "/",
+   "secure": false,
+   "httpOnly": true,
+   "expires": 1833289857.364721,
+   "size": 140,
+   "valuePrefix": "xftjQEbqkNc1yeT%2B4r%2F3"
+  },
+  {
+   "name": "LARK_SUITE_ACCESS_TOKEN",
+   "domain": ".doubao.com",
+   "path": "/",
+   "secure": false,
+   "httpOnly": true,
+   "expires": 1799334657.364861,
+   "size": 1091,
+   "valuePrefix": "eyJhbGciOiJFUzI1NiIsImZl"
+  }
+ ],
+ "jsonTargets": [
+  {
+   "id": "5BDD82E2457C462C364680EC2CDB9A3F",
+   "type": "page",
+   "url": "doubao://doubao-launcher/chat?viewId=101",
+   "title": "豆包",
+   "description": ""
+  },
+  {
+   "id": "F83951156177820C3615C01665DBEFD5",
+   "type": "page",
+   "url": "doubao://doubao-background/",
+   "title": "doubao://doubao-background",
+   "description": ""
+  },
+  {
+   "id": "A175F0B4078D9AEFDEB9B73134AA4995",
+   "type": "page",
+   "url": "doubao://doubao-chat/chat",
+   "title": "豆包",
+   "description": ""
+  }
+ ],
+ "pages": [
+  {
+   "id": "5BDD82E2457C462C364680EC2CDB9A3F",
+   "type": "page",
+   "url": "doubao://doubao-launcher/chat?viewId=101",
+   "title": "豆包",
+   "ws": "ws://127.0.0.1:9222/devtools/page/5BDD82E2457C462C364680EC2CDB9A3F",
+   "eval": {
+    "href": "chrome://doubao-launcher/chat?viewId=101",
+    "origin": "chrome://doubao-launcher",
+    "title": "豆包",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 SamanthaDoubao/2.41.16",
+    "langs": [
+     "zh-CN",
+     "zh"
+    ],
+    "platform": "Win32",
+    "uaData": {
+     "brands": [
+      {
+       "brand": "Chromium",
+       "version": "147"
+      },
+      {
+       "brand": "Not.A/Brand",
+       "version": "8"
+      }
+     ],
+     "mobile": false,
+     "platform": "Windows"
+    },
+    "hw": {
+     "hardwareConcurrency": 4,
+     "deviceMemory": 16,
+     "webdriver": false,
+     "onLine": true
+    },
+    "winKeyCount": 309,
+    "winKeys": [
+     "window",
+     "self",
+     "document",
+     "name",
+     "location",
+     "customElements",
+     "history",
+     "navigation",
+     "locationbar",
+     "menubar",
+     "personalbar",
+     "scrollbars",
+     "statusbar",
+     "toolbar",
+     "status",
+     "closed",
+     "frames",
+     "length",
+     "top",
+     "opener",
+     "parent",
+     "frameElement",
+     "navigator",
+     "origin",
+     "external",
+     "screen",
+     "innerWidth",
+     "innerHeight",
+     "scrollX",
+     "pageXOffset",
+     "scrollY",
+     "pageYOffset",
+     "visualViewport",
+     "screenX",
+     "screenY",
+     "outerWidth",
+     "outerHeight",
+     "devicePixelRatio",
+     "event",
+     "clientInformation",
+     "screenLeft",
+     "screenTop",
+     "styleMedia",
+     "onsearch",
+     "onappinstalled",
+     "onbeforeinstallprompt",
+     "onabort",
+     "onbeforeinput",
+     "onbeforematch",
+     "onbeforetoggle",
+     "onblur",
+     "oncancel",
+     "oncanplay",
+     "oncanplaythrough",
+     "onchange",
+     "onclick",
+     "onclose",
+     "oncommand",
+     "oncontentvisibilityautostatechange",
+     "oncontextlost",
+     "oncontextmenu",
+     "oncontextrestored",
+     "oncuechange",
+     "ondblclick",
+     "ondrag",
+     "ondragend",
+     "ondragenter",
+     "ondragleave",
+     "ondragover",
+     "ondragstart",
+     "ondrop",
+     "ondurationchange",
+     "onemptied",
+     "onended",
+     "onerror",
+     "onfocus",
+     "onformdata",
+     "oninput",
+     "oninvalid",
+     "onkeydown",
+     "onkeypress",
+     "onkeyup",
+     "onload",
+     "onloadeddata",
+     "onloadedmetadata",
+     "onloadstart",
+     "onmousedown",
+     "onmouseenter",
+     "onmouseleave",
+     "onmousemove",
+     "onmouseout",
+     "onmouseover",
+     "onmouseup",
+     "onmousewheel",
+     "onpause",
+     "onplay",
+     "onplaying",
+     "onprogress",
+     "onratechange",
+     "onreset",
+     "onresize",
+     "onscroll",
+     "onscrollend",
+     "onsecuritypolicyviolation",
+     "onseeked",
+     "onseeking",
+     "onselect",
+     "onslotchange",
+     "onstalled",
+     "onsubmit",
+     "onsuspend",
+     "ontimeupdate",
+     "ontoggle",
+     "onvolumechange",
+     "onwaiting",
+     "onwebkitanimationend",
+     "onwebkitanimationiteration",
+     "onwebkitanimationstart",
+     "onwebkittransitionend",
+     "onwheel",
+     "onauxclick",
+     "ongotpointercapture",
+     "onlostpointercapture",
+     "onpointerdown",
+     "onpointermove",
+     "onpointerup",
+     "onpointercancel",
+     "onpointerover",
+     "onpointerout",
+     "onpointerenter",
+     "onpointerleave",
+     "onselectstart",
+     "onselectionchange",
+     "onanimationcancel",
+     "onanimationend",
+     "onanimationiteration",
+     "onanimationstart",
+     "ontransitionrun",
+     "ontransitionstart",
+     "ontransitionend",
+     "ontransitioncancel",
+     "onbeforexrselect",
+     "onafterprint",
+     "onbeforeprint",
+     "onbeforeunload",
+     "onhashchange",
+     "onlanguagechange",
+     "onmessage",
+     "onmessageerror",
+     "onoffline",
+     "ononline",
+     "onpagehide",
+     "onpageshow",
+     "onpopstate",
+     "onrejectionhandled",
+     "onstorage",
+     "onunhandledrejection",
+     "onunload",
+     "isSecureContext",
+     "crossOriginIsolated",
+     "scheduler",
+     "performance",
+     "trustedTypes",
+     "crypto",
+     "indexedDB",
+     "localStorage",
+     "sessionStorage",
+     "alert",
+     "atob",
+     "blur",
+     "btoa",
+     "cancelAnimationFrame",
+     "cancelIdleCallback",
+     "captureEvents",
+     "clearInterval",
+     "clearTimeout",
+     "close",
+     "confirm",
+     "createImageBitmap",
+     "fetch",
+     "find",
+     "focus",
+     "getComputedStyle",
+     "getSelection",
+     "matchMedia",
+     "moveBy",
+     "moveTo",
+     "open",
+     "postMessage",
+     "print",
+     "prompt",
+     "queueMicrotask",
+     "releaseEvents",
+     "reportError",
+     "requestAnimationFrame",
+     "requestIdleCallback",
+     "resizeBy",
+     "resizeTo",
+     "scroll",
+     "scrollBy",
+     "scrollTo",
+     "setInterval",
+     "setTimeout",
+     "stop",
+     "structuredClone",
+     "webkitCancelAnimationFrame",
+     "webkitRequestAnimationFrame",
+     "originAgentCluster",
+     "viewport",
+     "onpageswap",
+     "onpagereveal",
+     "credentialless",
+     "fence",
+     "launchQueue",
+     "speechSynthesis",
+     "onscrollsnapchange",
+     "onscrollsnapchanging",
+     "ongamepadconnected",
+     "ongamepaddisconnected",
+     "webkitRequestFileSystem",
+     "webkitResolveLocalFileSystemURL",
+     "chrome",
+     "webExternal",
+     "__neotix_native_extensions__",
+     "ReadableBinaryStream",
+     "WritableBinaryStream",
+     "fps",
+     "__cloudDesktopVideoTrack",
+     "_aha_api",
+     "crashReport",
+     "cookieStore",
+     "ondevicemotion",
+     "ondeviceorientation",
+     "ondeviceorientationabsolute",
+     "onpointerrawupdate",
+     "caches",
+     "documentPictureInPicture",
+     "sharedStorage",
+     "fetchLater",
+     "getScreenDetails",
+     "queryLocalFonts",
+     "showDirectoryPicker",
+     "showOpenFilePicker",
+     "showSaveFilePicker",
+     "_MODERNJS_ROUTE_MANIFEST",
+     "inlineSlardarInstance",
+     "INLINE_SLARDAR_INSTANCE_NAME",
+     "inlineSlardarInstancePromise",
+     "TTWidInstance",
+     "__ttwidReady",
+     "reload",
+     "loadHtmlBoundaryCopy",
+     "__lark_office_host_public_path__",
+     "buildEnv",
+     "gfdatav1",
+     "docLoadTs",
+     "docLoadPerformanceTs",
+     "loadPerformance",
+     "chunk_@flow-web/desktop",
+     "__i18n__",
+     "__INIT_VMOK_DEPLOY_GLOBAL_DATA__",
+     "__GARFISH_INSULATION_VARIABLE__",
+     "__assetPrefix__",
+     "clearImmediate",
+     "setImmediate",
+     "__SLARDAR_REGISTRY__",
+     "a7r51826g2d0u693s",
+     "~effect/Fiber/currentFiber",
+     "__reactRouterVersion",
+     "LogPluginObject",
+     "saveAs",
+     "skill_store",
+     "_routeModules",
+     "_SSR_DATA",
+     "_ROUTER_DATA",
+     "loadTime",
+     "_sdkGlueVersionMap",
+     "bdms",
+     "onwheelx",
+     "_CHAT_APP_",
+     "saman",
+     "JSBridge",
+     "Native2JSBridge",
+     "ToutiaoJSBridge",
+     "xssV3",
+     "__zod_globalConfig",
+     "__zod_globalRegistry",
+     "DOMPurify",
+     "__CHAT_RENDER_DEBUG__",
+     "__spi",
+     "__FLOW_POLICY_DECISION_CONSUMER__",
+     "Prism",
+     "__VC_LOG__REPORT__",
+     "__flowConversationMembershipListeners",
+     "__flowConversationPinCommittedListeners",
+     "__flowConversationArchiveCommittedListeners",
+     "verifyCenter",
+     "__vc_is_render__",
+     "__VERIFY_CENTER_RUNTIME__",
+     "getCaptchaWebId",
+     "initVerifyOptions",
+     "renderCaptcha",
+     "autoRender",
+     "renderSecondVerifyWeb",
+     "SMS",
+     "initVerifyCenter",
+     "closeCaptcha",
+     "verifySDK",
+     "__flowConversationFactsOverrideGuard"
+    ],
+    "neotix": {
+     "type": "function",
+     "keys": [
+      "chain"
+     ]
+    },
+    "aha_api": {
+     "type": "object",
+     "keys": [
+      "events",
+      "device",
+      "ahabrowser",
+      "authority_control",
+      "appConfig",
+      "capabilities",
+      "chatbot",
+      "browser_use",
+      "clipboard",
+      "remoteDevice",
+      "localDevice",
+      "computerUse",
+      "commonTea",
+      "dialog",
+      "example",
+      "font",
+      "fs",
+      "git",
+      "imageViewer",
+      "log",
+      "mcp",
+      "navigation",
+      "preloading",
+      "resource",
+      "sandbox_fs",
+      "securityCenter",
+      "internal",
+      "slardar",
+      "storage",
+      "channels",
+      "system",
+      "textPicker",
+      "tnc",
+      "ui",
+      "webFetch",
+      "media_center",
+      "webview",
+      "widget",
+      "ahaBrowserTabs",
+      "block",
+      "account",
+      "manifest",
+      "transport"
+     ]
+    },
+    "saman": {
+     "type": "object",
+     "keys": [
+      "chat"
+     ]
+    },
+    "JSBridge": {
+     "type": "object",
+     "keys": [
+      "call",
+      "on",
+      "once",
+      "off",
+      "trigger",
+      "setAppID",
+      "_fetchQueue",
+      "_handleMessageFromApp",
+      "_handleMessageFromToutiao"
+     ]
+    },
+    "Native2JSBridge": {
+     "type": "object",
+     "keys": [
+      "call",
+      "on",
+      "once",
+      "off",
+      "trigger",
+      "setAppID",
+      "_fetchQueue",
+      "_handleMessageFromApp",
+      "_handleMessageFromToutiao"
+     ]
+    },
+    "ToutiaoJSBridge": {
+     "type": "object",
+     "keys": [
+      "call",
+      "on",
+      "once",
+      "off",
+      "trigger",
+      "setAppID",
+      "_fetchQueue",
+      "_handleMessageFromApp",
+      "_handleMessageFromToutiao"
+     ]
+    },
+    "native_extensions": {
+     "towel": {}
+    },
+    "bridgeLikeKeys": [
+     "__neotix_native_extensions__",
+     "_aha_api",
+     "saman",
+     "JSBridge",
+     "Native2JSBridge",
+     "ToutiaoJSBridge"
+    ],
+    "process": null,
+    "require": "undefined/undefined/undefined",
+    "localStorage": {
+     "keys": [
+      "user_language_code",
+      "__tea_cache_first_582478",
+      "__msuuid__",
+      "client_brand_info",
+      "samantha_aha_web_device_id",
+      "xmst",
+      "client_device_info",
+      "mode_select_value",
+      "share_app_track_entrance",
+      "_isInternalUser",
+      "client_cloud_config",
+      "i18nextLng",
+      "ug_sidebar_landing_empty_at:guest",
+      "__tea_sdk_ab_version_582478",
+      "text.00d51bf0012811ee97fd5fdb0b0365a9.web.zh",
+      "__tea_cache_refer_582478",
+      "SLARDARflow_web",
+      "samantha_web_web_id",
+      "version.00d51bf0012811ee97fd5fdb0b0365a9.web.zh",
+      "lib_fg__tea",
+      "s_v_web_id",
+      "doubao-authorization-mode",
+      "flow_user_country",
+      "__tea_cache_tokens_582478"
+     ],
+     "sample": {
+      "user_language_code": "zh",
+      "__tea_cache_first_582478": "1",
+      "__msuuid__": "e93a0be5-eba0-45be-b4dc-5c6ac8d90122",
+      "client_brand_info": "{\"channel\":\"1001\",\"chromiumVersion\":\"147.0.7727.149\",\"companyFullName\":\"Beijing Chuntian Zhiyun Technology Co., Ltd.\",\"productFullName\":\"Doubao\",\"copyright\":\"Copyright 2026 Beijing Chuntian Zhiyun Technology Co., Ltd. All rights reserved.\",\"version\":\"2.41.16\",\"buildChannel\":\"win\"}",
+      "samantha_aha_web_device_id": "web_f23614a8ec8140a1bd622d231ca2b468",
+      "xmst": "gzhmCcIc0ei7n9gGlhA3o-zEbAb_e0VCtf7_qofpe6rfGUS4O8AdFIM0YK9-p1MSGrHyb-ku8GRX1m6tHtYUTwwclKw7m0-turgOP2M4uJOrtLtB7NEX9eTjX693VrA5d22Ckd2DuXeQ_y3pkwKlAC6T8XfqBTjcZBk=",
+      "client_device_info": "{\"deviceId\":\"2864654720709530\",\"ugUtmSource\":\"1001\",\"appChannel\":\"1001\",\"appId\":582478,\"appName\":\"doubao\",\"appVersion\":\"2.41.16\",\"architectureApp\":\"x86_64\",\"architectureChip\":\"x86_64\",\"chromiumVersion\":\"147.0.7727.149\",\"clientVersion\":\"2.41.16\",\"currentLaunchTime\":1798729823724,\"deviceIdCustom\":\"2864654720709530\",\"deviceModel\":\"Virtual Machine\",\"enableLocalHomepage\":0,\"firstLaunchTime\":1798729788355,\"iid\":\"2864654720959386\",\"isCici\":false,\"isNew\":false,\"language\":\"zh-CN\",\"oldDeviceId\":\"\",\"osName\":\"windows\",\"osVersion\":\"10.0.26100\",\"packageName\":\"Doubao_installer_2.41.16\",\"perviousLaunchTime\":0,\"perviousShutdownTime\":0,\"platform\":\"desktop\",\"ugAdId\":null,\"ugAdName\":null,\"ugAdsetId\":null,\"ugAdsetName\":null,\"ugAfid\":null,\"ugCampaignId\":null,\"ugCampaignName\":null,\"ugChannel\":null,\"ugClickId\":null,\"ugConsentStatus\":null,\"ugFbclid\":null,\"ugGbraid\":null,\"ugGclid\":null,\"ugKeyword\":null,\"ugMatchType\":null,\"ugMedium\":null,\"ugOriginalUrl\":null,\"ugPlacement\":null,\"ugRrclid\":null,\"ugSource\":null,\"ug",
+      "mode_select_value": "9",
+      "share_app_track_entrance": "launcher",
+      "_isInternalUser": "false",
+      "client_cloud_config": "{}",
+      "i18nextLng": "zh",
+      "ug_sidebar_landing_empty_at:guest": "1798729839573",
+      "__tea_sdk_ab_version_582478": "{\"data\":{\"VMSDK\":{\"val\":0,\"vid\":\"92738916\"},\"ai_space_coding_tab_enable\":{\"val\":true,\"vid\":\"91057181\"},\"ai_space_enable_file_preview\":{\"val\":true,\"vid\":\"91199715\"},\"ai_space_media_askdoubao_enable\":{\"val\":true,\"vid\":\"91007794\"},\"ai_space_use_new_download\":{\"val\":true,\"vid\":\"90982815\"},\"ai_space_use_new_file_preview\":{\"val\":true,\"vid\":\"91231835\"},\"ai_speech_guide_url\":{\"val\":\"https://team.doubao.com/zh/blog/%E4%B8%80%E5%8F%A5%E8%AF%9D%E8%BD%BB%E6%9D%BE-p-%E5%9B%BE-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%9B%BE%E5%83%8F%E7%BC%96%E8%BE%91%E6%A8%A1%E5%9E%8Bseededit%E5%8F%91%E5%B8%83-%E4%BA%A7%E5%93%81%E7%AB%AF%E5%8F%AF%E4%BD%93%E9%AA%8C?view_from=blog\",\"vid\":\"11300560\"},\"always_auto_translate_by_default\":{\"val\":true,\"vid\":\"11960273\"},\"always_show_writing_upload_btn\":{\"val\":true,\"vid\":\"90938185\"},\"always_use_ai_translate\":{\"val\":true,\"vid\":\"90978823\"},\"artifact_share_resource_types\":{\"val\":[2,4],\"vid\":\"90968384\"},\"chat_list_type\":{\"val\":1,\"vid\":\"90114498\"},\"cmd_user_logout\":{\"val\":true,\"vid\"",
+      "text.00d51bf0012811ee97fd5fdb0b0365a9.web.zh": "{\"11\":\"啊\",\"- model_menu_option_desc_work_task_2.1pro_cn\":\"执行 agent 任务，2.1 Pro\",\"- model_menu_option_desc_work_task_2.1turbo_cn\":\"执行 agent 任务，2.1 Turbo\",\"11_11_cn\":\"示例\",\"20240901_Cici_onboarding_1\":\"你能为我做什么呢？\",\"20240901_Cici_onboarding_10\":\"有什么简单的解压方式呢？\",\"20240901_Cici_onboarding_11\":\"帮我写份简历大纲\",\"20240901_Cici_onboarding_12\":\"规划一趟旅程，像当地人一样体验东京\",\"20240901_Cici_onboarding_13\":\"写一篇关于全球变暖的文章\",\"20240901_Cici_onboarding_14\":\"创作一份有关护肤的 TikTok 脚本\",\"20240901_Cici_onboarding_15\":\"画一幅画，摄影，侧面视角，海滩边的迷人男性\",\"20240901_Cici_onboarding_16\":\"如何烹饪印度咖喱鸡？\",\"20240901_Cici_onboarding_17\":\"如何向暗恋对象表白？\",\"20240901_Cici_onboarding_18\":\"制定一个为期 1 个月的运动计划\",\"20240901_Cici_onboarding_19\":\"给朋友生日惊喜的点子\",\"20240901_Cici_onboarding_2\":\"查询今天的天气\",\"20240901_Cici_onboarding_20\":\"写一则甜蜜的短信给我的暗恋对象\",\"20240901_Cici_onboarding_21\":\"用五岁小孩能懂的方式来解释虚拟现实\",\"20240901_Cici_onboarding_22\":\"规划一趟旅程，像当地人一样体验夏威夷\",\"20240901_Cici_onboarding_3\":\"有什么便宜的午餐可以做？\",\"20240901_Cici_onboarding_4\":\"如何在 Excel 中找到重复的数据？\",\"20240901_Cici_onboarding_5\":\"哪款手机最划算？\",\"20",
+      "__tea_cache_refer_582478": "{\"refer_key\":\"\",\"refer_title\":\"/chat\",\"refer_manual_key\":\"\",\"routeChange\":false}",
+      "SLARDARflow_web": "JTdCJTIydXNlcklkJTIyOiUyMmU5MmNiNDk3LTJjYjgtNDExOS1iOWEzLWY3NjRkNGEwNDc5OSUyMiwlMjJkZXZpY2VJZCUyMjolMjJjNzQ1ZmIyMS1kYzlmLTQ5OWUtYmM5Yy0wZTU5MTMwYmIwNDQlMjIsJTIyZXhwaXJlcyUyMjoxODA2NTA1ODMyOTYyJTdE",
+      "samantha_web_web_id": "{\"web_id\":\"7725485721886869028\",\"tt_wid\":\"1%7C1NaJbJM2_V_vfR6MicEv7wfOTC80_5GN1cEhot8feD4%7C1798729825%7C3ddfb1567e50a8c91b756df06b60b72d71edb361b810b96519d45100153d41c2\"}",
+      "version.00d51bf0012811ee97fd5fdb0b0365a9.web.zh": "\"1798717817931658000\"",
+      "lib_fg__tea": "{\"VMSDK\":false,\"ai_space_coding_tab_enable\":true,\"ai_space_enable_file_preview\":true,\"ai_space_media_askdoubao_enable\":true,\"ai_space_use_new_download\":true,\"ai_space_use_new_file_preview\":true,\"ai_speech_guide_url\":\"https://team.doubao.com/zh/blog/%E4%B8%80%E5%8F%A5%E8%AF%9D%E8%BD%BB%E6%9D%BE-p-%E5%9B%BE-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%9B%BE%E5%83%8F%E7%BC%96%E8%BE%91%E6%A8%A1%E5%9E%8Bseededit%E5%8F%91%E5%B8%83-%E4%BA%A7%E5%93%81%E7%AB%AF%E5%8F%AF%E4%BD%93%E9%AA%8C?view_from=blog\",\"always_auto_translate_by_default\":true,\"always_show_writing_upload_btn\":true,\"always_use_ai_translate\":true,\"artifact_share_resource_types\":[2,4],\"chat_list_type\":1,\"cmd_user_logout\":true,\"create_bot_auto_fill_web\":true,\"desktop_launcher_tts_switch\":true,\"desktop_new_tab_web_input\":true,\"desktop_voice_chat_vui\":true,\"desktop_web_ai_guidance\":true,\"disable_pdf_translate_service\":{\"value\":\"1\"},\"ec_tabkit_schema_rules_v2\":{\"anchor_url_host\":[\".bytegecko.com\",\".douyin.com\",\".jinritemai.com\",\".ecombdpage",
+      "s_v_web_id": "verify_mybpaz6m_pgo93ySs_6nhn_4kS0_98hS_pHbUPhv0TVyF",
+      "doubao-authorization-mode": "{\"mode\":\"ask_risky\",\"confirmedAlwaysAllow\":false}",
+      "flow_user_country": "US",
+      "__tea_cache_tokens_582478": "{\"web_id\":\"7725485602057029146\",\"user_unique_id\":\"2864654720709530\",\"timestamp\":1798729833437,\"_type_\":\"default\"}"
+     }
+    },
+    "sessionStorage": {
+     "keys": [
+      "flow_web_chat_window_key",
+      "is_report_event",
+      "_symbol_load_home_chat_tab_web_id",
+      "__msuuid__",
+      "__tea_session_id_582478"
+     ],
+     "sample": {
+      "flow_web_chat_window_key": "ef288bf7-fc41-4357-8468-9a0e1b9df35c",
+      "is_report_event": "1",
+      "_symbol_load_home_chat_tab_web_id": "1798729833456",
+      "__msuuid__": "e93a0be5-eba0-45be-b4dc-5c6ac8d90122",
+      "__tea_session_id_582478": "{\"sessionId\":\"85ee803a-75cc-4006-9a41-1bece4d87cfc\",\"timestamp\":1798729849135}"
+     }
+    },
+    "cookie": "",
+    "scripts": [
+     "inline:122",
+     "inline:1042",
+     "inline:7293",
+     "chrome://doubao-launcher/slardar/fe/sdk-web/browser.1.16.9.cn.js?bid=flow_web&globalName=inlineSlardarInstance",
+     "chrome://doubao-launcher/static/js/slardar-sample.c1493fbfc4.js",
+     "chrome://doubao-launcher/ttwid/pure.umd.production.js",
+     "inline:774",
+     "inline:2100",
+     "inline:82",
+     "chrome://doubao-launcher/static/js/lib-polyfill.9de87b09e8.js",
+     "chrome://doubao-launcher/static/js/launcher.b092481dff.js",
+     "inline:213",
+     "inline:120",
+     "chrome://doubao-launcher/slardar/fe/sdk-web/plugins/common-monitors.1.16.9.js",
+     "chrome://doubao-launcher/slardar/fe/sdk-web/plugins/action.1.16.9.js",
+     "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/verifycenter/1.0.0.450/index.js",
+     "inline:749"
+    ],
+    "frames": 0,
+    "resources": {
+     "count": 49,
+     "items": [
+      {
+       "name": "https://www.doubao.com/ttwid/check/",
+       "type": "xmlhttprequest",
+       "dur": 404,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_web/settings/browser-settings?bid=flow_web&store=1",
+       "type": "xmlhttprequest",
+       "dur": 108,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/service/2/abtest_config/",
+       "type": "xmlhttprequest",
+       "dur": 743,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 704,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/check_and_get_text/00d51bf0012811ee97fd5fdb0b0365a9/normal/web?lang=zh,zh&version=1798717817931658000",
+       "type": "xmlhttprequest",
+       "dur": 238,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/tobid",
+       "type": "xmlhttprequest",
+       "dur": 580,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/launch/core?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 369,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/theme/config?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_",
+       "type": "xmlhttprequest",
+       "dur": 342,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/skill/list?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao",
+       "type": "xmlhttprequest",
+       "dur": 402,
+       "size": 0
+      },
+      {
+       "name": "https://accounts.doubao.com/passport/account/info/v2/?aid=582478&account_sdk_source=web&sdk_version=2.2.11-doubao.0&device_id=2864654720709530&device_platform=desktop",
+       "type": "xmlhttprequest",
+       "dur": 1211,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 397,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 344,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 350,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 332,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 560,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 353,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/app_framework/sidebar?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doub",
+       "type": "xmlhttprequest",
+       "dur": 433,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/slot/action_bar_v3/brief_list?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_versio",
+       "type": "xmlhttprequest",
+       "dur": 581,
+       "size": 0
+      },
+      {
+       "name": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/doubao_avatar_red_v2.png",
+       "type": "img",
+       "dur": 8,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/config/pull?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 351,
+       "size": 0
+      },
+      {
+       "name": "https://accounts.doubao.com/passport/safe/csrf_token/?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_pc_v",
+       "type": "xmlhttprequest",
+       "dur": 333,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/slot/action_bar_v3/get_item_conf?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_ver",
+       "type": "xmlhttprequest",
+       "dur": 426,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/ug/campaign/landing/report?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2",
+       "type": "xmlhttprequest",
+       "dur": 315,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/ug/campaign/landing/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41",
+       "type": "xmlhttprequest",
+       "dur": 369,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 454,
+       "size": 0
+      },
+      {
+       "name": "https://mon.zijieapi.com/monitor_web/settings/browser-settings?bid=verify_center_cn&store=1",
+       "type": "xmlhttprequest",
+       "dur": 3,
+       "size": 0
+      },
+      {
+       "name": "https://vcs.zijieapi.com/vc/setting?repoId=579047&aid=582478&iid=2864654720959386&did=2864654720709530",
+       "type": "xmlhttprequest",
+       "dur": 548,
+       "size": 0
+      },
+      {
+       "name": "https://p3-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/icon/ea27c4e0cacc4091b9f74c25980267a7~tplv-a9rns2rl98-image-qvalue.png?lk3s=8e244e95&rcl=2026123117394830003EC17C93C34B453E&rrcfp=7e5102ae&x-expires=1830245988&x-signature=YV4wJ",
+       "type": "img",
+       "dur": 422,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/im/chain/recent_conv?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&douba",
+       "type": "xmlhttprequest",
+       "dur": 386,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/basic/launch?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_",
+       "type": "xmlhttprequest",
+       "dur": 363,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/im/launch?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_pc_",
+       "type": "xmlhttprequest",
+       "dur": 367,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/skill/recommend?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&d",
+       "type": "xmlhttprequest",
+       "dur": 560,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/call/downgrade_config_pc?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&pc_version=2.41.16&doubao_pc_version=2.41",
+       "type": "xmlhttprequest",
+       "dur": 312,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/commerce/sale/subscription/entry/config/?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=286465472070953",
+       "type": "xmlhttprequest",
+       "dur": 282,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/commerce/sale/subscription/entry/config/?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=286465472070953",
+       "type": "xmlhttprequest",
+       "dur": 279,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/im/chain/recent_conv?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&douba",
+       "type": "xmlhttprequest",
+       "dur": 683,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/ab/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&douba",
+       "type": "xmlhttprequest",
+       "dur": 459,
+       "size": 0
+      },
+      {
+       "name": "https://accounts.doubao.com/passport/web/auth/get_oauth_token/?passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=582478&language=zh&account_app_language=zh-CN&ts=1798718400&multi_login=1&account_sdk_source=w",
+       "type": "xmlhttprequest",
+       "dur": 343,
+       "size": 0
+      },
+      {
+       "name": "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/verifycenter/1.0.0.450/index.js",
+       "type": "script",
+       "dur": 2,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/config/pull?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 332,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 362,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/im/message/send_rate_limit?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16",
+       "type": "xmlhttprequest",
+       "dur": 300,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 359,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 395,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/config/pull?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 310,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 242,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 351,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 362,
+       "size": 0
+      },
+      {
+       "name": "https://mssdk.bytedance.com/web/r/token?ms_appid=582478",
+       "type": "xmlhttprequest",
+       "dur": 798,
+       "size": 0
+      }
+     ]
+    }
+   },
+   "screenshot": "out/shot_page_1.png"
+  },
+  {
+   "id": "F83951156177820C3615C01665DBEFD5",
+   "type": "page",
+   "url": "doubao://doubao-background/",
+   "title": "doubao://doubao-background",
+   "ws": "ws://127.0.0.1:9222/devtools/page/F83951156177820C3615C01665DBEFD5",
+   "eval": {
+    "href": "chrome://doubao-background/",
+    "origin": "chrome://doubao-background",
+    "title": "",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 SamanthaDoubao/2.41.16",
+    "langs": [
+     "zh-CN"
+    ],
+    "platform": "Win32",
+    "uaData": {
+     "brands": [
+      {
+       "brand": "Chromium",
+       "version": "147"
+      },
+      {
+       "brand": "Not.A/Brand",
+       "version": "8"
+      }
+     ],
+     "mobile": false,
+     "platform": "Windows"
+    },
+    "hw": {
+     "hardwareConcurrency": 4,
+     "deviceMemory": 16,
+     "webdriver": false,
+     "onLine": true
+    },
+    "winKeyCount": 295,
+    "winKeys": [
+     "window",
+     "self",
+     "document",
+     "name",
+     "location",
+     "customElements",
+     "history",
+     "navigation",
+     "locationbar",
+     "menubar",
+     "personalbar",
+     "scrollbars",
+     "statusbar",
+     "toolbar",
+     "status",
+     "closed",
+     "frames",
+     "length",
+     "top",
+     "opener",
+     "parent",
+     "frameElement",
+     "navigator",
+     "origin",
+     "external",
+     "screen",
+     "innerWidth",
+     "innerHeight",
+     "scrollX",
+     "pageXOffset",
+     "scrollY",
+     "pageYOffset",
+     "visualViewport",
+     "screenX",
+     "screenY",
+     "outerWidth",
+     "outerHeight",
+     "devicePixelRatio",
+     "event",
+     "clientInformation",
+     "screenLeft",
+     "screenTop",
+     "styleMedia",
+     "onsearch",
+     "onappinstalled",
+     "onbeforeinstallprompt",
+     "onabort",
+     "onbeforeinput",
+     "onbeforematch",
+     "onbeforetoggle",
+     "onblur",
+     "oncancel",
+     "oncanplay",
+     "oncanplaythrough",
+     "onchange",
+     "onclick",
+     "onclose",
+     "oncommand",
+     "oncontentvisibilityautostatechange",
+     "oncontextlost",
+     "oncontextmenu",
+     "oncontextrestored",
+     "oncuechange",
+     "ondblclick",
+     "ondrag",
+     "ondragend",
+     "ondragenter",
+     "ondragleave",
+     "ondragover",
+     "ondragstart",
+     "ondrop",
+     "ondurationchange",
+     "onemptied",
+     "onended",
+     "onerror",
+     "onfocus",
+     "onformdata",
+     "oninput",
+     "oninvalid",
+     "onkeydown",
+     "onkeypress",
+     "onkeyup",
+     "onload",
+     "onloadeddata",
+     "onloadedmetadata",
+     "onloadstart",
+     "onmousedown",
+     "onmouseenter",
+     "onmouseleave",
+     "onmousemove",
+     "onmouseout",
+     "onmouseover",
+     "onmouseup",
+     "onmousewheel",
+     "onpause",
+     "onplay",
+     "onplaying",
+     "onprogress",
+     "onratechange",
+     "onreset",
+     "onresize",
+     "onscroll",
+     "onscrollend",
+     "onsecuritypolicyviolation",
+     "onseeked",
+     "onseeking",
+     "onselect",
+     "onslotchange",
+     "onstalled",
+     "onsubmit",
+     "onsuspend",
+     "ontimeupdate",
+     "ontoggle",
+     "onvolumechange",
+     "onwaiting",
+     "onwebkitanimationend",
+     "onwebkitanimationiteration",
+     "onwebkitanimationstart",
+     "onwebkittransitionend",
+     "onwheel",
+     "onauxclick",
+     "ongotpointercapture",
+     "onlostpointercapture",
+     "onpointerdown",
+     "onpointermove",
+     "onpointerup",
+     "onpointercancel",
+     "onpointerover",
+     "onpointerout",
+     "onpointerenter",
+     "onpointerleave",
+     "onselectstart",
+     "onselectionchange",
+     "onanimationcancel",
+     "onanimationend",
+     "onanimationiteration",
+     "onanimationstart",
+     "ontransitionrun",
+     "ontransitionstart",
+     "ontransitionend",
+     "ontransitioncancel",
+     "onbeforexrselect",
+     "onafterprint",
+     "onbeforeprint",
+     "onbeforeunload",
+     "onhashchange",
+     "onlanguagechange",
+     "onmessage",
+     "onmessageerror",
+     "onoffline",
+     "ononline",
+     "onpagehide",
+     "onpageshow",
+     "onpopstate",
+     "onrejectionhandled",
+     "onstorage",
+     "onunhandledrejection",
+     "onunload",
+     "isSecureContext",
+     "crossOriginIsolated",
+     "scheduler",
+     "performance",
+     "trustedTypes",
+     "crypto",
+     "indexedDB",
+     "localStorage",
+     "sessionStorage",
+     "alert",
+     "atob",
+     "blur",
+     "btoa",
+     "cancelAnimationFrame",
+     "cancelIdleCallback",
+     "captureEvents",
+     "clearInterval",
+     "clearTimeout",
+     "close",
+     "confirm",
+     "createImageBitmap",
+     "fetch",
+     "find",
+     "focus",
+     "getComputedStyle",
+     "getSelection",
+     "matchMedia",
+     "moveBy",
+     "moveTo",
+     "open",
+     "postMessage",
+     "print",
+     "prompt",
+     "queueMicrotask",
+     "releaseEvents",
+     "reportError",
+     "requestAnimationFrame",
+     "requestIdleCallback",
+     "resizeBy",
+     "resizeTo",
+     "scroll",
+     "scrollBy",
+     "scrollTo",
+     "setInterval",
+     "setTimeout",
+     "stop",
+     "structuredClone",
+     "webkitCancelAnimationFrame",
+     "webkitRequestAnimationFrame",
+     "originAgentCluster",
+     "viewport",
+     "onpageswap",
+     "onpagereveal",
+     "credentialless",
+     "fence",
+     "launchQueue",
+     "speechSynthesis",
+     "onscrollsnapchange",
+     "onscrollsnapchanging",
+     "ongamepadconnected",
+     "ongamepaddisconnected",
+     "webkitRequestFileSystem",
+     "webkitResolveLocalFileSystemURL",
+     "chrome",
+     "webExternal",
+     "__neotix_native_extensions__",
+     "ReadableBinaryStream",
+     "WritableBinaryStream",
+     "fps",
+     "__cloudDesktopVideoTrack",
+     "_aha_api",
+     "crashReport",
+     "cookieStore",
+     "ondevicemotion",
+     "ondeviceorientation",
+     "ondeviceorientationabsolute",
+     "onpointerrawupdate",
+     "caches",
+     "documentPictureInPicture",
+     "sharedStorage",
+     "fetchLater",
+     "getScreenDetails",
+     "queryLocalFonts",
+     "showDirectoryPicker",
+     "showOpenFilePicker",
+     "showSaveFilePicker",
+     "_MODERNJS_ROUTE_MANIFEST",
+     "inlineSlardarInstance",
+     "INLINE_SLARDAR_INSTANCE_NAME",
+     "inlineSlardarInstancePromise",
+     "reload",
+     "loadHtmlBoundaryCopy",
+     "__lark_office_host_public_path__",
+     "buildEnv",
+     "gfdatav1",
+     "docLoadTs",
+     "docLoadPerformanceTs",
+     "loadPerformance",
+     "__SLARDAR_REGISTRY__",
+     "chunk_@flow-web/desktop",
+     "__i18n__",
+     "__INIT_VMOK_DEPLOY_GLOBAL_DATA__",
+     "__GARFISH_INSULATION_VARIABLE__",
+     "__assetPrefix__",
+     "clearImmediate",
+     "setImmediate",
+     "a7r51826g2d0u693s",
+     "__reactRouterVersion",
+     "LogPluginObject",
+     "~effect/Fiber/currentFiber",
+     "skill_store",
+     "_routeModules",
+     "_SSR_DATA",
+     "_ROUTER_DATA",
+     "_sdkGlueVersionMap",
+     "bdms",
+     "onwheelx",
+     "__zod_globalConfig",
+     "__zod_globalRegistry",
+     "saman",
+     "__spi",
+     "JSBridge",
+     "Native2JSBridge",
+     "ToutiaoJSBridge",
+     "__VC_LOG__REPORT__",
+     "verifyCenter",
+     "__vc_is_render__",
+     "__VERIFY_CENTER_RUNTIME__",
+     "getCaptchaWebId",
+     "initVerifyOptions",
+     "renderCaptcha",
+     "autoRender",
+     "renderSecondVerifyWeb",
+     "SMS",
+     "initVerifyCenter",
+     "closeCaptcha",
+     "verifySDK"
+    ],
+    "neotix": {
+     "type": "function",
+     "keys": [
+      "chain"
+     ]
+    },
+    "aha_api": {
+     "type": "object",
+     "keys": [
+      "events",
+      "device",
+      "ahabrowser",
+      "authority_control",
+      "appConfig",
+      "capabilities",
+      "chatbot",
+      "browser_use",
+      "clipboard",
+      "remoteDevice",
+      "localDevice",
+      "computerUse",
+      "commonTea",
+      "dialog",
+      "example",
+      "font",
+      "fs",
+      "git",
+      "imageViewer",
+      "log",
+      "mcp",
+      "navigation",
+      "preloading",
+      "resource",
+      "sandbox_fs",
+      "securityCenter",
+      "internal",
+      "slardar",
+      "storage",
+      "channels",
+      "system",
+      "textPicker",
+      "tnc",
+      "ui",
+      "webFetch",
+      "media_center",
+      "webview",
+      "widget",
+      "ahaBrowserTabs",
+      "block",
+      "account",
+      "manifest",
+      "transport"
+     ]
+    },
+    "saman": {
+     "type": "object",
+     "keys": [
+      "chat"
+     ]
+    },
+    "JSBridge": {
+     "type": "object",
+     "keys": [
+      "call",
+      "on",
+      "once",
+      "off",
+      "trigger",
+      "setAppID",
+      "_fetchQueue",
+      "_handleMessageFromApp",
+      "_handleMessageFromToutiao"
+     ]
+    },
+    "Native2JSBridge": {
+     "type": "object",
+     "keys": [
+      "call",
+      "on",
+      "once",
+      "off",
+      "trigger",
+      "setAppID",
+      "_fetchQueue",
+      "_handleMessageFromApp",
+      "_handleMessageFromToutiao"
+     ]
+    },
+    "ToutiaoJSBridge": {
+     "type": "object",
+     "keys": [
+      "call",
+      "on",
+      "once",
+      "off",
+      "trigger",
+      "setAppID",
+      "_fetchQueue",
+      "_handleMessageFromApp",
+      "_handleMessageFromToutiao"
+     ]
+    },
+    "native_extensions": {
+     "towel": {}
+    },
+    "bridgeLikeKeys": [
+     "__neotix_native_extensions__",
+     "_aha_api",
+     "saman",
+     "JSBridge",
+     "Native2JSBridge",
+     "ToutiaoJSBridge"
+    ],
+    "process": null,
+    "require": "undefined/undefined/undefined",
+    "localStorage": {
+     "keys": [
+      "user_language_code",
+      "__tea_cache_first_582478",
+      "__msuuid__",
+      "client_brand_info",
+      "xmst",
+      "client_device_info",
+      "_isInternalUser",
+      "client_cloud_config",
+      "i18nextLng",
+      "__tea_sdk_ab_version_582478",
+      "__tea_cache_refer_582478",
+      "SLARDARflow_web",
+      "samantha_web_web_id",
+      "s_v_web_id",
+      "__tea_cache_tokens_582478"
+     ],
+     "sample": {
+      "user_language_code": "zh",
+      "__tea_cache_first_582478": "1",
+      "__msuuid__": "b510602c-7a0c-41db-942a-202f374553ca",
+      "client_brand_info": "{\"channel\":\"1001\",\"chromiumVersion\":\"147.0.7727.149\",\"companyFullName\":\"Beijing Chuntian Zhiyun Technology Co., Ltd.\",\"productFullName\":\"Doubao\",\"copyright\":\"Copyright 2026 Beijing Chuntian Zhiyun Technology Co., Ltd. All rights reserved.\",\"version\":\"2.41.16\",\"buildChannel\":\"win\"}",
+      "xmst": "21ncbwZk0U_9d-0VjbhCuqgt2o4lQVSkUmK9YBuNb2M2z5pBy_3M2LkbalTFVdUb22ojVSNp1CU3hcO8SfvTK-bkwYJTpvG1rvTigWlJ3xU2frfaihdVi0muPa1EKo_djIw4zJsoadIgKIFZxdh9XXAzUi7dklIweiI=",
+      "client_device_info": "{\"deviceId\":\"2864654720709530\",\"ugUtmSource\":\"1001\",\"appChannel\":\"1001\",\"appId\":582478,\"appName\":\"doubao\",\"appVersion\":\"2.41.16\",\"architectureApp\":\"x86_64\",\"architectureChip\":\"x86_64\",\"chromiumVersion\":\"147.0.7727.149\",\"clientVersion\":\"2.41.16\",\"currentLaunchTime\":1798729823724,\"deviceIdCustom\":\"2864654720709530\",\"deviceModel\":\"Virtual Machine\",\"enableLocalHomepage\":0,\"firstLaunchTime\":1798729788355,\"iid\":\"2864654720959386\",\"isCici\":false,\"isNew\":false,\"language\":\"zh-CN\",\"oldDeviceId\":\"\",\"osName\":\"windows\",\"osVersion\":\"10.0.26100\",\"packageName\":\"Doubao_installer_2.41.16\",\"perviousLaunchTime\":0,\"perviousShutdownTime\":0,\"platform\":\"desktop\",\"ugAdId\":null,\"ugAdName\":null,\"ugAdsetId\":null,\"ugAdsetName\":null,\"ugAfid\":null,\"ugCampaignId\":null,\"ugCampaignName\":null,\"ugChannel\":null,\"ugClickId\":null,\"ugConsentStatus\":null,\"ugFbclid\":null,\"ugGbraid\":null,\"ugGclid\":null,\"ugKeyword\":null,\"ugMatchType\":null,\"ugMedium\":null,\"ugOriginalUrl\":null,\"ugPlacement\":null,\"ugRrclid\":null,\"ugSource\":null,\"ug",
+      "_isInternalUser": "false",
+      "client_cloud_config": "{}",
+      "i18nextLng": "zh",
+      "__tea_sdk_ab_version_582478": "{\"data\":{\"VMSDK\":{\"val\":0,\"vid\":\"92738916\"},\"ai_space_coding_tab_enable\":{\"val\":true,\"vid\":\"91057181\"},\"ai_space_enable_file_preview\":{\"val\":true,\"vid\":\"91199715\"},\"ai_space_media_askdoubao_enable\":{\"val\":true,\"vid\":\"91007794\"},\"ai_space_use_new_download\":{\"val\":true,\"vid\":\"90982815\"},\"ai_space_use_new_file_preview\":{\"val\":true,\"vid\":\"91231835\"},\"ai_speech_guide_url\":{\"val\":\"https://team.doubao.com/zh/blog/%E4%B8%80%E5%8F%A5%E8%AF%9D%E8%BD%BB%E6%9D%BE-p-%E5%9B%BE-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%9B%BE%E5%83%8F%E7%BC%96%E8%BE%91%E6%A8%A1%E5%9E%8Bseededit%E5%8F%91%E5%B8%83-%E4%BA%A7%E5%93%81%E7%AB%AF%E5%8F%AF%E4%BD%93%E9%AA%8C?view_from=blog\",\"vid\":\"11300560\"},\"always_auto_translate_by_default\":{\"val\":true,\"vid\":\"11960273\"},\"always_show_writing_upload_btn\":{\"val\":true,\"vid\":\"90938185\"},\"always_use_ai_translate\":{\"val\":true,\"vid\":\"90978823\"},\"artifact_share_resource_types\":{\"val\":[2,4],\"vid\":\"90968384\"},\"chat_list_type\":{\"val\":1,\"vid\":\"90114498\"},\"cmd_user_logout\":{\"val\":true,\"vid\"",
+      "__tea_cache_refer_582478": "{\"refer_key\":\"\",\"refer_title\":\"/\",\"refer_manual_key\":\"\",\"routeChange\":false}",
+      "SLARDARflow_web": "JTdCJTIydXNlcklkJTIyOiUyMjJlYWViMDU1LWU5ZjEtNDZiZS1iNWIzLWEyMTFkN2RmNGY0NyUyMiwlMjJkZXZpY2VJZCUyMjolMjIwZmViYzU5ZC02YTVlLTRhMjQtOTk5OS1iY2NmZTE3ODU4MWElMjIsJTIyZXhwaXJlcyUyMjoxODA2NTA1ODI1OTY1JTdE",
+      "samantha_web_web_id": "{\"tt_wid\":\"1%7C1NaJbJM2_V_vfR6MicEv7wfOTC80_5GN1cEhot8feD4%7C1798729825%7C3ddfb1567e50a8c91b756df06b60b72d71edb361b810b96519d45100153d41c2\",\"web_id\":\"7725485721886869028\"}",
+      "s_v_web_id": "verify_mybpa7oy_G2Yv15rR_jSBN_42Me_Bs9t_G4Q2M1fJg7dT",
+      "__tea_cache_tokens_582478": "{\"web_id\":\"7725485636816307762\",\"user_unique_id\":\"2864654720709530\",\"timestamp\":1798729826365,\"_type_\":\"default\"}"
+     }
+    },
+    "sessionStorage": {
+     "keys": [
+      "background_page_init",
+      "__msuuid__",
+      "local_office_app_start_versions",
+      "__tea_session_id_582478"
+     ],
+     "sample": {
+      "background_page_init": "true",
+      "__msuuid__": "b510602c-7a0c-41db-942a-202f374553ca",
+      "local_office_app_start_versions": "1",
+      "__tea_session_id_582478": "{\"sessionId\":\"4211dc7b-7b36-465f-b1a9-af84ecf9ebdf\",\"timestamp\":1798729827522}"
+     }
+    },
+    "cookie": "",
+    "scripts": [
+     "inline:122",
+     "inline:576",
+     "inline:7295",
+     "chrome://doubao-background/slardar/fe/sdk-web/browser.1.16.9.cn.js?bid=flow_web&globalName=inlineSlardarInstance",
+     "chrome://doubao-background/static/js/slardar-sample.c1493fbfc4.js",
+     "inline:2100",
+     "inline:82",
+     "chrome://doubao-background/static/js/lib-polyfill.9de87b09e8.js",
+     "chrome://doubao-background/static/js/background.c32a3dd607.js",
+     "inline:213",
+     "inline:120",
+     "chrome://doubao-background/slardar/fe/sdk-web/plugins/common-monitors.1.16.9.js",
+     "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/verifycenter/1.0.0.450/index.js",
+     "inline:749"
+    ],
+    "frames": 0,
+    "resources": {
+     "count": 28,
+     "items": [
+      {
+       "name": "https://opt.doubao.com/monitor_web/settings/browser-settings?bid=flow_web&store=1",
+       "type": "xmlhttprequest",
+       "dur": 2,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/service/2/abtest_config/",
+       "type": "xmlhttprequest",
+       "dur": 431,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 389,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/tobid",
+       "type": "xmlhttprequest",
+       "dur": 406,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/launch/core?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 717,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/theme/config?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_",
+       "type": "xmlhttprequest",
+       "dur": 651,
+       "size": 0
+      },
+      {
+       "name": "https://accounts.doubao.com/passport/account/info/v2/?aid=582478&account_sdk_source=web&sdk_version=2.2.11-doubao.0&device_id=2864654720709530&device_platform=desktop",
+       "type": "xmlhttprequest",
+       "dur": 1067,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 308,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 428,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 440,
+       "size": 0
+      },
+      {
+       "name": "https://accounts.doubao.com/passport/safe/csrf_token/?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_pc_v",
+       "type": "xmlhttprequest",
+       "dur": 296,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/config/pull?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 375,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/launch?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_p",
+       "type": "xmlhttprequest",
+       "dur": 619,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/ab/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&douba",
+       "type": "xmlhttprequest",
+       "dur": 502,
+       "size": 0
+      },
+      {
+       "name": "https://mon.zijieapi.com/monitor_web/settings/browser-settings?bid=verify_center_cn&store=1",
+       "type": "xmlhttprequest",
+       "dur": 2,
+       "size": 0
+      },
+      {
+       "name": "https://vcs.zijieapi.com/vc/setting?repoId=579047&aid=582478&iid=2864654720959386&did=2864654720709530",
+       "type": "xmlhttprequest",
+       "dur": 679,
+       "size": 0
+      },
+      {
+       "name": "https://accounts.doubao.com/passport/web/auth/get_oauth_token/?passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=582478&language=zh&account_app_language=zh-CN&ts=1798718400&multi_login=1&account_sdk_source=w",
+       "type": "xmlhttprequest",
+       "dur": 1307,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 480,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 455,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 323,
+       "size": 0
+      },
+      {
+       "name": "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/verifycenter/1.0.0.450/index.js",
+       "type": "script",
+       "dur": 2,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 437,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 433,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 480,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 441,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 409,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 346,
+       "size": 0
+      },
+      {
+       "name": "https://mssdk.bytedance.com/web/r/token?ms_appid=582478",
+       "type": "xmlhttprequest",
+       "dur": 971,
+       "size": 0
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "A175F0B4078D9AEFDEB9B73134AA4995",
+   "type": "page",
+   "url": "doubao://doubao-chat/chat",
+   "title": "豆包",
+   "ws": "ws://127.0.0.1:9222/devtools/page/A175F0B4078D9AEFDEB9B73134AA4995",
+   "eval": {
+    "href": "chrome://doubao-chat/chat",
+    "origin": "chrome://doubao-chat",
+    "title": "豆包",
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 SamanthaDoubao/2.41.16",
+    "langs": [
+     "zh-CN",
+     "zh"
+    ],
+    "platform": "Win32",
+    "uaData": {
+     "brands": [
+      {
+       "brand": "Chromium",
+       "version": "147"
+      },
+      {
+       "brand": "Not.A/Brand",
+       "version": "8"
+      }
+     ],
+     "mobile": false,
+     "platform": "Windows"
+    },
+    "hw": {
+     "hardwareConcurrency": 4,
+     "deviceMemory": 16,
+     "webdriver": false,
+     "onLine": true
+    },
+    "winKeyCount": 313,
+    "winKeys": [
+     "window",
+     "self",
+     "document",
+     "name",
+     "location",
+     "customElements",
+     "history",
+     "navigation",
+     "locationbar",
+     "menubar",
+     "personalbar",
+     "scrollbars",
+     "statusbar",
+     "toolbar",
+     "status",
+     "closed",
+     "frames",
+     "length",
+     "top",
+     "opener",
+     "parent",
+     "frameElement",
+     "navigator",
+     "origin",
+     "external",
+     "screen",
+     "innerWidth",
+     "innerHeight",
+     "scrollX",
+     "pageXOffset",
+     "scrollY",
+     "pageYOffset",
+     "visualViewport",
+     "screenX",
+     "screenY",
+     "outerWidth",
+     "outerHeight",
+     "devicePixelRatio",
+     "event",
+     "clientInformation",
+     "screenLeft",
+     "screenTop",
+     "styleMedia",
+     "onsearch",
+     "onappinstalled",
+     "onbeforeinstallprompt",
+     "onabort",
+     "onbeforeinput",
+     "onbeforematch",
+     "onbeforetoggle",
+     "onblur",
+     "oncancel",
+     "oncanplay",
+     "oncanplaythrough",
+     "onchange",
+     "onclick",
+     "onclose",
+     "oncommand",
+     "oncontentvisibilityautostatechange",
+     "oncontextlost",
+     "oncontextmenu",
+     "oncontextrestored",
+     "oncuechange",
+     "ondblclick",
+     "ondrag",
+     "ondragend",
+     "ondragenter",
+     "ondragleave",
+     "ondragover",
+     "ondragstart",
+     "ondrop",
+     "ondurationchange",
+     "onemptied",
+     "onended",
+     "onerror",
+     "onfocus",
+     "onformdata",
+     "oninput",
+     "oninvalid",
+     "onkeydown",
+     "onkeypress",
+     "onkeyup",
+     "onload",
+     "onloadeddata",
+     "onloadedmetadata",
+     "onloadstart",
+     "onmousedown",
+     "onmouseenter",
+     "onmouseleave",
+     "onmousemove",
+     "onmouseout",
+     "onmouseover",
+     "onmouseup",
+     "onmousewheel",
+     "onpause",
+     "onplay",
+     "onplaying",
+     "onprogress",
+     "onratechange",
+     "onreset",
+     "onresize",
+     "onscroll",
+     "onscrollend",
+     "onsecuritypolicyviolation",
+     "onseeked",
+     "onseeking",
+     "onselect",
+     "onslotchange",
+     "onstalled",
+     "onsubmit",
+     "onsuspend",
+     "ontimeupdate",
+     "ontoggle",
+     "onvolumechange",
+     "onwaiting",
+     "onwebkitanimationend",
+     "onwebkitanimationiteration",
+     "onwebkitanimationstart",
+     "onwebkittransitionend",
+     "onwheel",
+     "onauxclick",
+     "ongotpointercapture",
+     "onlostpointercapture",
+     "onpointerdown",
+     "onpointermove",
+     "onpointerup",
+     "onpointercancel",
+     "onpointerover",
+     "onpointerout",
+     "onpointerenter",
+     "onpointerleave",
+     "onselectstart",
+     "onselectionchange",
+     "onanimationcancel",
+     "onanimationend",
+     "onanimationiteration",
+     "onanimationstart",
+     "ontransitionrun",
+     "ontransitionstart",
+     "ontransitionend",
+     "ontransitioncancel",
+     "onbeforexrselect",
+     "onafterprint",
+     "onbeforeprint",
+     "onbeforeunload",
+     "onhashchange",
+     "onlanguagechange",
+     "onmessage",
+     "onmessageerror",
+     "onoffline",
+     "ononline",
+     "onpagehide",
+     "onpageshow",
+     "onpopstate",
+     "onrejectionhandled",
+     "onstorage",
+     "onunhandledrejection",
+     "onunload",
+     "isSecureContext",
+     "crossOriginIsolated",
+     "scheduler",
+     "performance",
+     "trustedTypes",
+     "crypto",
+     "indexedDB",
+     "localStorage",
+     "sessionStorage",
+     "alert",
+     "atob",
+     "blur",
+     "btoa",
+     "cancelAnimationFrame",
+     "cancelIdleCallback",
+     "captureEvents",
+     "clearInterval",
+     "clearTimeout",
+     "close",
+     "confirm",
+     "createImageBitmap",
+     "fetch",
+     "find",
+     "focus",
+     "getComputedStyle",
+     "getSelection",
+     "matchMedia",
+     "moveBy",
+     "moveTo",
+     "open",
+     "postMessage",
+     "print",
+     "prompt",
+     "queueMicrotask",
+     "releaseEvents",
+     "reportError",
+     "requestAnimationFrame",
+     "requestIdleCallback",
+     "resizeBy",
+     "resizeTo",
+     "scroll",
+     "scrollBy",
+     "scrollTo",
+     "setInterval",
+     "setTimeout",
+     "stop",
+     "structuredClone",
+     "webkitCancelAnimationFrame",
+     "webkitRequestAnimationFrame",
+     "originAgentCluster",
+     "viewport",
+     "onpageswap",
+     "onpagereveal",
+     "credentialless",
+     "fence",
+     "launchQueue",
+     "speechSynthesis",
+     "onscrollsnapchange",
+     "onscrollsnapchanging",
+     "ongamepadconnected",
+     "ongamepaddisconnected",
+     "webkitRequestFileSystem",
+     "webkitResolveLocalFileSystemURL",
+     "chrome",
+     "webExternal",
+     "__neotix_native_extensions__",
+     "ReadableBinaryStream",
+     "WritableBinaryStream",
+     "fps",
+     "__cloudDesktopVideoTrack",
+     "_aha_api",
+     "crashReport",
+     "cookieStore",
+     "ondevicemotion",
+     "ondeviceorientation",
+     "ondeviceorientationabsolute",
+     "onpointerrawupdate",
+     "caches",
+     "documentPictureInPicture",
+     "sharedStorage",
+     "fetchLater",
+     "getScreenDetails",
+     "queryLocalFonts",
+     "showDirectoryPicker",
+     "showOpenFilePicker",
+     "showSaveFilePicker",
+     "_MODERNJS_ROUTE_MANIFEST",
+     "inlineSlardarInstance",
+     "__retryHomepageStartupStart",
+     "INLINE_SLARDAR_INSTANCE_NAME",
+     "inlineSlardarInstancePromise",
+     "__SLARDAR_REGISTRY__",
+     "TTWidInstance",
+     "__ttwidReady",
+     "reload",
+     "loadHtmlBoundaryCopy",
+     "__rcGatePrefetch",
+     "__lark_office_host_public_path__",
+     "buildEnv",
+     "gfdatav1",
+     "docLoadTs",
+     "docLoadPerformanceTs",
+     "loadPerformance",
+     "chunk_@flow-web/desktop",
+     "__i18n__",
+     "__INIT_VMOK_DEPLOY_GLOBAL_DATA__",
+     "__GARFISH_INSULATION_VARIABLE__",
+     "__assetPrefix__",
+     "clearImmediate",
+     "setImmediate",
+     "a7r51826g2d0u693s",
+     "xssV3",
+     "__reactRouterVersion",
+     "~effect/Fiber/currentFiber",
+     "LogPluginObject",
+     "saveAs",
+     "__FLOW_LOCAL_OFFICE_CANVAS_AI_DEBUG__",
+     "__messageTaskAssociationService__",
+     "skill_store",
+     "_CUSTOM_APP_NAME",
+     "_routeModules",
+     "_SSR_DATA",
+     "_ROUTER_DATA",
+     "loadTime",
+     "_sdkGlueVersionMap",
+     "bdms",
+     "onwheelx",
+     "DOMPurify",
+     "Prism",
+     "_CHAT_APP_",
+     "saman",
+     "__CHAT_RENDER_DEBUG__",
+     "__spi",
+     "__FLOW_POLICY_DECISION_CONSUMER__",
+     "JSBridge",
+     "Native2JSBridge",
+     "ToutiaoJSBridge",
+     "__zod_globalConfig",
+     "__zod_globalRegistry",
+     "__flowConversationMembershipListeners",
+     "__flowConversationPinCommittedListeners",
+     "__flowConversationArchiveCommittedListeners",
+     "__VC_LOG__REPORT__",
+     "verifyCenter",
+     "__vc_is_render__",
+     "__VERIFY_CENTER_RUNTIME__",
+     "getCaptchaWebId",
+     "initVerifyOptions",
+     "renderCaptcha",
+     "autoRender",
+     "renderSecondVerifyWeb",
+     "SMS",
+     "initVerifyCenter",
+     "closeCaptcha",
+     "verifySDK"
+    ],
+    "neotix": {
+     "type": "function",
+     "keys": [
+      "chain"
+     ]
+    },
+    "aha_api": {
+     "type": "object",
+     "keys": [
+      "events",
+      "device",
+      "ahabrowser",
+      "authority_control",
+      "appConfig",
+      "capabilities",
+      "chatbot",
+      "browser_use",
+      "clipboard",
+      "remoteDevice",
+      "localDevice",
+      "computerUse",
+      "commonTea",
+      "dialog",
+      "example",
+      "font",
+      "fs",
+      "git",
+      "imageViewer",
+      "log",
+      "mcp",
+      "navigation",
+      "preloading",
+      "resource",
+      "sandbox_fs",
+      "securityCenter",
+      "internal",
+      "slardar",
+      "storage",
+      "channels",
+      "system",
+      "textPicker",
+      "tnc",
+      "ui",
+      "webFetch",
+      "media_center",
+      "webview",
+      "widget",
+      "ahaBrowserTabs",
+      "block",
+      "account",
+      "manifest",
+      "transport"
+     ]
+    },
+    "saman": {
+     "type": "object",
+     "keys": [
+      "chat"
+     ]
+    },
+    "JSBridge": {
+     "type": "object",
+     "keys": [
+      "call",
+      "on",
+      "once",
+      "off",
+      "trigger",
+      "setAppID",
+      "_fetchQueue",
+      "_handleMessageFromApp",
+      "_handleMessageFromToutiao"
+     ]
+    },
+    "Native2JSBridge": {
+     "type": "object",
+     "keys": [
+      "call",
+      "on",
+      "once",
+      "off",
+      "trigger",
+      "setAppID",
+      "_fetchQueue",
+      "_handleMessageFromApp",
+      "_handleMessageFromToutiao"
+     ]
+    },
+    "ToutiaoJSBridge": {
+     "type": "object",
+     "keys": [
+      "call",
+      "on",
+      "once",
+      "off",
+      "trigger",
+      "setAppID",
+      "_fetchQueue",
+      "_handleMessageFromApp",
+      "_handleMessageFromToutiao"
+     ]
+    },
+    "native_extensions": {
+     "towel": {}
+    },
+    "bridgeLikeKeys": [
+     "__neotix_native_extensions__",
+     "_aha_api",
+     "saman",
+     "JSBridge",
+     "Native2JSBridge",
+     "ToutiaoJSBridge"
+    ],
+    "process": null,
+    "require": "undefined/undefined/undefined",
+    "localStorage": {
+     "keys": [
+      "__tea_cache_first_582478",
+      "__msuuid__",
+      "samantha_aha_web_device_id",
+      "client_device_info",
+      "_isInternalUser",
+      "__tea_sdk_ab_version_582478",
+      "flow.request-cache.pc.last-control.v1",
+      "samantha_web_web_id",
+      "lib_fg__tea",
+      "s_v_web_id",
+      "__tea_cache_tokens_582478",
+      "user_language_code",
+      "__tea_cache_tokens_2562",
+      "",
+      "client_brand_info",
+      "xmst",
+      "mode_select_value",
+      "client_cloud_config",
+      "i18nextLng",
+      "ug_sidebar_landing_empty_at:guest",
+      "text.00d51bf0012811ee97fd5fdb0b0365a9.web.zh",
+      "__tea_cache_refer_582478",
+      "SLARDARflow_web",
+      "version.00d51bf0012811ee97fd5fdb0b0365a9.web.zh",
+      "flow_user_country",
+      "doubao-authorization-mode",
+      "__tea_cache_first_2562"
+     ],
+     "sample": {
+      "__tea_cache_first_582478": "1",
+      "__msuuid__": "f6d26458-281f-484a-98d3-acbb703fd825",
+      "samantha_aha_web_device_id": "web_d59386c4f9fc4e4d95c603b952f9f18d",
+      "client_device_info": "{\"deviceId\":\"2864654720709530\",\"ugUtmSource\":\"1001\",\"appChannel\":\"1001\",\"appId\":582478,\"appName\":\"doubao\",\"appVersion\":\"2.41.16\",\"architectureApp\":\"x86_64\",\"architectureChip\":\"x86_64\",\"chromiumVersion\":\"147.0.7727.149\",\"clientVersion\":\"2.41.16\",\"currentLaunchTime\":1798729823724,\"deviceIdCustom\":\"2864654720709530\",\"deviceModel\":\"Virtual Machine\",\"enableLocalHomepage\":0,\"firstLaunchTime\":1798729788355,\"iid\":\"2864654720959386\",\"isCici\":false,\"isNew\":false,\"language\":\"zh-CN\",\"oldDeviceId\":\"\",\"osName\":\"windows\",\"osVersion\":\"10.0.26100\",\"packageName\":\"Doubao_installer_2.41.16\",\"perviousLaunchTime\":0,\"perviousShutdownTime\":0,\"platform\":\"desktop\",\"ugAdId\":null,\"ugAdName\":null,\"ugAdsetId\":null,\"ugAdsetName\":null,\"ugAfid\":null,\"ugCampaignId\":null,\"ugCampaignName\":null,\"ugChannel\":null,\"ugClickId\":null,\"ugConsentStatus\":null,\"ugFbclid\":null,\"ugGbraid\":null,\"ugGclid\":null,\"ugKeyword\":null,\"ugMatchType\":null,\"ugMedium\":null,\"ugOriginalUrl\":null,\"ugPlacement\":null,\"ugRrclid\":null,\"ugSource\":null,\"ug",
+      "_isInternalUser": "false",
+      "__tea_sdk_ab_version_582478": "{\"data\":{\"VMSDK\":{\"val\":0,\"vid\":\"92738916\"},\"ai_space_coding_tab_enable\":{\"val\":true,\"vid\":\"91057181\"},\"ai_space_enable_file_preview\":{\"val\":true,\"vid\":\"91199715\"},\"ai_space_media_askdoubao_enable\":{\"val\":true,\"vid\":\"91007794\"},\"ai_space_use_new_download\":{\"val\":true,\"vid\":\"90982815\"},\"ai_space_use_new_file_preview\":{\"val\":true,\"vid\":\"91231835\"},\"ai_speech_guide_url\":{\"val\":\"https://team.doubao.com/zh/blog/%E4%B8%80%E5%8F%A5%E8%AF%9D%E8%BD%BB%E6%9D%BE-p-%E5%9B%BE-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%9B%BE%E5%83%8F%E7%BC%96%E8%BE%91%E6%A8%A1%E5%9E%8Bseededit%E5%8F%91%E5%B8%83-%E4%BA%A7%E5%93%81%E7%AB%AF%E5%8F%AF%E4%BD%93%E9%AA%8C?view_from=blog\",\"vid\":\"11300560\"},\"always_auto_translate_by_default\":{\"val\":true,\"vid\":\"11960273\"},\"always_show_writing_upload_btn\":{\"val\":true,\"vid\":\"90938185\"},\"always_use_ai_translate\":{\"val\":true,\"vid\":\"90978823\"},\"artifact_share_resource_types\":{\"val\":[2,4],\"vid\":\"90968384\"},\"chat_list_type\":{\"val\":1,\"vid\":\"90114498\"},\"cmd_user_logout\":{\"val\":true,\"vid\"",
+      "flow.request-cache.pc.last-control.v1": "{\"enable\":true}",
+      "samantha_web_web_id": "{\"web_id\":\"7725485721886869028\",\"tt_wid\":\"1%7C1NaJbJM2_V_vfR6MicEv7wfOTC80_5GN1cEhot8feD4%7C1798729825%7C3ddfb1567e50a8c91b756df06b60b72d71edb361b810b96519d45100153d41c2\"}",
+      "lib_fg__tea": "{\"VMSDK\":false,\"ai_space_coding_tab_enable\":true,\"ai_space_enable_file_preview\":true,\"ai_space_media_askdoubao_enable\":true,\"ai_space_use_new_download\":true,\"ai_space_use_new_file_preview\":true,\"ai_speech_guide_url\":\"https://team.doubao.com/zh/blog/%E4%B8%80%E5%8F%A5%E8%AF%9D%E8%BD%BB%E6%9D%BE-p-%E5%9B%BE-%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%E5%9B%BE%E5%83%8F%E7%BC%96%E8%BE%91%E6%A8%A1%E5%9E%8Bseededit%E5%8F%91%E5%B8%83-%E4%BA%A7%E5%93%81%E7%AB%AF%E5%8F%AF%E4%BD%93%E9%AA%8C?view_from=blog\",\"always_auto_translate_by_default\":true,\"always_show_writing_upload_btn\":true,\"always_use_ai_translate\":true,\"artifact_share_resource_types\":[2,4],\"chat_list_type\":1,\"cmd_user_logout\":true,\"create_bot_auto_fill_web\":true,\"desktop_launcher_tts_switch\":true,\"desktop_new_tab_web_input\":true,\"desktop_voice_chat_vui\":true,\"desktop_web_ai_guidance\":true,\"disable_pdf_translate_service\":{\"value\":\"1\"},\"ec_tabkit_schema_rules_v2\":{\"anchor_url_host\":[\".bytegecko.com\",\".douyin.com\",\".jinritemai.com\",\".ecombdpage",
+      "s_v_web_id": "verify_mybpa4xm_JnbhFRn1_uylQ_4qnu_BpFo_DnptYSCnUG4U",
+      "__tea_cache_tokens_582478": "{\"web_id\":\"7725485584860923401\",\"user_unique_id\":\"2864654720709530\",\"timestamp\":1798729825056,\"_type_\":\"default\"}",
+      "user_language_code": "zh",
+      "__tea_cache_tokens_2562": "{\"web_id\":\"7725485598017914394\",\"user_unique_id\":\"7725485598017914394\",\"timestamp\":1798729830421,\"_type_\":\"default\"}",
+      "": "",
+      "client_brand_info": "{\"channel\":\"1001\",\"chromiumVersion\":\"147.0.7727.149\",\"companyFullName\":\"Beijing Chuntian Zhiyun Technology Co., Ltd.\",\"productFullName\":\"Doubao\",\"copyright\":\"Copyright 2026 Beijing Chuntian Zhiyun Technology Co., Ltd. All rights reserved.\",\"version\":\"2.41.16\",\"buildChannel\":\"win\"}",
+      "xmst": "00jH-HREE9z-YsTssqwCvqGV0-Cb8gWsCbm2giRU2wXEV7AeOuvYY4-MA8zGKthp83lEE10i-7ODdU_GjLdpE8Bp0r5llIDBakblG2NFOThl36wC1vD45P_6Z_9FnBU2i3jTb1jdIVx5j66NTKEGFe62xcMkYg8=",
+      "mode_select_value": "9",
+      "client_cloud_config": "{}",
+      "i18nextLng": "zh",
+      "ug_sidebar_landing_empty_at:guest": "1798729799231",
+      "text.00d51bf0012811ee97fd5fdb0b0365a9.web.zh": "{\"11\":\"啊\",\"- model_menu_option_desc_work_task_2.1pro_cn\":\"执行 agent 任务，2.1 Pro\",\"- model_menu_option_desc_work_task_2.1turbo_cn\":\"执行 agent 任务，2.1 Turbo\",\"11_11_cn\":\"示例\",\"20240901_Cici_onboarding_1\":\"你能为我做什么呢？\",\"20240901_Cici_onboarding_10\":\"有什么简单的解压方式呢？\",\"20240901_Cici_onboarding_11\":\"帮我写份简历大纲\",\"20240901_Cici_onboarding_12\":\"规划一趟旅程，像当地人一样体验东京\",\"20240901_Cici_onboarding_13\":\"写一篇关于全球变暖的文章\",\"20240901_Cici_onboarding_14\":\"创作一份有关护肤的 TikTok 脚本\",\"20240901_Cici_onboarding_15\":\"画一幅画，摄影，侧面视角，海滩边的迷人男性\",\"20240901_Cici_onboarding_16\":\"如何烹饪印度咖喱鸡？\",\"20240901_Cici_onboarding_17\":\"如何向暗恋对象表白？\",\"20240901_Cici_onboarding_18\":\"制定一个为期 1 个月的运动计划\",\"20240901_Cici_onboarding_19\":\"给朋友生日惊喜的点子\",\"20240901_Cici_onboarding_2\":\"查询今天的天气\",\"20240901_Cici_onboarding_20\":\"写一则甜蜜的短信给我的暗恋对象\",\"20240901_Cici_onboarding_21\":\"用五岁小孩能懂的方式来解释虚拟现实\",\"20240901_Cici_onboarding_22\":\"规划一趟旅程，像当地人一样体验夏威夷\",\"20240901_Cici_onboarding_3\":\"有什么便宜的午餐可以做？\",\"20240901_Cici_onboarding_4\":\"如何在 Excel 中找到重复的数据？\",\"20240901_Cici_onboarding_5\":\"哪款手机最划算？\",\"20",
+      "__tea_cache_refer_582478": "{\"refer_key\":\"\",\"refer_title\":\"/chat\",\"refer_manual_key\":\"\",\"routeChange\":false}",
+      "SLARDARflow_web": "JTdCJTIydXNlcklkJTIyOiUyMjcwOWNjOWU2LWNjNWMtNDFkZC1hZWQ3LWVhY2U0YTBlODYxOCUyMiwlMjJkZXZpY2VJZCUyMjolMjI5Mzc0NzdiZi05OGEyLTRlZGItYjgzYy0zYjU4MWNiNTU4MGYlMjIsJTIyZXhwaXJlcyUyMjoxODA2NTA1ODI0MjcxJTdE",
+      "version.00d51bf0012811ee97fd5fdb0b0365a9.web.zh": "\"1798717817931658000\"",
+      "flow_user_country": "US",
+      "doubao-authorization-mode": "{\"mode\":\"ask_risky\",\"confirmedAlwaysAllow\":false}",
+      "__tea_cache_first_2562": "1"
+     }
+    },
+    "sessionStorage": {
+     "keys": [
+      "__tea_session_id_2562",
+      "flow_web_chat_window_key",
+      "samantha-web-desktop-login-overlay",
+      "__msuuid__",
+      "is_report_event",
+      "_symbol_load_home_chat_tab_web_id",
+      "__tea_session_id_582478"
+     ],
+     "sample": {
+      "__tea_session_id_2562": "{\"sessionId\":\"b972c2eb-a5ce-4b49-8b07-333ff157d9d9\",\"timestamp\":1798729830421}",
+      "flow_web_chat_window_key": "8b168b1e-9301-4715-a32e-b807ef61243c",
+      "samantha-web-desktop-login-overlay": "{\"state\":{\"maskClosable\":true,\"maskBlocked\":false},\"version\":1}",
+      "__msuuid__": "f6d26458-281f-484a-98d3-acbb703fd825",
+      "is_report_event": "1",
+      "_symbol_load_home_chat_tab_web_id": "1798729825084",
+      "__tea_session_id_582478": "{\"sessionId\":\"1bca024e-f452-4665-b68b-6fc24a141524\",\"timestamp\":1798729885063}"
+     }
+    },
+    "cookie": "",
+    "scripts": [
+     "inline:122",
+     "inline:1091",
+     "inline:8628",
+     "chrome://doubao-chat/slardar/fe/sdk-web/browser.1.16.9.cn.js?bid=flow_web&globalName=inlineSlardarInstance",
+     "chrome://doubao-chat/static/js/slardar-sample.c1493fbfc4.js",
+     "chrome://doubao-chat/ttwid/pure.umd.production.js",
+     "inline:774",
+     "inline:2100",
+     "inline:818",
+     "inline:82",
+     "chrome://doubao-chat/static/js/lib-polyfill.9de87b09e8.js",
+     "chrome://doubao-chat/static/js/chat.432250022b.js",
+     "inline:213",
+     "inline:120",
+     "chrome://doubao-chat/slardar/fe/sdk-web/plugins/common-monitors.1.16.9.js",
+     "chrome://doubao-chat/slardar/fe/sdk-web/plugins/action.1.16.9.js",
+     "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/verifycenter/1.0.0.450/index.js",
+     "inline:749"
+    ],
+    "frames": 0,
+    "resources": {
+     "count": 74,
+     "items": [
+      {
+       "name": "https://opt.doubao.com/monitor_web/settings/browser-settings?bid=flow_web&store=1",
+       "type": "xmlhttprequest",
+       "dur": 93,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/ttwid/check/",
+       "type": "xmlhttprequest",
+       "dur": 604,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/ttwid/register/",
+       "type": "xmlhttprequest",
+       "dur": 264,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/service/2/abtest_config/",
+       "type": "xmlhttprequest",
+       "dur": 363,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 353,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/check_and_get_text/00d51bf0012811ee97fd5fdb0b0365a9/normal/web?lang=zh,zh&version=1798717817931658000",
+       "type": "xmlhttprequest",
+       "dur": 298,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/tobid",
+       "type": "xmlhttprequest",
+       "dur": 253,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/theme/config?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_",
+       "type": "xmlhttprequest",
+       "dur": 336,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/launch/core?aid=582478&channel=win&chromium_version=147.0.7727.149&client_platform=pc_client&device_id=2864654720709530&device_platform=web&doubao_device_platform=desktop&doubao_pc_version=2.41.16&fp=verify",
+       "type": "xmlhttprequest",
+       "dur": 372,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/skill/list?aid=582478&channel=win&chromium_version=147.0.7727.149&client_platform=pc_client&device_id=2864654720709530&device_platform=web&doubao_device_platform=desktop&doubao_pc_version=2.41.16&fp=verify_28",
+       "type": "xmlhttprequest",
+       "dur": 405,
+       "size": 0
+      },
+      {
+       "name": "https://accounts.doubao.com/passport/account/info/v2/?aid=582478&account_sdk_source=web&sdk_version=2.2.11-doubao.0&device_id=2864654720709530&device_platform=desktop&a_bogus=xXURkwSExdRcPV%2FSmKJCecCXeAIArTuyPFTxW7AR9qT9Lw0ad9F3mOaZjoKe4m8",
+       "type": "xmlhttprequest",
+       "dur": 543,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 352,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/config/pull?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 252,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 246,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 352,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 891,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 497,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/setting/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 393,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 278,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/app_framework/sidebar?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doub",
+       "type": "xmlhttprequest",
+       "dur": 468,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/slot/action_bar_v3/brief_list?aid=582478&channel=win&chromium_version=147.0.7727.149&client_platform=pc_client&device_id=2864654720709530&device_platform=web&doubao_device_platform=desktop&doubao_pc_version=2.41",
+       "type": "xmlhttprequest",
+       "dur": 498,
+       "size": 0
+      },
+      {
+       "name": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/doubao_avatar_red_v2.png",
+       "type": "img",
+       "dur": 2,
+       "size": 0
+      },
+      {
+       "name": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao/doubao_avatar_red_v2.png",
+       "type": "fetch",
+       "dur": 2,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/config/pull?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 366,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 308,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/ug/campaign/landing/report?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2",
+       "type": "xmlhttprequest",
+       "dur": 316,
+       "size": 0
+      },
+      {
+       "name": "https://accounts.doubao.com/passport/safe/csrf_token/?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_pc_v",
+       "type": "xmlhttprequest",
+       "dur": 311,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/slot/action_bar_v3/get_item_conf?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_ver",
+       "type": "xmlhttprequest",
+       "dur": 399,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/user/ab/get?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&douba",
+       "type": "xmlhttprequest",
+       "dur": 544,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/biz/onboarding/get_nexpulse?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.1",
+       "type": "xmlhttprequest",
+       "dur": 638,
+       "size": 0
+      },
+      {
+       "name": "https://mon.zijieapi.com/monitor_web/settings/browser-settings?bid=verify_center_cn&store=1",
+       "type": "xmlhttprequest",
+       "dur": 2,
+       "size": 0
+      },
+      {
+       "name": "https://vcs.zijieapi.com/vc/setting?repoId=579047&aid=582478&iid=2864654720959386&did=2864654720709530",
+       "type": "xmlhttprequest",
+       "dur": 793,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 302,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/im/chain/recent_conv?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&douba",
+       "type": "xmlhttprequest",
+       "dur": 390,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 245,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 542,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 268,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 279,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 862,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/basic/launch?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_",
+       "type": "xmlhttprequest",
+       "dur": 360,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/im/launch?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&doubao_pc_",
+       "type": "xmlhttprequest",
+       "dur": 357,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/skill/recommend?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&d",
+       "type": "xmlhttprequest",
+       "dur": 1226,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/call/downgrade_config_pc?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&pc_version=2.41.16&doubao_pc_version=2.41",
+       "type": "xmlhttprequest",
+       "dur": 330,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/dispatch/setting/user?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.1",
+       "type": "xmlhttprequest",
+       "dur": 291,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/commerce/sale/subscription/entry/config/?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=286465472070953",
+       "type": "xmlhttprequest",
+       "dur": 308,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/commerce/sale/subscription/entry/config/?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=286465472070953",
+       "type": "xmlhttprequest",
+       "dur": 325,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/samantha/fission/entrance?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&",
+       "type": "xmlhttprequest",
+       "dur": 346,
+       "size": 0
+      },
+      {
+       "name": "https://lf3-config.bytetcc.com/obj/tcc-config-web/tcc-v2-data-flow.web.doubao-default",
+       "type": "xmlhttprequest",
+       "dur": 466,
+       "size": 0
+      },
+      {
+       "name": "https://accounts.doubao.com/passport/web/auth/get_oauth_token/?passport_jssdk_version=4.4.6&passport_jssdk_type=normal&is_from_ttaccountsdk=1&aid=582478&language=zh&account_app_language=zh-CN&ts=1798718400&multi_login=1&account_sdk_source=w",
+       "type": "xmlhttprequest",
+       "dur": 287,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 306,
+       "size": 0
+      },
+      {
+       "name": "https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/icon/8e26c16eb1454003917799ebb7643a8f~tplv-a9rns2rl98-image-qvalue.image?lk3s=8e244e95&rcl=20261231153122A0FA55392D29F63678A3&rrcfp=23160f5c&x-expires=1799307083&x-signature=G6",
+       "type": "img",
+       "dur": 1151,
+       "size": 0
+      },
+      {
+       "name": "https://lf3-config.bytetcc.com/obj/tcc-config-web/tcc-v2-data-flow.web.doubao-default",
+       "type": "xmlhttprequest",
+       "dur": 356,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/service/settings/v3/?device_platform=web&brand=doubao&aid=582478&ug_utm_source=1002",
+       "type": "xmlhttprequest",
+       "dur": 348,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/biz/activity/get_pop_window?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.1",
+       "type": "xmlhttprequest",
+       "dur": 439,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 298,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/config/pull?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 320,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/alice/user/config/pull?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16&dou",
+       "type": "xmlhttprequest",
+       "dur": 329,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/im/message/send_rate_limit?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.16",
+       "type": "xmlhttprequest",
+       "dur": 329,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 250,
+       "size": 0
+      },
+      {
+       "name": "https://lf-rc1.yhgfb-cn-static.com/obj/rc-verifycenter/verifycenter/1.0.0.450/index.js",
+       "type": "script",
+       "dur": 608,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 502,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 271,
+       "size": 0
+      },
+      {
+       "name": "https://p11-flow-imagex-sign.byteimg.com/tos-cn-i-a9rns2rl98/rc/icon/8e26c16eb1454003917799ebb7643a8f~tplv-a9rns2rl98-image-qvalue.image?lk3s=8e244e95&rcl=20261231153122A0FA55392D29F63678A3&rrcfp=23160f5c&x-expires=1799307083&x-signature=G6",
+       "type": "fetch",
+       "dur": 2,
+       "size": 0
+      },
+      {
+       "name": "https://www.doubao.com/biz/activity/get_push_banner?version_code=20800&language=zh&device_platform=web&doubao_device_platform=desktop&aid=582478&os=windows&real_aid=582478&pkg_type=release_version&device_id=2864654720709530&pc_version=2.41.",
+       "type": "xmlhttprequest",
+       "dur": 312,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 313,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 292,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 241,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 287,
+       "size": 0
+      },
+      {
+       "name": "https://mssdk.bytedance.com/web/r/token?ms_appid=582478",
+       "type": "xmlhttprequest",
+       "dur": 810,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 248,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "beacon",
+       "dur": 238,
+       "size": 0
+      },
+      {
+       "name": "https://mssdk.bytedance.com/web/common?ms_appid=582478&msToken=ULItjnjnDtvJm4RW7Bs2Yih3QGPtJq5HHrCKq2olTczvqQ9LjOLRnaeKcpu6uLS7x-P_W9N1bF5bN9sFkd6NlJkHTrHhB3z7NnUPavL9tYKAgZrMm8cYfesY_3_p4z8v5sl9N_8JSoIwsl56P0TtzXDKuMDFoIjdyDQ%3D",
+       "type": "xmlhttprequest",
+       "dur": 360,
+       "size": 0
+      },
+      {
+       "name": "https://mcs.doubao.com/list?aid=582478&sdk_version=5.1.1-safe-patch.2",
+       "type": "xmlhttprequest",
+       "dur": 238,
+       "size": 0
+      },
+      {
+       "name": "https://opt.doubao.com/monitor_browser/collect/batch/?biz_id=flow_web",
+       "type": "xmlhttprequest",
+       "dur": 267,
+       "size": 0
+      }
+     ]
+    }
+   },
+   "screenshot": "out/shot_page_3.png"
+  }
+ ]
+}

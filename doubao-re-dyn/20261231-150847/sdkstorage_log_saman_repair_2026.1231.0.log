@@ -1,0 +1,24 @@
+[8688:8232:1231/150948.330:INFO:aha\components\logging\log_initial.cc(400):repair] ### Samantha (repair) startup: "C:\Users\runneradmin\AppData\Local\Doubao\User Data\repair\cache\repair_2026_12_31_15_09_48.exe" --app_path="C:\Users\runneradmin\AppData\Local\Doubao\Application\app" --user_data="C:\Users\runneradmin\AppData\Local\Doubao\User Data" --product=Doubao --current_version=2.41.16 --channel_id=1001 --chromium_version=147.0.7727.149 --type=repair
+[8688:8232:1231/150948.332:INFO:aha\saman\repair\component\win\single_instance_checker.cc(18):repair] [Repair] GetSingleInstanceHandle: Create single instance success.
+[8688:8232:1231/150948.355:INFO:aha\saman\repair\app\win\repair_helper_win.cc(528):repair] [Repair] DetectInstalledFileIntegrity: No installed file missing
+[8688:8232:1231/150948.355:INFO:aha\saman\repair\app\win\repair_helper_win.cc(530):repair] [Repair] DetectInstalledFileIntegrity: Detect integrity time consuming: 3 ms
+[8688:8232:1231/150948.834:INFO:aha\saman\repair\app\win\repair_helper_win.cc(548):repair] [Repair] DetectFileIntegrity: Detect file integrity time consuming: 477 ms
+[8688:8232:1231/150948.835:INFO:aha\saman\components\package_downloader\win\win_http_url_fetcher.cc(262):repair] [UrlDownload] WinHttpUrlFetcher: url = https://www.doubao.com/samantha/desktop/get_conflict_app_blocklist
+[8688:8232:1231/150949.504:ERROR:aha\saman\repair\app\win\repair_helper_win.cc(683):repair] [Repair] GetConflictPrograms: Get conflict data failed, error code: 0, message: try load from file
+[8688:8232:1231/150949.504:ERROR:aha\saman\repair\app\win\repair_helper_win.cc(695):repair] [Repair] GetConflictPrograms: Get conflict data failed!
+[8688:8232:1231/150949.505:INFO:aha\saman\repair\app\win\repair_helper_win.cc(717):repair] [Repair] DetectConflictPrograms: No conflict programs
+[8688:8232:1231/150949.505:INFO:aha\saman\repair\component\repair_record.cc(360):repair] [Repair] SetExceptionCount: Version: 2.41.16, count: 1
+[8688:8232:1231/150949.505:INFO:aha\saman\repair\app\repair_app_utils.cc(146):repair] [Repair] IsMatchRepairConditions: Version: 2.41.16, count: 1, exception exceed: false
+[8688:8232:1231/150949.505:INFO:aha\saman\repair\app\repair_main_platform.cc(24):repair] [Repair] EntryRepairLogic: Not match repair conditions, no need repair
+[2252:7296:1231/151023.719:INFO:aha\components\logging\log_initial.cc(400):repair] ### Samantha (repair) startup: "C:\Users\runneradmin\AppData\Local\Doubao\User Data\repair\cache\repair_2026_12_31_15_10_23.exe" --app_path="C:\Users\runneradmin\AppData\Local\Doubao\Application\app" --user_data="C:\Users\runneradmin\AppData\Local\Doubao\User Data" --product=Doubao --current_version=2.41.16 --channel_id=1001 --chromium_version=147.0.7727.149 --type=repair
+[2252:7296:1231/151023.719:INFO:aha\saman\repair\component\win\single_instance_checker.cc(18):repair] [Repair] GetSingleInstanceHandle: Create single instance success.
+[2252:7296:1231/151023.722:INFO:aha\saman\repair\app\win\repair_helper_win.cc(528):repair] [Repair] DetectInstalledFileIntegrity: No installed file missing
+[2252:7296:1231/151023.722:INFO:aha\saman\repair\app\win\repair_helper_win.cc(530):repair] [Repair] DetectInstalledFileIntegrity: Detect integrity time consuming: 3 ms
+[2252:7296:1231/151025.357:INFO:aha\saman\repair\app\win\repair_helper_win.cc(548):repair] [Repair] DetectFileIntegrity: Detect file integrity time consuming: 1634 ms
+[2252:7296:1231/151025.357:INFO:aha\saman\components\package_downloader\win\win_http_url_fetcher.cc(262):repair] [UrlDownload] WinHttpUrlFetcher: url = https://www.doubao.com/samantha/desktop/get_conflict_app_blocklist
+[2252:7296:1231/151025.817:ERROR:aha\saman\repair\app\win\repair_helper_win.cc(683):repair] [Repair] GetConflictPrograms: Get conflict data failed, error code: 0, message: try load from file
+[2252:7296:1231/151025.817:ERROR:aha\saman\repair\app\win\repair_helper_win.cc(695):repair] [Repair] GetConflictPrograms: Get conflict data failed!
+[2252:7296:1231/151025.818:INFO:aha\saman\repair\app\win\repair_helper_win.cc(717):repair] [Repair] DetectConflictPrograms: No conflict programs
+[2252:7296:1231/151025.818:INFO:aha\saman\repair\component\repair_record.cc(360):repair] [Repair] SetExceptionCount: Version: 2.41.16, count: 1
+[2252:7296:1231/151025.818:INFO:aha\saman\repair\app\repair_app_utils.cc(146):repair] [Repair] IsMatchRepairConditions: Version: 2.41.16, count: 1, exception exceed: false
+[2252:7296:1231/151025.819:INFO:aha\saman\repair\app\repair_main_platform.cc(24):repair] [Repair] EntryRepairLogic: Not match repair conditions, no need repair
