@@ -1,0 +1,305 @@
+name: Doubao PC RE Dynamic (Windows)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'install | extract | both'
+        required: false
+        default: 'install'
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  dyn:
+    runs-on: windows-latest
+    timeout-minutes: 75
+    env:
+      INSTALLER_URL: 'https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/2.41.16/Doubao_installer_2.41.16.exe'
+      INSTALLER_SHA256: 'a8623adb218fefd9e35df49e7acd5a2b3d55c37598b7cda273d8f692a4878319'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup dirs
+        shell: pwsh
+        run: |
+          $ts = (Get-Date).ToUniversalTime().ToString('yyyyMMdd-HHmmss')
+          "TS=$ts" | Out-File -Append -FilePath $env:GITHUB_ENV -Encoding utf8
+          New-Item -ItemType Directory -Force -Path out | Out-Null
+          "WORK=$((Get-Location).Path)" | Out-File -Append -FilePath $env:GITHUB_ENV -Encoding utf8
+          whoami | Out-File out/whoami.txt
+          systeminfo | Out-File out/systeminfo.txt
+
+      - name: Download installer
+        shell: pwsh
+        run: |
+          curl.exe -L -s -o "$env:RUNNER_TEMP\Doubao_installer_2.41.16.exe" "$env:INSTALLER_URL"
+          $h = (Get-FileHash "$env:RUNNER_TEMP\Doubao_installer_2.41.16.exe" -Algorithm SHA256).Hash.ToLower()
+          "sha256=$h size=$((Get-Item "$env:RUNNER_TEMP\Doubao_installer_2.41.16.exe").Length)" | Tee-Object out/installer_hash.txt
+          if ($h -ne $env:INSTALLER_SHA256) { throw "sha256 mismatch" }
+
+      - name: Try silent install
+        shell: pwsh
+        timeout-minutes: 25
+        run: |
+          $exe = "$env:RUNNER_TEMP\Doubao_installer_2.41.16.exe"
+          $log = "out\install_attempts.log"
+          function Find-App {
+            $cands = @(
+              "$env:LOCALAPPDATA\Programs\Doubao\Doubao.exe",
+              "$env:LOCALAPPDATA\Doubao\Doubao.exe",
+              "$env:LOCALAPPDATA\Programs\Doubao\Doubao\Doubao.exe",
+              "C:\Program Files\Doubao\Doubao.exe",
+              "C:\Program Files (x86)\Doubao\Doubao.exe"
+            )
+            foreach ($c in $cands) { if (Test-Path $c) { return $c } }
+            return $null
+          }
+          $argsList = @('/S','/s','--quiet','quiet_install','/quiet','/quiet_install')
+          foreach ($a in $argsList) {
+            Add-Content $log "=== attempt arg: $a ==="
+            try {
+              $p = Start-Process -FilePath $exe -ArgumentList $a -PassThru
+              $ok = $false
+              for ($i=0; $i -lt 60; $i++) {
+                Start-Sleep -Seconds 2
+                $f = Find-App
+                if ($f) { Add-Content $log "FOUND app at $f after $($i*2)s arg=$a"; $ok=$true; break }
+                if ($p.HasExited -and $i -gt 5) { Add-Content $log "installer exited code=$($p.ExitCode) after $($i*2)s arg=$a"; break }
+              }
+              if ($ok) { Add-Content $log "SUCCESS_ARG=$a"; "INSTALL_ARG=$a" | Out-File -Append -FilePath $env:GITHUB_ENV -Encoding utf8; break }
+              if (-not $p.HasExited) { try { $p.Kill() } catch {} }
+              Start-Sleep -Seconds 2
+            } catch { Add-Content $log "ERR $_" }
+          }
+          Add-Content $log "--- registry scan ---"
+          reg query "HKCU\Software" /f "doubao" /s 2>&1 | Out-File -Append $log
+          reg query "HKLM\SOFTWARE" /f "Doubao" /s 2>&1 | Select-Object -First 80 | Out-File -Append $log
+          Add-Content $log "--- find Doubao.exe ---"
+          Get-ChildItem -Path C:\ -Filter Doubao.exe -Recurse -Depth 4 -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName | Out-File -Append $log
+          $f = Find-App
+          if ($f) { "APP_EXE=$f" | Out-File -Append -FilePath $env:GITHUB_ENV -Encoding utf8 }
+
+      - name: Fallback extract tar from installer
+        if: env.APP_EXE == ''
+        shell: pwsh
+        timeout-minutes: 15
+        run: |
+          python -m pip install --quiet zstandard pefile
+          $py = @'
+import pefile, zstandard, tarfile, os, sys, shutil
+exe = os.path.join(os.environ['RUNNER_TEMP'], 'Doubao_installer_2.41.16.exe')
+out = os.path.abspath('app_extracted')
+os.makedirs(out, exist_ok=True)
+pe = pefile.PE(exe, fast_load=True)
+pe.parse_data_directories(directories=[pefile.DIRECTORY_ENTRY['IMAGE_DIRECTORY_ENTRY_RESOURCE']])
+for e in pe.DIRECTORY_ENTRY_RESOURCE.entries:
+    if e.name is not None and str(e.name) == 'ZIP':
+        for e2 in e.directory.entries:
+            for e3 in e2.directory.entries:
+                d = e3.data.struct
+                off = pe.get_offset_from_rva(d.OffsetToData)
+                with open('rsrc_zip.bin', 'wb') as f:
+                    f.write(pe.__data__[off:off+d.Size])
+print('extracted rsrc')
+with open('rsrc_zip.bin', 'rb') as f, open('rsrc.tar', 'wb') as o:
+    zstandard.ZstdDecompressor().copy_stream(f, o)
+print('zstd ok')
+with tarfile.open('rsrc.tar') as t:
+    t.extractall(out)
+print('tar ok', len(os.listdir(out)))
+'@
+          $py | Out-File -Encoding utf8 extract_fallback.py
+          python extract_fallback.py
+          if (Test-Path app_extracted\Doubao.exe) { "APP_EXE=$((Resolve-Path app_extracted\Doubao.exe).Path)" | Out-File -Append -FilePath $env:GITHUB_ENV -Encoding utf8 }
+          if ($env:APP_EXE -eq '') { throw "no app after extract" }
+
+      - name: Inventory installed app & data dirs
+        shell: pwsh
+        run: |
+          "APP_EXE=$env:APP_EXE" | Tee-Object out/app_exe.txt
+          $dir = Split-Path $env:APP_EXE
+          "DIR=$dir" | Out-File -Append out/app_exe.txt
+          Get-ChildItem -Path $dir -Recurse -Depth 3 -ErrorAction SilentlyContinue |
+            Select-Object FullName,Length,LastWriteTime | Format-Table -AutoSize | Out-File -Width 400 out/app_tree.txt
+          Copy-Item "$dir\manifest.json" out/installed_manifest.json -ErrorAction SilentlyContinue
+          Copy-Item "$dir\local_webcontents\apps\env.json" out/installed_apps_env.json -ErrorAction SilentlyContinue
+          Copy-Item "$dir\local_webcontents\biz\env.json" out/installed_biz_env.json -ErrorAction SilentlyContinue
+          $regPaths = @('HKCU:\Software\Doubao','HKCU:\Software\doubao','HKLM:\SOFTWARE\Doubao','HKLM:\SOFTWARE\WOW6432Node\Doubao')
+          foreach ($r in $regPaths) { if (Test-Path $r) { Get-ItemProperty $r | Format-List * | Out-File -Append out/registry.txt } }
+          Get-ChildItem HKCU:\Software | Where-Object { $_.Name -match 'doubao|saman|lark|bytedance' } | Out-File -Append out/registry.txt
+          Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match 'Doubao|豆包' } | Format-List * | Out-File -Append out/registry.txt
+          Get-ItemProperty 'HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\*' -ErrorAction SilentlyContinue | Where-Object { $_.DisplayName -match 'Doubao|豆包' } | Format-List * | Out-File -Append out/registry.txt
+          Get-ChildItem "$env:APPDATA","$env:LOCALAPPDATA" -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'doubao|saman|lark|bytedance|cici|dola' } | Select-Object FullName | Out-File -Append out/data_dirs_before.txt
+
+      - name: Launch plain (observe processes / DNS / TCP)
+        shell: pwsh
+        timeout-minutes: 10
+        run: |
+          $exe = $env:APP_EXE
+          Clear-DnsClientCache -ErrorAction SilentlyContinue
+          $p = Start-Process -FilePath $exe -PassThru
+          Start-Sleep -Seconds 30
+          Get-CimInstance Win32_Process | Where-Object { $_.ExecutablePath -like '*Doubao*' -or $_.ExecutablePath -like '*doubao*' -or $_.CommandLine -like '*Doubao*' -or $_.Name -match 'Doubao|ttdaemon|push_detect|ghelper|update' } |
+            Select-Object ProcessId,ParentProcessId,Name,ExecutablePath,CommandLine | Format-List | Out-File -Width 500 out/processes_plain.txt
+          Get-Process | Where-Object { $_.Path -like '*Doubao*' -or $_.ProcessName -match 'Doubao' } | ForEach-Object {
+            "=== PID $($_.Id) $($_.ProcessName) ===" | Out-File -Append -Width 400 out/modules_plain.txt
+            try { $_.Modules | Select-Object ModuleName,FileName | Format-Table -AutoSize | Out-File -Append -Width 400 out/modules_plain.txt } catch { "ERR $_" | Out-File -Append out/modules_plain.txt }
+          }
+          Get-DnsClientCache | Select-Object Entry,Name,Data | Format-Table -AutoSize | Out-File -Width 300 out/dns_cache.txt
+          Get-NetTCPConnection -ErrorAction SilentlyContinue | Where-Object { $_.State -eq 'Established' -or $_.RemoteAddress -ne '0.0.0.0' -and $_.RemoteAddress -ne '::' } | Select-Object LocalAddress,LocalPort,RemoteAddress,RemotePort,State,OwningProcess | Format-Table -AutoSize | Out-File -Width 300 out/tcp_plain.txt
+          netstat -ano | Out-File out/netstat_plain.txt
+          Get-ChildItem "$env:APPDATA","$env:LOCALAPPDATA" -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'doubao|saman|lark|bytedance|cici|dola' } | Select-Object FullName | Out-File -Append out/data_dirs_after.txt
+          Add-Type -AssemblyName System.Windows.Forms,System.Drawing -ErrorAction SilentlyContinue
+          try {
+            $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+            $bmp = New-Object System.Drawing.Bitmap $b.Width, $b.Height
+            $g = [System.Drawing.Graphics]::FromImage($bmp)
+            $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size)
+            $bmp.Save("$((Get-Location).Path)\out\desktop_plain.png")
+          } catch { "screenshot err: $_" | Out-File out/screenshot_err.txt }
+          Get-Process | Where-Object { $_.Path -like '*Doubao*' -or $_.ProcessName -match 'Doubao|ttdaemon|push_detect|ghelper' } | ForEach-Object { try { Stop-Process -Id $_.Id -Force -ErrorAction SilentlyContinue } catch {} }
+          Start-Sleep -Seconds 3
+
+      - name: Launch with remote debugging (CDP + inspector)
+        shell: pwsh
+        timeout-minutes: 12
+        run: |
+          $exe = $env:APP_EXE
+          $args = @('--remote-debugging-port=9222','--remote-allow-origins=*','--inspect=9229','--enable-logging','--v=1')
+          $p = Start-Process -FilePath $exe -ArgumentList $args -PassThru -RedirectStandardOutput out/launch_stdout.log -RedirectStandardError out/launch_stderr.log
+          "launched pid=$($p.Id)" | Tee-Object out/cdp_launch.txt
+          $ok=$false
+          for ($i=0; $i -lt 45; $i++) {
+            Start-Sleep -Seconds 2
+            try { $v = Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:9222/json/version' -TimeoutSec 3; $v.Content | Out-File out/cdp_version.json; $ok=$true; break } catch {}
+          }
+          "cdp_ok=$ok after $($i*2)s" | Tee-Object -Append out/cdp_launch.txt
+          try { (Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:9222/json/list' -TimeoutSec 5).Content | Out-File out/cdp_targets_raw.json } catch { "targets err $_" | Out-File out/cdp_targets_raw.json }
+          try { (Invoke-WebRequest -UseBasicParsing -Uri 'http://127.0.0.1:9229/json/list' -TimeoutSec 5).Content | Out-File out/node_targets_raw.json } catch { "node inspect err $_" | Out-File out/node_targets_raw.json }
+          Get-CimInstance Win32_Process | Where-Object { $_.ExecutablePath -like '*Doubao*' -or $_.CommandLine -like '*Doubao*' -or $_.Name -match 'Doubao|ttdaemon|push_detect|ghelper|update' } | Select-Object ProcessId,ParentProcessId,Name,ExecutablePath,CommandLine | Format-List | Out-File -Width 500 out/processes_dbg.txt
+          Get-NetTCPConnection -ErrorAction SilentlyContinue | Select-Object LocalAddress,LocalPort,RemoteAddress,RemotePort,State,OwningProcess | Format-Table -AutoSize | Out-File -Width 300 out/tcp_dbg.txt
+          Get-DnsClientCache | Select-Object Entry,Name,Data | Format-Table -AutoSize | Out-File -Width 300 out/dns_cache_dbg.txt
+          Get-ChildItem "$env:APPDATA","$env:LOCALAPPDATA" -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'doubao|saman|lark|bytedance|cici|dola' } | ForEach-Object {
+            "=== $($_.FullName) ===" | Out-File -Append out/data_tree.txt
+            Get-ChildItem $_.FullName -Recurse -Depth 2 -ErrorAction SilentlyContinue | Select-Object FullName,Length | Format-Table -AutoSize | Out-File -Append -Width 400 out/data_tree.txt
+          }
+
+      - name: CDP probe
+        shell: pwsh
+        run: |
+          npm init -y --silent | Out-Null
+          npm install ws --silent | Out-Null
+          @'
+const fs = require('fs');
+const WebSocket = require('ws');
+
+async function getJson(url){ const r = await fetch(url); return r.json(); }
+function evalOn(wsUrl, expr, id=1){
+  return new Promise((resolve)=>{
+    const ws = new WebSocket(wsUrl, {perMessageDeflate:false});
+    let done=false;
+    const finish=(v)=>{ if(done) return; done=true; try{ws.close();}catch{}; resolve(v); };
+    ws.on('open', ()=>{ ws.send(JSON.stringify({id, method:'Runtime.evaluate', params:{expression: expr, returnByValue:true, awaitPromise:true}})); });
+    ws.on('message', (m)=>{ try{ const j=JSON.parse(m); if(j.id===id) finish(j); }catch(e){} });
+    ws.on('error', (e)=>finish({error:String(e)}));
+    setTimeout(()=>finish({error:'timeout'}), 15000);
+  });
+}
+function shotOn(wsUrl){
+  return new Promise((resolve)=>{
+    const ws = new WebSocket(wsUrl, {perMessageDeflate:false});
+    let id=1; let done=false;
+    const finish=(v)=>{ if(done)return; done=true; try{ws.close();}catch{}; resolve(v); };
+    ws.on('open', ()=>{ ws.send(JSON.stringify({id:id++, method:'Page.enable'})); ws.send(JSON.stringify({id:id++, method:'Page.captureScreenshot', params:{format:'png'}})); });
+    ws.on('message', (m)=>{ try{ const j=JSON.parse(m); if(j.id===2 && j.result && j.result.data) finish(j.result.data); }catch(e){} });
+    ws.on('error', (e)=>finish(null));
+    setTimeout(()=>finish(null), 20000);
+  });
+}
+const SCRIPT = `(function(){
+  var o = {};
+  try {
+    o.href = location.href; o.origin = location.origin; o.title = document.title;
+    o.ua = navigator.userAgent; o.langs = navigator.languages; o.platform = navigator.platform;
+    o.winKeyCount = Object.keys(window).length;
+    o.winKeys = Object.keys(window).slice(0, 3000);
+    try { o.localStorageKeys = Object.keys(localStorage).slice(0,300); o.localStorageSample = {}; Object.keys(localStorage).slice(0,40).forEach(function(k){ o.localStorageSample[k] = String(localStorage.getItem(k)).slice(0,300); }); } catch(e){ o.lsErr = String(e); }
+    try { o.sessionStorageKeys = Object.keys(sessionStorage).slice(0,200); } catch(e){ o.ssErr = String(e); }
+    try { o.cookieNames = document.cookie.split('; ').filter(Boolean).map(function(x){return x.split('=')[0]}).slice(0,80); } catch(e){ o.ckErr = String(e); }
+    o.process = (typeof process !== 'undefined' && process) ? { type: process.type, versions: process.versions, argv: (process.argv||[]).slice(0,20) } : null;
+    o.requireType = typeof require; o.moduleType = typeof module; o.globalType = typeof global;
+    o.neotix = typeof window.neotix; if (window.neotix) { try { o.neotixKeys = Object.keys(window.neotix).slice(0,200); } catch(e){} }
+    o.bridge = Object.keys(window).filter(function(k){ return /neotix|saman|doubao|aha|bridge|native|webview|electron|ipc/i.test(k); }).slice(0,200);
+    o.scripts = Array.prototype.slice.call(document.scripts,0,30).map(function(s){return s.src || ('inline:'+ (s.textContent||'').length)});
+    o.frames = window.frames.length;
+  } catch(e) { o.topErr = String(e); }
+  return JSON.stringify(o);
+})()`;
+
+(async ()=>{
+  const out = {};
+  try { out.version = await getJson('http://127.0.0.1:9222/json/version'); } catch(e){ out.version = String(e); }
+  let targets = [];
+  try { targets = await getJson('http://127.0.0.1:9222/json/list'); } catch(e){ out.targetsErr = String(e); }
+  out.targets = targets;
+  out.pages = [];
+  let i=0;
+  for (const t of targets){
+    i++;
+    if (t.type !== 'page' && t.type !== 'webview' && t.type !== 'iframe' && t.type !== 'service_worker' && t.type !== 'background_page') continue;
+    const rec = { id: t.id, type: t.type, url: t.url, title: t.title, ws: t.webSocketDebuggerUrl };
+    if (t.webSocketDebuggerUrl){
+      const r = await evalOn(t.webSocketDebuggerUrl, SCRIPT);
+      rec.eval = (r && r.result && r.result.result && r.result.result.value) ? JSON.parse(r.result.result.value) : r;
+      if (t.type === 'page') {
+        const pic = await shotOn(t.webSocketDebuggerUrl);
+        if (pic) { const fn = `out/shot_page_${i}.png`; fs.writeFileSync(fn, Buffer.from(pic,'base64')); rec.screenshot = fn; }
+      }
+    }
+    out.pages.push(rec);
+  }
+  // node inspector (main process)
+  try {
+    const nt = await getJson('http://127.0.0.1:9229/json/list');
+    out.nodeTargets = nt;
+    if (nt.length && nt[0].webSocketDebuggerUrl){
+      const expr = `JSON.stringify({argv:process.argv, execArgv:process.execArgv, versions:process.versions, execPath:process.execPath, resourcesPath:process.resourcesPath, cwd:process.cwd(), title:process.title, pid:process.pid, ppid:process.ppid, envKeys:Object.keys(process.env), platform:process.platform, arch:process.arch, mainModule: (process.mainModule && process.mainModule.filename) || null, modulePaths: module.paths, loadedModules: Object.keys(require.cache||{}).slice(0,200)})`;
+      const r = await evalOn(nt[0].webSocketDebuggerUrl, expr);
+      out.nodeEval = (r && r.result && r.result.result && r.result.result.value) ? JSON.parse(r.result.result.value) : r;
+    }
+  } catch(e){ out.nodeErr = String(e); }
+  fs.writeFileSync('out/cdp_probe.json', JSON.stringify(out, null, 1));
+  console.log('probe done targets=' + targets.length);
+})().catch(e=>{ console.error(e); process.exitCode = 1; });
+'@ | Out-File -Encoding utf8 cdp_probe.js
+          node cdp_probe.js 2>&1 | Tee-Object out/cdp_probe_stdout.log
+
+      - name: Collect logs and kill
+        if: always()
+        shell: pwsh
+        run: |
+          try { Add-Type -AssemblyName System.Windows.Forms,System.Drawing; $b=[System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $bmp=New-Object System.Drawing.Bitmap $b.Width,$b.Height; $g=[System.Drawing.Graphics]::FromImage($bmp); $g.CopyFromScreen($b.Location,[System.Drawing.Point]::Empty,$b.Size); $bmp.Save("$((Get-Location).Path)\out\desktop_dbg.png") } catch { "screenshot err $_" | Out-File out/screenshot_err2.txt }
+          Get-ChildItem "$env:APPDATA","$env:LOCALAPPDATA" -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'doubao|saman|lark|bytedance|cici|dola' } | ForEach-Object {
+            $logdirs = Get-ChildItem $_.FullName -Recurse -Directory -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'log|Log' } | Select-Object -First 5
+            foreach ($ld in $logdirs) { "=== $($ld.FullName) ===" | Out-File -Append out/logs.txt; Get-ChildItem $ld.FullName -File -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 10 | ForEach-Object { "--- $($_.FullName) ($($_.Length)) ---" | Out-File -Append out/logs.txt; try { Get-Content $_.FullName -TotalCount 80 -ErrorAction SilentlyContinue | Out-File -Append out/logs.txt } catch {} } }
+          }
+          Get-Process | Where-Object { $_.Path -like '*Doubao*' -or $_.ProcessName -match 'Doubao|ttdaemon|push_detect|ghelper|update' } | ForEach-Object { try { Stop-Process -Id $_.Id -Force -ErrorAction SilentlyContinue } catch {} }
+          Start-Sleep -Seconds 2
+
+      - name: Push results to branch
+        if: always()
+        shell: pwsh
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          $dest = "doubao-re-dyn/$env:TS"
+          New-Item -ItemType Directory -Force -Path $dest | Out-Null
+          Copy-Item -Recurse -Force out\* $dest
+          "branch=re/doubao-dyn-$env:TS" | Out-File -Append $env:GITHUB_STEP_SUMMARY
+          git add -A $dest
+          git commit -m "doubao-re dyn $env:TS" 2>&1 | Out-Host
+          git push "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" "HEAD:refs/heads/re/doubao-dyn-$env:TS" 2>&1 | Out-Host
