@@ -1,0 +1,28 @@
+{
+  "title": "文档",
+  "pages": [
+    "index",
+    "---检测---",
+    "web/index",
+    "cli/index",
+    "results",
+    "web/connection",
+    "---原理---",
+    "principles/index",
+    "principles/ranking",
+    "principles/tokenizer",
+    "---开发与部署---",
+    "sdk",
+    "deployment/index",
+    "deployment/worker",
+    "reference/proxy-api",
+    "---参考库---",
+    "cli/attested-sampling",
+    "cli/sampling",
+    "reference/data",
+    "cli/attested-review",
+    "---项目---",
+    "development/index",
+    "disclaimer"
+  ]
+}

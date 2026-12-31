@@ -1,0 +1,152 @@
+---
+title: Deploy your own site
+description: Pick a platform and put the detector and the docs on your own domain.
+---
+
+You can deploy a full copy of the Dubias site for yourself or your team. It needs no database and no server of your own. If you only want to keep your key away from this site, you don't need the whole site: [deploy a relay Worker](./worker.mdx) instead.
+
+## Which platform
+
+| Platform | Includes the relay proxy | Good for |
+| --- | --- | --- |
+| Cloudflare Pages | Yes | You have a Cloudflare account and are comfortable with a terminal |
+| Vercel | Yes | You want a GitHub repository that redeploys by itself |
+| GitHub Pages | No | You only test APIs that accept direct browser requests, or you already have a relay Worker |
+
+The proxy calls the API on behalf of the browser. Many APIs refuse requests that come straight from a web page, and you can't test those without a proxy. The site uses the proxy by default, so on GitHub Pages a run with the default settings fails with "The API proxy is unavailable. Check that the site includes the proxy function." Change Connection to "Direct", or to "Own Worker" with the address of your Worker.
+
+## Change the statistics first
+
+<Callout type="warn" title="Otherwise your visitors' data goes to this site">
+The built pages load the statistics script named in `web/telemetry.json`, which reports to the server that lm.ikale.io uses.
+</Callout>
+
+If you don't want statistics, open `web/vite.config.ts` and delete the entry with `name: 'telemetry'` from `plugins`. If you want your own, put the `scriptUrl` and `siteId` of your Rybbit site into `web/telemetry.json`. [Statistics events](../development/index.mdx#telemetry) lists what is sent.
+
+The sponsor link on the detection page is in `web/src/components/sponsor-link.tsx`. Replace it if you need to.
+
+## Cloudflare Pages
+
+Install [Bun](https://bun.com) 1.5 first.
+
+<Steps>
+<Step>
+
+### Get the code
+
+```sh
+git clone https://github.com/Ikaleio/dubias.git
+cd dubias
+bun install
+```
+
+</Step>
+<Step>
+
+### Rename the project
+
+Open `wrangler.jsonc`, set `name` to your project name, and delete the whole `env` block. It points to this site's own proxy service. Your account doesn't have that service, so the proxy won't work if you leave it in. The result looks like this:
+
+```jsonc
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-dubias",
+  "pages_build_output_dir": "./web/dist",
+  "compatibility_date": "2026-09-22",
+  "compatibility_flags": ["enable_request_signal"]
+}
+```
+
+</Step>
+<Step>
+
+### Build and upload
+
+Set `SITE_ORIGIN` to your address. It is used for the preview image when someone shares a link:
+
+```sh
+bunx wrangler login
+SITE_ORIGIN=https://my-dubias.pages.dev bun run build
+bun run deploy:pages
+```
+
+On the first upload, the command asks whether to create the project. Confirm and follow the prompts.
+
+</Step>
+</Steps>
+
+To look at the site on your machine before uploading, run `bun run preview:pages` after the build and open `http://127.0.0.1:8788`. To update later, pull the new code, then build and upload again.
+
+## Vercel
+
+<Steps>
+<Step>
+
+### Import the repository
+
+Fork [Ikaleio/dubias](https://github.com/Ikaleio/dubias) to your account, then create a project in Vercel and select the fork. The build command and output directory are already in `vercel.json`, so leave those fields alone.
+
+</Step>
+<Step>
+
+### Set the address
+
+Add an environment variable `SITE_ORIGIN` with your address, for example `https://my-dubias.vercel.app`, and deploy.
+
+</Step>
+</Steps>
+
+From then on, Vercel redeploys whenever you push to the main branch of your fork.
+
+## GitHub Pages
+
+<Steps>
+<Step>
+
+### Turn on Pages
+
+Fork the repository. In Settings → Pages, set Source to GitHub Actions. Workflows are off by default in a fork, so enable them on the Actions page.
+
+</Step>
+<Step>
+
+### Run the workflow
+
+In Actions, select "Build Dubias SPA" and click "Run workflow". When it finishes, the site is at `https://<user>.github.io/<repository>/`.
+
+</Step>
+</Steps>
+
+Pushing code only builds the site and doesn't publish it. Run the workflow by hand each time you want to update.
+
+The workflow assumes that the site lives under `/<repository>/`. If you use your own domain, or the repository is named `<user>.github.io`, change `DOCS_BASE` in `.github/workflows/pages.yml` to `/docs` and `SITE_ORIGIN` to your address. Otherwise the docs won't open.
+
+## Your own server
+
+```sh
+SITE_ORIGIN=https://dubias.example.com bun run build
+rm web/dist/_worker.js
+```
+
+Serve the files in `web/dist` with nginx or any other static server. This setup has no proxy either, so use it the same way as GitHub Pages.
+
+Don't rewrite missing files to `index.html`. After an update, browsers may ask for old files that no longer exist, and they must get a 404. Otherwise they cache the page as if it were a script, and the site stops loading.
+
+If the site lives under a sub-path, also set `DOCS_BASE` for the build, for example `DOCS_BASE=/tools/dubias/docs`. It must end in `/docs`.
+
+## Your proxy has no rate limit
+
+On Cloudflare Pages and Vercel, the proxy accepts web page requests only from your own site. But anyone who knows the address can call it from a script with their own key and use up your quota. If your site is public, add a rate limiting rule for `/api/proxy` in the platform's firewall. On Cloudflare, you need your own domain on the site before you can add one. [Relay proxy rules](../reference/proxy-api/index.mdx) lists what the proxy accepts.
+
+## Settings specific to this site
+
+These belong to lm.ikale.io. If you followed the steps above, you only need to handle the rows marked "Change it".
+
+| File | How this site uses it | What you do |
+| --- | --- | --- |
+| `wrangler.jsonc` | Pages project name. `env` passes proxy requests to a separate Worker | Change it, as above |
+| `web/telemetry.json` | Address and site ID of the statistics script | Change it, as above |
+| `wrangler.proxy.jsonc` | Deploys the proxy separately, with rate limits | Ignore it unless you want this setup |
+| `docs/site.config.ts` | `SITE_ORIGIN` defaults to `https://lm.ikale.io` | Override it with the environment variable |
+
+To get the same rate limits on Cloudflare, edit `wrangler.proxy.jsonc`: set `name` to your Worker's name, set `pattern` and `zone_name` under `routes` to your domain, and run `bun run deploy:proxy`. In that case keep `env` in `wrangler.jsonc` and change both `service` values to the same Worker name. Deploy the proxy first, then the site.

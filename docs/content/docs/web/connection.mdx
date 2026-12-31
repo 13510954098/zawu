@@ -1,0 +1,126 @@
+---
+title: Key 会经过谁
+description: 四种连接方式里 API Key 分别经过谁，怎么换，本地接口连不上怎么办，以及网页会统计什么。
+---
+
+默认情况下，你的 Key 会先发到本站的代理，再由代理转给你填的接口。代理转发时能看到 Key，但不会保存，[代码是公开的](https://github.com/Ikaleio/dubias/blob/main/worker/main.js)。不想让 Key 经过我们，可以在「API 配置」最下面的「连接方式」里换一种。
+
+| 连接方式 | Key 会经过谁 | 什么时候选 |
+| --- | --- | --- |
+| 本站代理（默认） | 本站的代理，然后是接口 | 想填完就测。只要是公网上的 HTTPS 接口，基本都能连上。 |
+| 直连 | 只有接口 | 不想让 Key 经过别人，而且接口允许网页直接访问。 |
+| 自建 Worker | 你自己部署的 Worker，然后是接口 | 不想让 Key 经过本站，但接口又不能直连。 |
+| 自动 | 能直连就只有接口，不能就和「本站代理」一样 | 能直连时想少绕一段路，也接受连不上时走本站代理。 |
+
+选「自动」时，网页会先用一个假 Key 向接口试探一次，你的真 Key 不会参与试探。接口后台里可能因此多出一条失败记录。
+
+<Callout type="warn" title="用一个随时能删的 Key">
+无论选哪种，都建议在卖家后台新建一个小额度的 Key，测完就删。在公用电脑上不要点「保存」，否则 Key 会以明文留在浏览器里。已经保存过的，清空 Key 后再点一次「保存」。
+</Callout>
+
+## 怎么换连接方式 [#switch]
+
+先试「直连」，点一下就换好了。取样时如果提示「浏览器无法直接调用接口」，说明这个接口多半不能直连，看[下一节](#cors)。
+
+选「自建 Worker」后，页面上会出现「部署到 Cloudflare」和「在 Playground 中打开」两个按钮，后一个不需要 GitHub 账号。部署好以后把地址填进「Worker 地址」，点「检查代理」，看到「Worker 可用」就能开始测了。详细步骤见[部署自己的 Worker](../deployment/worker.mdx)。
+
+用[命令行](../cli/index.mdx)也可以，它从你的电脑直接连接口，不经过本站，也没有浏览器的跨域限制。
+
+## 浏览器无法直接调用接口 [#cors]
+
+浏览器只有在接口明确同意时，才允许网页读它的回答，这就是跨域限制（CORS）。很多接口没有打开这个许可，所以同一个 Key 在你的程序里能用，在网页上选「直连」却报错。
+
+接口是别人的，就换成「本站代理」或「自建 Worker」。接口是你自己的，可以按[下面的方法](#preflight)打开许可。
+
+用两种代理时，接口地址必须是公网域名，而且只能用 HTTPS 的 443 端口。像 `https://api.example.com:8443` 或者 `https://203.0.113.10` 这样的地址，请用「直连」或命令行。
+
+## 测本地或内网的接口 [#local]
+
+直接把地址填进「接口地址」就行，例如 `http://localhost:8000/v1`。网页认出这是本地地址后会固定用「直连」，Key 不会发到本站。服务本身不需要 Key 时，随便填几个字符，因为留空不能开始取样。
+
+下面这些地址会当作本地地址：
+
+- `localhost`、`127.x.x.x`、`10.x.x.x`、`172.16.x.x` 到 `172.31.x.x`、`192.168.x.x`、`169.254.x.x`，以及 IPv6 的本机和内网地址
+- 不带点的主机名，例如 `http://nas:8000`
+- 以 `.local`、`.lan`、`.internal`、`.home.arpa` 结尾的域名
+
+连不上时，按这个顺序查：
+
+1. 服务有没有启动，地址和端口对不对。
+2. 浏览器有没有弹出访问本地网络的请求。弹出就点允许；以前拒绝过的，到这个网站的权限设置里改回来。
+3. 服务有没有允许跨域，按[下一节](#preflight)检查。
+4. 都没问题还是连不上，可能是浏览器不让 HTTPS 网页访问内网的 HTTP 地址。
+
+嫌麻烦就改用命令行，它不受这些限制：
+
+```sh
+npx lmfpd@latest -b http://192.168.1.20:8000/v1 -k none \
+  -m 你的模型名 -a chatcompletion
+```
+
+### OPTIONS 预检返回 401 [#preflight]
+
+浏览器发正式请求之前，会先发一个 `OPTIONS` 请求问服务是否允许跨域，这叫预检。预检从来不带 Key。服务如果对所有请求都先查 Key，就会对预检返回 401，浏览器便不再发正式请求。
+
+先用这条命令模拟一次预检：
+
+```sh
+curl -i -X OPTIONS http://localhost:8000/v1/chat/completions \
+  -H "Origin: https://lm.ikale.io" \
+  -H "Access-Control-Request-Method: POST" \
+  -H "Access-Control-Request-Headers: authorization, content-type"
+```
+
+正常的回答是 200 或 204，并且带有 `Access-Control-Allow-Origin`、`Access-Control-Allow-Methods` 和 `Access-Control-Allow-Headers`。
+
+能改服务代码的话，把处理跨域的中间件放到检查 Key 的前面，让 `OPTIONS` 直接返回，正式请求照常查 Key。不能改代码，就在服务前面加一层 Nginx：
+
+```nginx
+server {
+    listen 8081;
+
+    location / {
+        if ($request_method = OPTIONS) {
+            add_header Access-Control-Allow-Origin "https://lm.ikale.io";
+            add_header Access-Control-Allow-Methods "GET, POST, OPTIONS";
+            add_header Access-Control-Allow-Headers "authorization, content-type, x-api-key, anthropic-version, anthropic-beta, anthropic-dangerous-direct-browser-access, x-goog-api-key";
+            return 204;
+        }
+
+        proxy_hide_header Access-Control-Allow-Origin;
+        add_header Access-Control-Allow-Origin "https://lm.ikale.io" always;
+        proxy_pass http://127.0.0.1:8000;
+        proxy_buffering off;
+        proxy_read_timeout 300s;
+    }
+}
+```
+
+重新加载 Nginx 后，把接口地址改成 `http://localhost:8081/v1`。你在网页上填了自定义请求头时，把它们的名字也加进 `Access-Control-Allow-Headers`。如果你用的是自己部署的 Dubias，把 `https://lm.ikale.io` 换成你的网址。
+
+## 网页会统计什么 [#statistics]
+
+提示词、模型回答和 Key 都不会进入统计。会发出去的有下面几类。
+
+**检测结果。** 用 API 模式测公网接口，而且回答是经本站代理拿到的，算完结果后会发出这些内容：
+
+- 接口主域名的哈希值，例如 `api.example.com` 只取 `example.com` 来算
+- 你填的模型名和推理强度
+- 前四名的名字、分数和置信度，以及结果是否和你填的模型一致
+- 有效回答的条数，检测器和网页的版本
+
+域名的哈希值可以拿常见域名逐个比对出来，所以不想让人知道你在测哪家时，应该关掉统计。用「直连」、「自建 Worker」或者测本地接口时，这一类不会发送。
+
+**手动模式的小问卷。** 复制第三道提示词后，有时会问你这次用的是哪个应用、预期是什么模型。问卷出现时会记录一次；你回答了，答案会和检测结果一起发送。不想答就关掉它，或者点「不再显示」。
+
+**访问记录。** 包括打开的页面、从哪个网址过来、浏览器语言、屏幕大小、点过的外部链接和按钮，以及赞助链接的展示和点击。
+
+### 怎么关 [#opt-out]
+
+只关检测结果和小问卷：在「API 配置」里关掉「帮助改善模型指纹统计」。用「直连」、「自建 Worker」或本地接口时这个开关是灰的，要先填一个公网地址，并切到「本站代理」或「自动」，才能改。
+
+全部关掉：在 lm.ikale.io 打开浏览器的开发者工具，在控制台里运行下面这行，然后刷新页面。以后用这个浏览器打开网站都不会再发送统计，清除网站数据后要重新设置。
+
+```js
+localStorage.setItem('disable-rybbit', '1')
+```

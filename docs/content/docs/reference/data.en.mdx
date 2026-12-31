@@ -1,0 +1,112 @@
+---
+title: Reference data
+description: The data files and which ones you can edit, the fields of a sample batch, and how to download and verify the original records.
+---
+
+All the data Dubias compares against is in the [`data/`](https://github.com/Ikaleio/dubias/tree/main/data) directory of the repository. If you only want to know whether a model is in the library, searching the [library](https://lm.ikale.io/#/library) is faster. To see how a batch of samples was collected, go to [download and verify](#batches).
+
+## The files
+
+| File | Content | Made by | Can you edit it? |
+| --- | --- | --- | --- |
+| `enrollment-suite.json` | The 36 fixed prompts used to collect reference samples. | Part of the repository | No. All models answer the same prompts. If the prompts change, the answers can no longer be compared. |
+| `unified_reference.jsonl` | The full text of every reference reply, one batch per line. | `fpd enroll` appends to it | No. `unified_bank.json` stores its SHA-256, so enrolling and retraining fail after an edit. |
+| `unified_bank.json` | Statistics calculated from the replies, including how often each model writes each number. | `fpd enroll` rebuilds it | No. |
+| `shared_detector.bin` | The trained ranking and confidence parameters that score a test. | `fpd retrain` | No. |
+| `tokenizer_bank.json` | Test texts, token counts and model names for the [tokenizer probe](../principles/tokenizer.mdx). | The `llm-tokenizer-fingerprint` tool, outside this repository | Only `api_models` and `aliases`, to add model names. Carry your edits over when the file is generated again. |
+| `fingerprint_palette.json` | Colors for the fingerprint images in the library. It does not affect results. | `bun offline/palette.ts` | No. Recalculating it changes the colors of every model. |
+| `collections/` | Batches you collected on this computer. Git ignores them. | `fpd sample` | No. Enrolling checks every reply against its original record. |
+
+To add a model, follow [build your own reference library](../cli/sampling.mdx): sample, enroll, retrain. The files update themselves along the way.
+
+The `holdout/` directory of the repository holds the prompts and replies of the [fixed evaluation](../principles/ranking.mdx#evaluation). Do not add them to the reference library, or the evaluation scores will be too high.
+
+## Fields of a reference batch
+
+Each line of `unified_reference.jsonl` is one collection run, with its replies in `samples`. This command shows which channels a model's samples came from and which reasoning effort they used:
+
+```sh
+jq -r 'select(.model.id == "kimi-k3.2-flash")
+  | [.id, .source.channel, .request.reasoning_effort, (.samples | length)]
+  | @tsv' data/unified_reference.jsonl
+```
+
+Some details of early, imported records are no longer known. Those fields are `null`.
+
+### Batch
+
+| Field | Content |
+| --- | --- |
+| `schema_version` | Format version, currently `1`. |
+| `id` | Unique batch ID. |
+| `purpose` | Always `reference`. Data for other purposes cannot be enrolled. |
+| `created_at` | When the collection started. |
+| `model.id` | The model's name in the library, which is the name shown in results. |
+| `model.display_name` | A display name, present only if it differs from `model.id`. |
+| `model.family`, `model.family_name` | ID and name of the model family. |
+| `source.channel` | Where the samples came from, such as `openrouter/anthropic`. Channels that use a subscription end in `-subscription`. |
+| `source.endpoint` | The URL the requests were sent to. |
+| `request.model` | The model name in the request. |
+| `request.format` | API protocol: `chat_completions`, `responses`, `messages` or `gemini`. |
+| `request.stream` | Whether the reply was streamed. |
+| `request.reasoning_effort` | The requested reasoning effort. An empty string or `default` means that the parameter was not sent. |
+| `request.response_models` | A reply is accepted only if the API returns a model name from this list. |
+| `request.temperature`, `request.max_tokens` | Temperature and output limit. Only some imported batches have them. |
+| `plan.suite_sha256` | SHA-256 of the prompt set used for the collection. |
+| `plan.challenge_ids` | The prompts that were planned. |
+| `imported_from` | Only in imported batches: the source `file` and its `sha256`. Imports from a public repository also have `repository` and `commit`. |
+| `samples` | The replies of the batch, described below. |
+
+### Reply
+
+| Field | Content |
+| --- | --- |
+| `id` | Reply ID. In newer batches it is the batch ID plus the prompt ID. |
+| `challenge_id` | Prompt ID, `query-01` to `query-36` for the reference prompts. Some imported records use other IDs. |
+| `condition` | The prompt condition, such as `environment-07`. The 12 conditions differ in whether there is a system prompt and how much text comes before the task. If the prompt or reasoning effort was changed, a suffix follows. |
+| `expected_count` | How many numbers were requested. |
+| `system_prompt` | The system prompt, or an empty string. |
+| `prompt` | The prompt that was sent. |
+| `base_prompt`, `user_prefix` | The task itself and the text placed before it. Only some imported records have them. |
+| `reasoning_effort` | Present only if this prompt used a different reasoning effort from the rest of the batch. |
+| `attempt` | Which attempt was used. |
+| `started_at`, `finished_at` | When the request started and ended. |
+| `actual_channel` | The channel that actually served the request. |
+| `provider_reported` | The provider named by the API, for example the one OpenRouter routed to. |
+| `response_model` | The model name the API returned. |
+| `response_id` | The response ID the API returned. |
+| `text` | The full reply. |
+| `completion` | `complete` if the reply finished, `truncated` if it was cut off, `unknown` if this was not recorded. |
+| `finish_reason` | The finish reason the API returned. |
+| `usage` | The usage the API returned. |
+| `note` | Remarks, such as why a prompt was changed or why a truncated reply was used. |
+| `evidence_path` | Where the original request and response are in the archive, relative to the batch directory. Early, imported records give the original file location. |
+
+"Export all samples" in the website's library gives you the same data, with the domains of private APIs replaced by `private.invalid`. Its SHA-256 therefore differs from the file in the repository.
+
+## Download and verify a batch [#batches]
+
+The original requests and responses are archived in [dubias-collections](https://github.com/Ikaleio/dubias-collections/releases). Search for a model below, download the archive, and calculate its SHA-256:
+
+```sh tab="macOS"
+shasum -a 256 minimax-m4-openrouter-minimax-low-20261204.tar.zst
+```
+
+```sh tab="Linux"
+sha256sum minimax-m4-openrouter-minimax-low-20261204.tar.zst
+```
+
+```powershell tab="Windows PowerShell"
+Get-FileHash minimax-m4-openrouter-minimax-low-20261204.tar.zst
+```
+
+The digest should match the one in the list. If it differs, download the archive again. To check the workflow and run ID of a signed archive, see [Review contributed samples](../cli/attested-review.mdx#verify).
+
+Run `tar --zstd -xf FILE` in a separate empty directory for each archive. Signed archives all use the same `attested/` directory. If `zstd` is missing, install it first, for example with `brew install zstd` on macOS.
+
+- In signed archives, resolve `evidence_path` from `attested/reference/`. Evaluation answers are in `attested/holdout/<effort>/`. Check `attested/run.json` for the actual efforts.
+- Older reference archives unpack under `data/collections/`. Separate files starting with `holdout-` contain the fixed evaluation records.
+
+<Batches />
+
+Some early samples were imported from elsewhere and have no archive of their own. Their source is in `imported_from` on their line.

@@ -1,0 +1,36 @@
+---
+title: Why numbers give a model away
+description: See the number habits of a few real models and how Dubias uses them to tell models apart.
+---
+
+Ask someone to call out random numbers and they will think they are being random. Listen long enough and you will notice the same few numbers coming back. Language models do this too. Dubias has recorded the habits of dozens of known models. When you test an API, it asks for a few hundred numbers and checks whose habits they match best.
+
+## Every model has favorite numbers
+
+The prompts ask the model to pick numbers from 1 to 355 by instinct. A model with no preference would write every number about equally often. Here is what three models actually wrote:
+
+<NumberHabits models={["claude-sonnet-5", "qwen3.8-27b", "claude-opus-5.6"]} />
+
+`claude-sonnet-5` writes 199 at 3.3 times the average rate. `qwen3.8-27b` prefers lower numbers. Its five most frequent ones are all between 8 and 18, and it writes 12 at 3.0 times the average.
+
+The habits usually stay when the prompts change. We asked these models six other prompts. `claude-sonnet-5` wrote 199 at 4.4 times the average, and `qwen3.8-27b` still wrote 12 at 3.0 times.
+
+## Why it takes so many numbers
+
+With only a few numbers, chance hides the habit. If `claude-sonnet-5` wrote just 30 numbers, 199 would probably not appear at all. Three replies add up to more than 900 numbers. Each number then appears two or three times on average, and 199 appears eight or nine times, which is enough to notice.
+
+So try to get all three replies when you run a test. With one missing, there is no confidence value.
+
+## Models that write evenly: look at the order
+
+The most frequent number of `claude-opus-5.6` appears at only 1.2 times the average, so its favorite numbers say little. We tried this on one set of its replies. Comparing only how often each number appeared, the set was identified as `kimi-k3.1-pro`. With the order of the numbers included, it was identified correctly.
+
+Its order is distinctive. The reference library holds more than ten thousand pairs of neighboring numbers from this model, and no pair is 20 or less apart. With truly random numbers, about one pair in nine would be.
+
+Dubias first [checks the order of the numbers](./ranking.mdx#sequence-check). A few close neighbors can still pass. The website shows "Not like a language model reply" only when all three checks fail. If you see this message, follow the steps in [no ranking](../results.mdx#not-a-model).
+
+## Neighboring versions are the easiest to confuse
+
+Two similar models from the same vendor also have similar habits, such as `gemini-3.7-flash` and `gemini-3.8-flash`, or `glm-5.3-flash` and `glm-5.3-flashx`. If the top name differs from the model you bought only by version, open your model in the [library](https://lm.ikale.io/#/library) and look for that name under "Closest fingerprints". If it is there, the two were probably confused. Test twice more with new prompts.
+
+For the formulas and parameters, see [how the ranking and confidence are calculated](./ranking.mdx).

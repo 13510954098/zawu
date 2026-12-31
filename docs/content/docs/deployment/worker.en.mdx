@@ -1,0 +1,88 @@
+---
+title: Deploy your own relay Worker
+description: Send requests and your key only through your own Cloudflare account, not through this site.
+---
+
+Some APIs refuse requests that come straight from a web page, so something has to relay them. If you don't want your key to pass through this site, deploy a Worker in your own Cloudflare account to do it, and keep using lm.ikale.io as usual.
+
+You need a Cloudflare account. The free plan includes 100,000 requests a day, and one test usually takes only a few. If the API already accepts direct browser requests, you don't need a Worker. Set Connection to "Direct" instead.
+
+## Pick a way to deploy
+
+| Method | Good for | How you update it later |
+| --- | --- | --- |
+| Playground | The fastest start, even without a GitHub account | Paste the new code in the Cloudflare dashboard |
+| Deploy to Cloudflare | You have a GitHub or GitLab account and want it in a repository | Edit the files in the repository, and it redeploys by itself |
+| Command line | You already have the Dubias code | Pull the new code and run the command again |
+
+The buttons for the first two are on the website. Expand "API configuration" and set Connection to "Own Worker", and "Deploy your own Worker" appears.
+
+### Playground
+
+Click "Open in the Playground" and the code loads by itself. Click Deploy, sign in to Cloudflare and follow the prompts. If no new tab opens, the browser blocked it. Allow pop-ups for this site and click again.
+
+### Deploy to Cloudflare
+
+Click "Deploy to Cloudflare". Cloudflare creates a repository in your GitHub or GitLab account and deploys from there.
+
+### Command line
+
+In the Dubias repository, run:
+
+```sh
+bun install
+bunx wrangler login
+bun run deploy:worker
+```
+
+## Enter the address and check it
+
+After the deployment you get an address such as `https://dubias-api-proxy.<your-subdomain>.workers.dev`. Enter it in "Worker URL" and click "Check proxy":
+
+| Message | What to do |
+| --- | --- |
+| The Worker is available. | You can start testing |
+| The address responded, but this page cannot read the response. | Add the address of the page you have open to [`ALLOWED_ORIGINS`](#allowed-origins) |
+| The address responded, but it is not a Dubias proxy. | The address is wrong, or it doesn't run `worker/main.js` |
+| The address cannot be reached. | Check for typos. Some networks block `workers.dev`, in which case attach your own domain to the Worker in the Cloudflare dashboard |
+
+The address is saved in this browser and applies to all your API profiles.
+
+## Which pages may use it [#allowed-origins]
+
+`ALLOWED_ORIGINS` decides which websites can call your Worker from their pages. By default it is only `https://lm.ikale.io`, so you don't have to change it to test on this site. If you deployed your own site, add its address, separated by a comma:
+
+```text
+https://lm.ikale.io,https://dubias.example.com
+```
+
+When you write it:
+
+- Include `https://`. A bare `dubias.example.com` is ignored.
+- A different port is a different site. For local work, write the full address, such as `http://localhost:5173`.
+- `https://*.example.com` doesn't work. List each subdomain.
+- `*` allows every website.
+
+Where to change it depends on how you deployed:
+
+| Method | Where to change it |
+| --- | --- |
+| Playground | Open the Worker in the Cloudflare dashboard and add `ALLOWED_ORIGINS` as a variable under Settings |
+| Deploy to Cloudflare | Edit `wrangler.json` in your copy of the repository and commit. It takes effect by itself |
+| Command line | Edit `worker/wrangler.json` and run `bun run deploy:worker` again |
+
+With the last two, don't change it in the dashboard. The next deployment replaces it with the value from the file.
+
+## Protect the address and the logs
+
+`ALLOWED_ORIGINS` stops other web pages but not scripts. Anyone who knows the Worker's address can relay requests with their own key and use up your request quota, though they can't get your key. So don't publish the address. If someone else is using it, delete the Worker and deploy it again under a different name.
+
+The Worker's code never stores or logs keys. With the last two methods, Cloudflare's logs are turned off. A Worker deployed from the Playground may have logs on by default. They hide the key in `Authorization` and leave out request bodies. If you don't want a record of requests at all, turn off Observability in the Worker's Settings.
+
+If you change `main.js` yourself, don't log request headers or bodies. They contain your key and any custom headers you entered.
+
+## When you're asked to update the Worker
+
+If the website says "This Worker does not support custom headers" or that the proxy cannot list models, you are running an old version. Copy the latest [`worker/main.js`](https://github.com/Ikaleio/dubias/blob/main/worker/main.js) over it. For the Playground, edit the code in the Cloudflare dashboard. For "Deploy to Cloudflare", replace `main.js` in your repository. For the command line, pull the new code and run `bun run deploy:worker` again.
+
+For the addresses and headers that the Worker accepts, see [Relay proxy rules](../reference/proxy-api/index.mdx).

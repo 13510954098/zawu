@@ -1,0 +1,119 @@
+---
+title: 参考数据
+description: SDK 第一次运行会下载什么、存在哪、怎么更新，以及在内网或离线机器上怎么用。
+---
+
+C# 用 `Detector.Load("../dubias/data")` 读取同一次构建的 `unified_bank.json` 和 `shared_detector.bin`。也可以按这个顺序把两个文件的流传给 `Detector.Load(bankStream, detectorStream)`，用完后自行关闭这两个流。更新数据后要重新加载。
+
+下文的下载和缓存设置适用于 TypeScript、Rust、Go 和 Python。第一次加载时，SDK会自动下载约 8 MB，解压后存成一个 13 MB 左右的缓存文件。之后每次启动直接读缓存，不等网络。
+
+能正常上网的机器什么都不用配。下面说的是下载慢、机器不能联网，或者想自己决定什么时候更新的情况。
+
+## 下载慢或连不上
+
+SDK 按顺序试两个地址，前一个失败才换下一个：
+
+1. `https://lm.ikale.io/data/`
+2. `https://cdn.jsdmirror.com/npm/lmfpd-data@latest/`，中国大陆的镜像
+
+如果你知道第一个地址连不上，直接指定镜像，省掉等它超时的时间：
+
+```ts tab="TypeScript"
+const detector = await loadDetector({ source: 'https://cdn.jsdmirror.com/npm/lmfpd-data@latest/' })
+```
+
+```rust tab="Rust"
+let detector = Detector::load(&LoadOptions {
+    sources: vec!["https://cdn.jsdmirror.com/npm/lmfpd-data@latest/".into()],
+    ..LoadOptions::default()
+})?;
+```
+
+```go tab="Go"
+detector, err := lmfpd.Load(ctx, lmfpd.LoadOptions{
+	Sources: []string{"https://cdn.jsdmirror.com/npm/lmfpd-data@latest/"},
+})
+```
+
+```python tab="Python"
+detector = lmfpd.load("https://cdn.jsdmirror.com/npm/lmfpd-data@latest/")
+```
+
+地址必须以 `/` 结尾。
+
+## 缓存在哪
+
+| 系统 | 默认位置 |
+| --- | --- |
+| Linux | `~/.cache/lmfpd/data.bin` |
+| macOS | `~/Library/Caches/lmfpd/data.bin` |
+| Windows | `%LOCALAPPDATA%\lmfpd\data.bin` |
+
+设了环境变量 `XDG_CACHE_HOME` 时，三个系统都改用 `$XDG_CACHE_HOME/lmfpd/data.bin`。四种语言共用这个文件，换语言不用重新下载。
+
+容器和云函数里，默认位置常常不可写，或者重启就清空，结果每次启动都重新下载一遍。这时把 `cache` 指到一个能保留的位置，例如挂载的磁盘。
+
+## 什么时候更新
+
+缓存超过 24 小时没检查过，下一次加载会先用旧数据返回，同时在后台下载新的，再下一次加载才用上。更新失败不报错，继续用旧数据。
+
+已经加载好的 `detector` 不会自己变。长期运行的服务隔一段时间重新加载一次，才能认出新加入的模型。
+
+想马上换成最新的数据，删掉 `data.bin` 再加载。想改检查的间隔，设 `ttl`：
+
+| 语言 | 单位 | 每次加载都检查 |
+| --- | --- | --- |
+| TypeScript、Rust、Python | 秒，默认 `86400` | `0` |
+| Go | `time.Duration`，`0` 表示默认的 24 小时 | 负数 |
+
+看到「Upgrade lmfpd」的报错，说明数据格式更新了，升级 SDK 就好。
+
+## 在不能联网的机器上用
+
+找一台能上网的机器，用上述四种 SDK 中的任意一种加载一次，再把生成的 `data.bin` 拷到离线机器的缓存位置。放在别的位置也行，用 `cache` 指过去：
+
+```ts tab="TypeScript"
+const detector = await loadDetector({ cache: '/opt/lmfpd/data.bin' })
+```
+
+```rust tab="Rust"
+let detector = Detector::load(&LoadOptions {
+    cache: "/opt/lmfpd/data.bin".into(),
+    ..LoadOptions::default()
+})?;
+```
+
+```go tab="Go"
+detector, err := lmfpd.Load(ctx, lmfpd.LoadOptions{Cache: "/opt/lmfpd/data.bin"})
+```
+
+```python tab="Python"
+detector = lmfpd.load(cache="/opt/lmfpd/data.bin")
+```
+
+如果你手头有仓库，或者用[命令行](../cli/sampling.mdx)建了自己的参考库，把 `source` 指向数据目录即可。目录里要有 `unified_bank.json` 和 `shared_detector.bin`，两个文件必须出自同一次构建，否则会报「The reference bank does not match its detector」。读目录时不用缓存，也不联网。
+
+## 放到内网镜像
+
+内网有很多台机器时，把 npm 包 `lmfpd-data` 解开，放到任意静态文件服务上：
+
+```sh
+npm pack lmfpd-data@latest
+tar -xzf lmfpd-data-*.tgz
+```
+
+得到的 `package/` 目录里有 `bundle.json` 和 `chunks/`，保持这个结构，再把 `source` 设成它的网址，例如 `https://mirror.example.com/lmfpd/`。以后更新时，先放 `chunks/` 里的新文件，再替换 `bundle.json`，中途来下载的机器就不会找不到文件。
+
+[自己部署的 Dubias 网站](../deployment/index.mdx)也带着这份数据，地址是网站的 `/data/`。
+
+## 走代理上网
+
+| 语言 | 读取的环境变量 |
+| --- | --- |
+| TypeScript（Bun） | `HTTP_PROXY`、`HTTPS_PROXY`、`NO_PROXY` |
+| TypeScript（Node） | 同上，还要设 `NODE_USE_ENV_PROXY=1`，需要 Node 22.21 以上 |
+| Go | `HTTP_PROXY`、`HTTPS_PROXY`、`NO_PROXY` |
+| Rust | `ALL_PROXY`、`HTTPS_PROXY`、`HTTP_PROXY`、`NO_PROXY`，不支持 SOCKS |
+| Python | `ALL_PROXY`、`HTTPS_PROXY`、`HTTP_PROXY`、`NO_PROXY`，支持 SOCKS |
+
+这些变量同时作用于下载数据和检测请求。待测接口在内网时，把它的域名加进 `NO_PROXY`。

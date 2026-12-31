@@ -1,0 +1,278 @@
+---
+title: Functions and fields
+description: Look up the SDK's function signatures, detection settings, progress callback, returned fields and errors.
+---
+
+Look up names and defaults here while you write code. If you are new to the SDK, start with [Detect from your own code](./index.mdx).
+
+## Functions
+
+```ts tab="TypeScript"
+export async function loadDetector(options: LoadOptions = {}): Promise<Detector>
+
+class Detector {
+  readonly builtAt: string
+  async detect(config: DetectConfig, { signal, onSample }: DetectOptions = {}): Promise<DetectResult>
+  analyze(outputs: Output[], options: { strict?: boolean } = {}): Analysis
+}
+
+export function generateChallenges(count = 3): Challenge[]
+export async function requestSample(config: DetectConfig, challenge: Challenge): Promise<Sample>
+export function buildRequest(config: DetectConfig, prompt: string):
+  { url: string; headers: Record<string, string>; body: Record<string, unknown> } | { error: string }
+export function parseNumbers(text: string): number[]
+```
+
+```rust tab="Rust"
+impl Detector {
+    pub fn load(options: &LoadOptions) -> Result<Self, Error>
+    pub fn built_at(&self) -> &str
+    pub fn detect(&self, config: &DetectConfig) -> Result<DetectResult, Error>
+    pub fn detect_with(
+        &self,
+        config: &DetectConfig,
+        mut on_sample: impl FnMut(usize, &Sample) + Send,
+    ) -> Result<DetectResult, Error>
+    pub fn analyze(&self, outputs: &[Output], strict: bool) -> Result<Analysis, Error>
+}
+
+impl DetectConfig {
+    pub fn new(base_url: impl Into<String>, api_key: impl Into<String>, model: impl Into<String>) -> Self
+}
+
+pub fn generate_challenges(count: usize) -> Result<Vec<Challenge>, Error>
+pub fn request_sample(config: &DetectConfig, challenge: &Challenge) -> Sample
+pub fn build_request(config: &DetectConfig, prompt: &str) -> Result<Request, Error>
+pub fn parse_numbers(text: &str) -> Vec<u32>
+```
+
+```go tab="Go"
+func Load(ctx context.Context, options LoadOptions) (*Detector, error)
+
+func (d *Detector) BuiltAt() string
+func (d *Detector) Detect(ctx context.Context, config DetectConfig, options ...DetectOption) (*DetectResult, error)
+func (d *Detector) Analyze(outputs []Output, strict bool) (*Analysis, error)
+func OnSample(fn func(index int, sample Sample)) DetectOption
+
+func GenerateChallenges(count int) ([]Challenge, error)
+func RequestSample(ctx context.Context, config DetectConfig, challenge Challenge) Sample
+func BuildRequest(config DetectConfig, prompt string) (*Request, error)
+func ParseNumbers(text string) []int
+```
+
+```python tab="Python"
+def load(source: str | Sequence[str] = DEFAULT_DATA_URLS, cache: str | os.PathLike[str] | None = None,
+         ttl: float = 86400.0) -> Detector
+
+class Detector:
+    @property
+    def built_at(self) -> str
+    def detect(self, base_url: str, api_key: str, model: str, *, api: str = "responses", effort: str = "",
+               service_tier: str = "default", stream: bool = True, strict: bool = False, count: int = 3,
+               parallel: int = 3, timeout: float = 120.0,
+               on_sample: Callable[[int, Sample], None] | None = None) -> DetectResult
+    def analyze(self, outputs: Sequence[Output], strict: bool = False) -> Analysis
+
+def generate_challenges(count: int = 3) -> list[Challenge]
+def request_sample(config: Mapping[str, Any], challenge: Challenge) -> Sample
+def build_request(config: Mapping[str, Any], prompt: str) -> dict[str, Any]
+def parse_numbers(text: str) -> list[int]
+```
+
+```csharp tab="C#"
+// Lmfpd.Detector
+static Detector Load(string directory)
+static Detector Load(Stream bank, Stream detector)
+string BuiltAt { get; }
+Task<DetectResult> DetectAsync(DetectConfig config, Action<int, Sample>? onSample = null,
+    HttpMessageHandler? handler = null, CancellationToken cancellationToken = default)
+Analysis Analyze(Output[] outputs, bool strict = false)
+
+static Challenge[] GenerateChallenges(int count = 3)
+static Challenge GenerateChallenge(int expectedCount)
+static Task<Sample> RequestSampleAsync(DetectConfig config, Challenge challenge,
+    HttpMessageHandler? handler = null, CancellationToken cancellationToken = default)
+static Request BuildRequest(DetectConfig config, string prompt)
+static int[] ParseNumbers(string text)
+```
+
+| TypeScript | What it does |
+| --- | --- |
+| `loadDetector` | Reads the reference data. See [Reference data](./data.mdx) for its options |
+| `detect` | Writes the prompts, calls the API and ranks the replies in one go |
+| `analyze` | Ranks one to three replies you already have, without any request |
+| `generateChallenges` | Writes one to three prompts, each asking for 292 to 332 numbers |
+| `requestSample` | Sends one prompt and returns the checked reply, without ranking it |
+| `buildRequest` | Returns the request that `detect` would send, without sending it |
+| `parseNumbers` | Extracts the integers from 1 to 355 from a text |
+| `builtAt` | When the reference data was built, which tells data versions apart |
+
+The functions do the same in the other languages. In Python, `request_sample` and `build_request` take a dictionary with the same keys as the parameters of `detect`.
+
+The headers that `buildRequest` returns contain your key, so don't log the whole object.
+
+In C#, `System.Text.Json` omits `ApiKey` when writing a `DetectConfig`. Supply the key again when loading a saved configuration.
+
+## Detection settings [#detect-config]
+
+TypeScript writes `baseUrl`, Rust and Python write `base_url`, Go writes `BaseURL` and C# uses `BaseUrl` in `new DetectConfig(baseUrl, apiKey, model)`. The table uses the TypeScript names and notes where Go differs.
+
+| Setting | Default | Notes |
+| --- | --- | --- |
+| `baseUrl` | Required | The API address, either up to `/v1` or the complete endpoint |
+| `apiKey` | Required | The key for the API |
+| `model` | Required | The model name to request, as the API documents it |
+| `api` | `responses` | `responses`, `chat_completions`, `messages` or `gemini` |
+| `effort` | Empty | Reasoning effort. Nothing is sent when it is empty |
+| `serviceTier` | `default` | `flex`, `default`, `fast` or `ultrafast`. `default` sends no field |
+| `stream` | `true` | Whether to stream. In Go, set `NoStream: true` to turn it off |
+| `count` | `3` | Number of prompts, 1 to 3. Below 3 there is no confidence |
+| `parallel` | `3` | Number of requests at the same time, 1 to 3 |
+| `strict` | `false` | Requires three valid replies and keeps extra numbers. `count` must be 3 |
+| `timeout` | `120` seconds | Wait for the first byte, or for the whole reply without streaming. `0` means no limit |
+
+A few settings are easy to get wrong:
+
+- If the address is only a domain, the SDK adds `/v1`, or `/v1beta` for Gemini. If it already has a path, the SDK appends to that path, so `https://api.example.com/openai` requests `/openai/responses` without a `/v1`.
+- `effort` goes to the API as you write it, so use a value the API supports. For `messages`, `none` turns thinking off. For `gemini`, use `minimal`, `low`, `medium`, `high`, `xhigh`, `none`, or an integer thinking budget.
+- `messages` requests always carry `max_tokens: 8192`, and thinking counts toward it. If the effort is too high, the model may run out of room and the reply fails.
+- For `messages`, `serviceTier` is sent as the `speed` field. For `gemini`, `fast` becomes the official `priority`, and `ultrafast` is not supported.
+- `Timeout` in Go is a `time.Duration`. `0` means the default of 120 seconds, and a negative value means no limit.
+
+Requests don't follow redirects. If the API has moved to another domain, enter the new address.
+
+For APIs on `opencode.ai`, use TypeScript or C#. Both send the required session header. If you supply your own C# HTTP handler, disable redirects.
+
+## Show progress [#progress]
+
+Pass a callback and it runs every time a sample changes. The first argument is the index of the prompt, starting at 0:
+
+```ts tab="TypeScript"
+const result = await detector.detect(config, {
+  onSample: (index, sample) => console.log(index + 1, sample.state, `${sample.count}/${sample.expected_count}`),
+})
+```
+
+```rust tab="Rust"
+let result = detector.detect_with(&config, |index, sample| {
+    println!("{} {:?} {}/{}", index + 1, sample.state, sample.count, sample.expected_count);
+})?;
+```
+
+```go tab="Go"
+result, err := detector.Detect(ctx, config, lmfpd.OnSample(func(index int, sample lmfpd.Sample) {
+	fmt.Printf("%d %s %d/%d\n", index+1, sample.State, sample.Count, sample.ExpectedCount)
+}))
+```
+
+```python tab="Python"
+def show(index, sample):
+    print(index + 1, sample["state"], f'{sample["count"]}/{sample["expected_count"]}')
+
+result = detector.detect(base_url, api_key, model, on_sample=show)
+```
+
+```csharp tab="C#"
+var result = await detector.DetectAsync(config, (index, sample) =>
+    Console.WriteLine($"{index + 1} {sample.State} {sample.Count}/{sample.ExpectedCount}"));
+```
+
+Each sample starts as `queued`, becomes `waiting` when the request goes out and `streaming` when the first byte arrives, and ends as `complete`, `truncated`, `failed` or `cancelled`. Without streaming there is no `streaming` state. The same state can repeat many times, because every new piece of text triggers a call.
+
+Two calls never run at the same time. In Rust, Go, Python and C# a slow callback slows down sampling, so do heavy work elsewhere.
+
+If the callback fails, TypeScript raises an uncaught exception and detection continues. Python’s `detect` propagates the exception. In C#, `DetectAsync` cancels outstanding requests in the round and rethrows the original exception. In Rust, the panic comes out of `detect_with`. In Go, the panic ends the program.
+
+## Returned fields
+
+These are the field names in TypeScript, Rust and Python. Go and C# use names like `ResponseModel`. Go serializes them as shown. In C#, set `JsonSerializerOptions.PropertyNamingPolicy` to `JsonNamingPolicy.SnakeCaseLower` for the same keys.
+
+### Result of `detect`
+
+| Field | Content |
+| --- | --- |
+| `challenges` | The prompts of this round, each with `id`, `expected_count` and `prompt` |
+| `samples` | The reply to each prompt, in the same order as `challenges` |
+| `analysis` | The ranking result. Empty when no reply was valid or the round was cancelled |
+| `error` | Why there is no ranking. Empty when there is one |
+
+### Sample
+
+| Field | Content |
+| --- | --- |
+| `state` | `complete` means the reply finished. `truncated` means it reached the requested count and the rest was not read, which is just as valid |
+| `text` | The text used for ranking, without extra numbers |
+| `raw_text` | The text as received |
+| `count` | How many numbers were found |
+| `expected_count` | How many numbers the prompt asked for |
+| `first_byte_ms` | Milliseconds from the request to the first byte, or to the whole reply without streaming |
+| `response_model` | The model name in the API's response |
+| `response_id` | The request ID from the API, useful when you contact the provider |
+| `error` | Why this sample failed |
+
+### Ranking result
+
+| Field | Content |
+| --- | --- |
+| `decision` | `scored`, `partial`, `not_model` or `unscorable`. See [Read the result](./index.mdx#results) |
+| `prediction`, `prediction_name` | The top model: its identifier and its display name |
+| `family_prediction`, `family_prediction_name` | The family of the top model |
+| `results` | All candidates, most similar first. An empty list when there is no ranking |
+| `ranking_score` | The score of the top model. Compare it only within the same result |
+| `probability` | Confidence in the top model, 0 to 1. Empty for exact replay or fewer than three valid replies |
+| `replay` | Reference matches and repeated sample pairs, or `null` if none |
+| `probability_status` | `reference_calibrated` when there is a confidence, `unavailable` when there is none |
+| `probability_scope` | `reference-closed-set` when there is a confidence: it is shared out among the models in the reference library |
+| `calibration` | ID and parameters of the confidence calibration, for recording versions |
+| `used_outputs` | How many valid replies were used |
+| `diagnostics` | For each reply: numbers found, minimum needed, whether it was used, and how many numbers were out of range |
+| `sequence` | The values behind the check that a model wrote the numbers. See [How the ranking works](../principles/ranking.mdx#sequence-check). In C#, `SmallStepShare` is null when there are no adjacent numbers to compare |
+| `method` | Name of the ranking method |
+| `model_version` | SHA-256 of the detector, for recording versions |
+| `evidence` | A sentence in English that explains the `decision` |
+
+In `replay.references`, each `sample` has at most one closest match with its `model`, `reply_length`, `reference_length` and `edits`. Each entry in `replay.pairs` lists samples `a` and `b`, the shorter `length` and `edits`. Sample numbers start at 1 and keep their original positions even if another reply was rejected. Any zero-edit match clears all candidate probabilities and `calibration` for the round. Positive edit counts only trigger a [warning](../results.mdx#replay).
+
+Each entry of `results` has `model`, `display_name`, `family`, `family_name`, `score` and `probability`.
+
+Use `decision` to tell whether you have a result. `evidence.insufficient` is `true` in every case, so don't test it.
+
+## Errors
+
+| Function | When it fails |
+| --- | --- |
+| `loadDetector` | The data can't be downloaded or read, or the SDK is too old for it |
+| `detect` | Invalid settings. Failed requests are reported in the sample’s `error`. For callback exceptions, see [Show progress](#progress) |
+| `analyze` | There are not one to three replies, or `expected_count` is not a positive integer |
+| `generateChallenges` | `count` is not between 1 and 3 |
+| `requestSample` | TypeScript and Python fail on invalid settings. Rust, Go and C# put them in the `error` of the sample |
+| `buildRequest` | Invalid settings. TypeScript doesn't throw and returns `{ error }` |
+
+TypeScript throws `Error`, Python raises `LmfpdError`, and Rust and Go return an error value. C# throws `ArgumentException` for invalid arguments.
+
+In a sample's `error`, your key is replaced with `[REDACTED]` and the text is cut at 500 characters. "Too few valid numbers" means the reply didn't contain enough numbers, usually because the model refused or wrote only a short piece.
+
+## Cancel and time out
+
+In TypeScript and C#, if the signal or token is already cancelled when you start a round, the SDK returns empty `challenges` and `samples` arrays and skips the progress callback.
+
+TypeScript, Go and C# can cancel a round. `error` then says that the round was not scored. Requests already sent may still be billed:
+
+```ts tab="TypeScript"
+const result = await detector.detect(config, { signal: AbortSignal.timeout(300_000) })
+```
+
+```go tab="Go"
+ctx, cancel := context.WithTimeout(context.Background(), 5*time.Minute)
+defer cancel()
+result, err := detector.Detect(ctx, config)
+```
+
+```csharp tab="C#"
+using var deadline = new CancellationTokenSource(TimeSpan.FromMinutes(5));
+var result = await detector.DetectAsync(config, cancellationToken: deadline.Token);
+```
+
+Rust and Python can't cancel, and the call blocks the current thread. In an async program, run it on a separate thread, for example with `asyncio.to_thread` or `tokio::task::spawn_blocking`.
+
+`timeout` only covers the wait for the first byte. Once a streamed reply has started there is no time limit, and a stalled server keeps the call waiting. In TypeScript, Go and C#, add an overall limit as shown above. In Rust and Python, run the call in a child process if you need a hard limit.

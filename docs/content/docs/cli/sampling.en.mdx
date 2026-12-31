@@ -1,0 +1,229 @@
+---
+title: Build your own reference bank
+description: Collect samples of a model the official bank does not have, add them, retrain, and test with your own bank.
+---
+
+If the model you want to recognize is not in the [library](https://lm.ikale.io/#/library), you can add it to a local reference bank yourself. You need an API whose origin you are sure of, such as the official one or a server you run. Collecting samples takes 36 requests.
+
+Samples you collect this way stay local. The official bank does not accept them. To get a model added there, see [Contribute samples](./attested-sampling.mdx).
+
+## Prepare a bank
+
+A test compares many models, so start from the official data rather than an empty directory. The npm package does not include the original samples, so take them from the repository:
+
+```sh
+git clone --depth 1 https://github.com/Ikaleio/dubias
+mkdir -p ~/my-bank
+cp dubias/data/unified_reference.jsonl dubias/data/unified_bank.json dubias/data/shared_detector.bin ~/my-bank/
+```
+
+Everything below changes only `~/my-bank`. There is no command to undo an enrollment, so make a copy of the directory before each one.
+
+## Collect samples
+
+This command collects a batch and saves it in `./my-model-batch`:
+
+```sh
+export API_KEY="your key"
+npx lmfpd@latest sample \
+  -b https://api.example.com/v1 -a cc -m my-model-v2 -e low \
+  --label my-model-2 --family my-model --family-name "My Model" \
+  --channel example/direct --response-model my-model-v2 \
+  --output-dir ./my-model-batch
+```
+
+The first four options are the same as in a test. The others decide how the model appears in the bank:
+
+| Option | What to enter |
+| --- | --- |
+| `--label` | The name shown in results. To add samples to a model that is already in the bank, use exactly the same name. |
+| `--family`, `--family-name` | ID and display name of the model family, such as `gpt` and `GPT`. For an existing family, use the values from the bank. |
+| `--channel` | Where the samples come from, in lowercase letters, digits, `.`, `_`, `-`, and `/`. For example `openai/direct`. |
+| `--response-model` | The model name the API reports in its answers. Repeat the option if there is more than one spelling. |
+
+You do not have to remember these. Run `npx lmfpd@latest sample` in a terminal and it asks for each value, then shows all settings for you to confirm before it starts.
+
+`--response-model` is the easiest one to get wrong. If the API reports a name that is not on your list, collection stops at once, and because the settings of a batch cannot be changed, you have to start a new one. If you are not sure, spend one request to see the name first:
+
+```sh
+npx lmfpd@latest -b https://api.example.com/v1 -a cc -m my-model-v2 --count 1 -r 0 --json \
+  | jq -r '.rounds[0].samples[0].responseModel'
+```
+
+For reasoning effort, use the lowest thinking level the API supports, because it costs the least. The 36 answers together take about 25,000 to 42,000 input tokens. Output depends on how much the model thinks: in the official bank, `gpt-6.3-astra` at `low` used 29,000 tokens and `deepseek-v4.1-flash` at its default used 188,000. Failed attempts come on top of that.
+
+### Models on OpenRouter
+
+Write `--channel` as `openrouter/PROVIDER`, for example `openrouter/anthropic`. Requests then go only to that provider and never fall back to another. The base URL must be `https://openrouter.ai/api/v1`.
+
+### Subscription accounts
+
+To use the Codex login on your computer, set `--channel codex-subscription` and leave out the base URL, protocol, and key. Channel names of other subscriptions must also end in `-subscription`, for example `kimi-code-subscription`.
+
+## Continue after an interruption [#resume]
+
+You can stop at any time with `q` or Ctrl+C, and a lost connection or a shutdown does not lose the answers you already have. To continue, name the directory:
+
+```sh
+npx lmfpd@latest sample --resume ./my-model-batch --max-attempts 6
+```
+
+`--max-attempts` is the total number of tries per question, including earlier failures. The default is 3, so a question that has failed three times is asked again only if you raise this number.
+
+After HTTP 400, 401, 402, 403, or 404 the whole batch stops right away so that it does not waste your money. Fix the key or add credit, then continue with the same command.
+
+## When a question keeps failing [#stubborn]
+
+First see which questions failed and why:
+
+```sh
+jq -r 'select(.status=="failed") | [.challenge_id, .attempt, .parsed_count, .error] | @tsv' \
+  my-model-batch/attempts.jsonl
+```
+
+There are three ways to deal with it, shown here for `query-06`. Each one needs a `--note` with the reason, which is saved with the sample. You cannot change the prompt or effort of a question that already has an accepted answer.
+
+### Rephrase the question
+
+Extract the original, edit it, and save it to a file. Do not change how many numbers it asks for:
+
+```sh
+jq -r '.tasks[] | select(.id=="query-06") | .prompt' my-model-batch/manifest.json > prompt.txt
+npx lmfpd@latest sample --resume ./my-model-batch --max-attempts 6 \
+  --challenge query-06 --prompt-file prompt.txt --note "Refused three times; reworded the instructions"
+```
+
+### Change the reasoning effort
+
+Use this when the model thinks for too long and never finishes. It affects only this question:
+
+```sh
+npx lmfpd@latest sample --resume ./my-model-batch --max-attempts 6 \
+  --challenge query-06 --effort minimal --note "Hit the output limit three times at low"
+```
+
+### Accept an unfinished answer
+
+If it contains enough numbers, you can use it as it is without a new request. The number after the colon is the attempt. `--take 200` keeps only the first 200 numbers, and without it the whole answer is used:
+
+```sh
+npx lmfpd@latest sample --resume ./my-model-batch \
+  --adopt query-06:2 --take 200 --note "Connection dropped; kept the first 200"
+```
+
+You need at least 80 numbers and at least 55% of what the question asked for.
+
+## What is in the batch directory [#batch-format]
+
+| File | Content |
+| --- | --- |
+| `manifest.json` | The settings and the 36 questions. Do not edit it, or the batch can no longer be resumed or enrolled. |
+| `attempts/` | Every attempt at every question, including failures. |
+| `selections/` | Answers you accepted with `--adopt`. |
+| `trace/` | The original text of each request and answer. Enrollment checks the samples against it, so do not delete it. |
+| `attempts.jsonl` | All attempts in one file, one per line, for easy searching. |
+| `result.json` | The 36 selected answers. |
+| `enrollment.json` | Appears after enrollment and records which samples were added. |
+
+Your key is not in the directory, but the base URL and the full answers are. Take a look before you send it to anyone.
+
+## Add the batch to the bank [#enroll]
+
+All 36 questions need an answer first. Check the batch with `--dry-run`, which changes nothing:
+
+```sh
+npx lmfpd@latest enroll ./my-model-batch --data-dir ~/my-bank --dry-run
+```
+
+When you see `36 new · 0 duplicates skipped`, run it again without `--dry-run` to write the samples:
+
+```sh
+npx lmfpd@latest enroll ./my-model-batch --data-dir ~/my-bank
+```
+
+Always include `--data-dir`. Without it, a command run inside the Dubias repository targets the repository's own `data/`.
+
+You cannot test with the bank yet. It would report `The reference bank does not match its detector.` until you retrain.
+
+## Retrain [#retrain]
+
+```sh
+npx lmfpd@latest retrain --data-dir ~/my-bank
+```
+
+Retraining uses only your CPU and calls no API. Lines such as `FOLD … (12/78)` show the progress, and the new file is written only after all 78 are done. They run one at a time by default. To go faster, set the environment variable `FPD_RETRAIN_WORKERS`, for example to `4` for four at a time. The maximum is 12.
+
+If it fails, the old `shared_detector.bin` stays as it was:
+
+| Message | What to do |
+| --- | --- |
+| `Missing reference challenge: …` | This model does not have all 36 questions, most likely because the batch used a smaller `--count`. Restore your copy and collect a complete batch. |
+| `Ranking needs at least two distinct models.` | The bank holds only one model. Start from the official data. |
+| `Nested calibration rejected the detector; …` | The new samples make the ranking unreliable. Restore your copy and check that the API and label of the batch are right. |
+
+## Test with your bank
+
+```sh
+npx lmfpd@latest -b https://api.example.com/v1 -a cc -m my-model-v2 \
+  --bank ~/my-bank/unified_bank.json
+```
+
+Test the same API once. The top model should be the `my-model-2` you just added. To add more models, repeat from the collection step.
+
+## All options [#options]
+
+### `fpd sample`
+
+| Option | Default | What it does |
+| --- | --- | --- |
+| `-m`, `--model` | `MODEL` environment variable | Model to request. |
+| `-b`, `--baseurl` | `BASE_URL` environment variable | API address. |
+| `-k`, `--apikey` | `API_KEY` environment variable | API key. It is not saved in the batch, so provide it again when you resume. |
+| `-a`, `--api` | `responses` | Protocol, written as in a test. |
+| `-e`, `--effort` | `REASONING_EFFORT` environment variable, otherwise `default` | Reasoning effort. `default` sends nothing. When resuming, it only works with `--challenge` and `--note`. |
+| `--label` | required | Name of the model in the bank. |
+| `--family` | required | ID of the model family. |
+| `--family-name` | required | Display name of the model family. |
+| `--channel` | required | Where the samples come from. |
+| `--subscription` | off | Require a channel name ending in `-subscription`, as a check against typos. |
+| `--response-model` | required | Model name the API may report. Can be repeated. |
+| `--count` | `36` | Number of questions, 1 to 36. A batch with fewer than 36 cannot be used for retraining. |
+| `-p`, `--parallel` | `3` | Requests sent at the same time, 1 to 36. |
+| `--max-attempts` | `3` | Total tries per question, 1 to 20. |
+| `--no-stream` | off | Do not stream the answers. `-ns` also works. |
+| `--output-dir` | a time-stamped name under `fpd-runs/` in the current directory | Where to put the new batch. The directory must not exist yet. |
+| `--resume` | | Continue the batch in this directory. |
+| `--challenge` | | Work on this question only. Use it with `--prompt-file` or `--effort`. |
+| `--prompt-file` | | The reworded question. |
+| `--system-file` | | A reworded system prompt. Needs `--prompt-file`. |
+| `--adopt` | | Accept a saved answer, written as `QUESTION:ATTEMPT`. |
+| `--take` | whole answer | With `--adopt`, keep only this many numbers. |
+| `--note` | | Reason for changing a question or accepting an answer. Required for both. |
+| `--enroll` | off | Add the batch to a bank as soon as it is complete. |
+| `--data-dir` | | With `--enroll`, the bank directory to write to. |
+| `-y`, `--yes` | off | Do not ask before writing to the bank. Needs `--data-dir`. |
+| `--json` | off | Ask nothing and write the final report to standard output as JSON. All required values must be given. |
+
+### `fpd enroll`
+
+| Option | What it does |
+| --- | --- |
+| batch directory | Goes right after `enroll`. `--resume` also works. |
+| `--data-dir` | Bank directory to write to. It must exist. Required in scripts. |
+| `--dry-run` | Check only, write nothing. |
+| `-y`, `--yes` | Do not ask for confirmation. Needs `--data-dir`. |
+| `--json` | Ask nothing and write the report to standard output as JSON. |
+
+### `fpd retrain`
+
+`--data-dir` is the only option, and it is required.
+
+### Exit codes
+
+| Code | `sample` and `enroll` |
+| --- | --- |
+| `0` | Finished normally. |
+| `1` | An option, a file, or a check failed. |
+| `2` | Cancelled, or some questions still have no answer. You can resume. |
+
+`retrain` returns 0 on success and 1 on failure or interruption.

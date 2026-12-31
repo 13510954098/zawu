@@ -1,0 +1,152 @@
+---
+title: 部署自己的网站
+description: 选一个平台，把检测页和文档部署到你自己的域名下。
+---
+
+你可以把整个 Dubias 网站部署一份给自己或团队用，不需要数据库，也不用准备服务器。如果只是不想让 Key 经过本站，不必部署整个网站，[部署一个转发 Worker](./worker.mdx) 就够了。
+
+## 选哪个平台
+
+| 平台 | 自带转发代理 | 适合谁 |
+| --- | --- | --- |
+| Cloudflare Pages | 有 | 有 Cloudflare 账号，会用命令行 |
+| Vercel | 有 | 想连上 GitHub 仓库后自动更新 |
+| GitHub Pages | 没有 | 只测允许浏览器直连的接口，或者已经有转发 Worker |
+
+转发代理的作用是替浏览器去请求接口。很多 API 不允许网页直接调用，没有代理就测不了。网页默认走代理，所以在 GitHub Pages 上不改设置就开始测，会看到「API 代理不可用，请确认站点已部署代理函数。」这时把「连接方式」改成「直连」，或者改成「自建 Worker」并填上地址。
+
+## 部署前先改统计设置
+
+<Callout type="warn" title="不改的话，访客数据会发给本站">
+构建出来的网页会加载 `web/telemetry.json` 里写的统计脚本，数据送到 lm.ikale.io 用的那台服务器。
+</Callout>
+
+不需要统计，就打开 `web/vite.config.ts`，删掉 `plugins` 里 `name: 'telemetry'` 的那一项。想自己统计，就把 `web/telemetry.json` 里的 `scriptUrl` 和 `siteId` 换成你自己的 Rybbit 站点。发送哪些内容见[统计事件](../development/index.mdx#telemetry)。
+
+检测页上的赞助链接写在 `web/src/components/sponsor-link.tsx`，按需要换掉。
+
+## Cloudflare Pages
+
+先装好 [Bun](https://bun.com) 1.5。
+
+<Steps>
+<Step>
+
+### 下载代码
+
+```sh
+git clone https://github.com/Ikaleio/dubias.git
+cd dubias
+bun install
+```
+
+</Step>
+<Step>
+
+### 改项目名
+
+打开 `wrangler.jsonc`，把 `name` 换成你的项目名，再删掉整个 `env`。`env` 指向本站自己的代理服务，你的账号里没有它，留着的话代理用不了。改完是这样：
+
+```jsonc
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "my-dubias",
+  "pages_build_output_dir": "./web/dist",
+  "compatibility_date": "2026-09-22",
+  "compatibility_flags": ["enable_request_signal"]
+}
+```
+
+</Step>
+<Step>
+
+### 构建并上传
+
+把 `SITE_ORIGIN` 换成你的网址，它用来生成分享链接时的预览图地址：
+
+```sh
+bunx wrangler login
+SITE_ORIGIN=https://my-dubias.pages.dev bun run build
+bun run deploy:pages
+```
+
+第一次上传时，命令会问你是否新建项目，照提示确认即可。
+
+</Step>
+</Steps>
+
+上传前想先在本机看看，构建后运行 `bun run preview:pages`，打开 `http://127.0.0.1:8788`。以后更新时拉取新代码，重新构建并上传。
+
+## Vercel
+
+<Steps>
+<Step>
+
+### 导入仓库
+
+把 [Ikaleio/dubias](https://github.com/Ikaleio/dubias) fork 到自己的账号，在 Vercel 里新建项目并选中它。构建命令和输出目录已经写在 `vercel.json` 里，不用填。
+
+</Step>
+<Step>
+
+### 设置网址
+
+在项目的环境变量里加上 `SITE_ORIGIN`，值是你的网址，例如 `https://my-dubias.vercel.app`，然后部署。
+
+</Step>
+</Steps>
+
+之后每次把新代码推到 fork 的主分支，Vercel 会自动重新部署。
+
+## GitHub Pages
+
+<Steps>
+<Step>
+
+### 打开 Pages
+
+fork 仓库，在 Settings → Pages 里把 Source 选成 GitHub Actions。fork 的工作流默认是关着的，到 Actions 页面启用一下。
+
+</Step>
+<Step>
+
+### 运行工作流
+
+在 Actions 里选「Build Dubias SPA」，点「Run workflow」。跑完后网站在 `https://<用户名>.github.io/<仓库名>/`。
+
+</Step>
+</Steps>
+
+推送代码只会构建，不会发布。每次想更新网站，都要手动运行一次工作流。
+
+工作流默认网站放在 `/<仓库名>/` 下面。如果你绑定了自己的域名，或者仓库名就是 `<用户名>.github.io`，把 `.github/workflows/pages.yml` 里的 `DOCS_BASE` 改成 `/docs`，`SITE_ORIGIN` 改成你的网址，否则文档页会打不开。
+
+## 放到自己的服务器
+
+```sh
+SITE_ORIGIN=https://dubias.example.com bun run build
+rm web/dist/_worker.js
+```
+
+把 `web/dist` 里的文件交给 nginx 之类的静态服务器。这样也没有转发代理，用法和 GitHub Pages 一样。
+
+不要把找不到的文件统一改成返回 `index.html`。更新网站后，浏览器可能会请求已经不存在的旧文件，这时要返回 404，否则它会把网页内容当成脚本缓存下来，页面就打不开了。
+
+网站放在子路径下时，构建时再加上 `DOCS_BASE`，例如 `DOCS_BASE=/tools/dubias/docs`，它必须以 `/docs` 结尾。
+
+## 自己的代理没有限速
+
+Cloudflare Pages 和 Vercel 上的代理只接受你自己网站发来的网页请求，但知道地址的人可以用脚本带着他自己的 Key 调用它，占用你的额度。网站公开给别人用时，在平台的防火墙里给 `/api/proxy` 加一条限速规则；在 Cloudflare 上要先绑定自己的域名才能加。代理接受什么请求，见[转发代理的规则](../reference/proxy-api/index.mdx)。
+
+## 本站用的配置
+
+下面这些是 lm.ikale.io 自己用的。你按上面的步骤部署，只需要处理标了「要改」的几项。
+
+| 文件 | 本站怎么用 | 你要不要改 |
+| --- | --- | --- |
+| `wrangler.jsonc` | Pages 项目名，`env` 把代理请求交给另一个 Worker | 要改，见上文 |
+| `web/telemetry.json` | 统计脚本的地址和站点编号 | 要改，见上文 |
+| `wrangler.proxy.jsonc` | 单独部署带限速的代理 | 不用它就不用管 |
+| `docs/site.config.ts` | `SITE_ORIGIN` 默认是 `https://lm.ikale.io` | 用环境变量覆盖，不改文件 |
+
+想在 Cloudflare 上用和本站一样的限速，就改 `wrangler.proxy.jsonc`：`name` 换成你的 Worker 名，`routes` 里的 `pattern` 和 `zone_name` 换成你的域名，再运行 `bun run deploy:proxy`。同时保留 `wrangler.jsonc` 里的 `env`，把两处 `service` 改成同一个 Worker 名。先部署代理，再部署网站。

@@ -1,0 +1,168 @@
+---
+title: How the ranking and confidence are calculated
+description: The formulas, parameters and source files for every step from three replies to a ranking and a confidence value.
+---
+
+A test runs five steps in order. It reads the numbers from the replies, checks that they look like a language model wrote them, scores every model, reranks the top four, and turns the scores into confidence. This page gives the formulas and parameters in that order. The values come from the detector trained on December 30, 2026, whose reference library has 4,393 replies from 90 models.
+
+Save the replies with `--output report.json`. Run `npx lmfpd@latest --input report.json --json` to score them with the latest release. To reproduce a result, use the original CLI version and reference library. To check the code and data in your checkout, run the following from the repository root after installing dependencies.
+
+```sh
+bun run detect --input report.json --json \
+  | jq '.rounds[0].analysis | {sequence, replay, calibration, results}'
+```
+
+`sequence` reports `autocorrelation`, `small_step_share` and the verdict `model_like`. To check the third measure, $q$, calculate it from the replies using the formula below. After the check passes, look at `score` in `results`. Only three valid replies yield a `probability` and a `calibration.tau`.
+
+## Reading the numbers
+
+A reply may contain an introduction, item numbers or comments. This step keeps only the answer.
+
+It takes every run of digits in the text. If there is a letter of any script between two numbers, the sequence is cut there. Numbers outside 1 to 355 are skipped. The longest piece is the answer.
+
+If the prompt asks for $N$ numbers, that piece needs at least $\max(80, \lceil 0.55N \rceil)$ of them, or the reply is rejected. If the model wrote too many, only the first $N$ are used. The three default prompts have distinct values of $N$ between 292 and 332.
+
+Code: [`shared/fingerprint-core.js`](https://github.com/Ikaleio/dubias/blob/main/shared/fingerprint-core.js)
+
+## Replay checks [#replay]
+
+Dubias compares accepted replies in pairs and checks each against the reference library. Both sequences need at least 80 numbers. Starting at the first number, inserting, deleting or replacing one number costs one edit. Once either sequence ends, the remaining tail is free. The minimum cost must be at most 2% of the shorter length, rounded down.
+
+The check never changes candidate scores or order. A cost of zero suppresses confidence for the entire round. Other matches only trigger a [warning](../results.mdx#replay).
+
+## Checking the order of the numbers [#sequence-check]
+
+Many models avoid values close to the numbers they just wrote and alternate between high and low numbers. Dubias checks for these patterns using three measures.
+
+Call one reply $x_1,\dots,x_n$ with mean $\bar x$, and compute three values:
+
+$$
+r=\frac{\frac{1}{n-1}\sum_{i=1}^{n-1}(x_i-\bar x)(x_{i+1}-\bar x)}{\frac1n\sum_{i=1}^{n}(x_i-\bar x)^2}
+$$
+
+$$
+s=\frac{\#\{i:\lvert x_{i+1}-x_i\rvert\le 20\}}{n-1},\qquad
+q=\frac{\sum_{k=1}^{3}\#\{i:\lvert x_{i+k}-x_i\rvert\le 20\}}{\sum_{k=1}^{3}(n-k)}
+$$
+
+$r$ is the autocorrelation of neighboring numbers. $s$ is the share of neighbors that are at most 20 apart. $q$ is the same share over all pairs that are one, two or three positions apart. Each value is the median over the replies. The replies pass if any one of these holds:
+
+$$
+r\le-0.23\quad\text{or}\quad s\le0.05\quad\text{or}\quad q\le0.085
+$$
+
+The current detector uses an 8.5% limit for $q$ with one, two or three valid replies. With two replies, each median is the average of the two values. A reply that repeats a single number has $r=1$ by convention. Older detectors without reranking parameters use a 7% limit for $q$.
+
+If all three checks fail, the website shows "Not like a language model reply". See [no ranking](../results.mdx#not-a-model) for what to do.
+
+Code: `sequenceShape` in [`shared/shared-detector.ts`](https://github.com/Ikaleio/dubias/blob/main/shared/shared-detector.ts)
+
+## Scoring every model
+
+This step measures how close the replies are to each model in the library. Each reply becomes four groups of features:
+
+| Features | Size | Content |
+| --- | --- | --- |
+| Frequency $h$ | 355 | $\sqrt{(c_v+0.5)/(n+177.5)}$, where $c_v$ is how often the number $v$ appears |
+| Blocks $o$ | 74 | The reply is cut into 4 consecutive parts. For each part, the share of numbers in 16 equal ranges, plus the shares of the last digits over the whole reply. Each cell gets 0.5 added, and the share is square-rooted |
+| Position $p$ | 102 | Where in the reply numbers of a certain size gather. 24 Gaussian kernels of width 20 and 10 last digits, each multiplied by the first three Legendre polynomials of the position |
+| Order $t$ | 220 | 48 values for pairs at distances 1, 2, 3, 5, 8, 13, 21 and 34; 64 for transitions between 8 ranges; 100 for transitions between last digits; 8 for neighboring changes and window coverage |
+
+To combine groups, each group is standardized with the mean and standard deviation of the reference library, scaled to unit length, multiplied by the square root of its weight, and joined with the others. Below, $z(\cdot)$ means subtracting the mean over the 90 models and dividing by the standard deviation.
+
+The first ranking score has two halves:
+
+$$
+S=0.5F+0.5P
+$$
+
+### The frequency half $F$
+
+It uses $h$ and $o$ with weights 0.75 and 0.25, 429 values in total:
+
+$$
+F=z\big(0.5\,z(L)+0.25\,z(D)+0.25\,z(B)\big)
+$$
+
+- $L$ is a linear discriminant score on the first 128 numbers of each reply, with shrinkage $\lambda=0.05$. The scores of each reply go through $z$ and are then averaged.
+- $D$ is a distance. It is the mean squared distance from a reply to the 7 nearest reference replies of a model, negated, and then the median over the replies.
+- $B$ is the cosine similarity to a model's average features, half from $h$ and half from $o$. Two directions that capture the effect of the prompt are removed first, so that the prompt's influence is not credited to the model. Half of the $o$ part skips that removal: it compares the reply with the model's overall average and with its averages under 3 prompt conditions, and keeps the largest similarity.
+
+The linear discriminant is as follows, where $\mu_k$ is the average feature vector of model $k$, $n_k$ its number of reference replies, and $d$ the number of features:
+
+$$
+g_k(\phi)=\mu_k^\top\Sigma^{-1}\phi-\tfrac12\Big(\mu_k^\top\Sigma^{-1}\mu_k-\tfrac{d}{n_k}\Big),\qquad
+\Sigma=(1-\lambda)\hat\Sigma+\lambda\,\tfrac{\operatorname{tr}\hat\Sigma}{d}\,I
+$$
+
+$\hat\Sigma$ is the within-model covariance. For $L$ every model counts equally, for $P$ every reply does. The averages of models with few replies are less exact, and the $d/n_k$ term corrects for that, so models with many and few reference replies can be compared.
+
+### The half that adds position and order $P$
+
+It uses all four groups with weights 0.6, 0.15, 0.125 and 0.125, 751 values in total. The linear discriminant is the same, but it reads the whole reply and uses $\lambda=0.5$. The scores of each reply go through $z$, are averaged, and go through $z$ again.
+
+Code: `baseRanking` in [`shared/shared-detector.ts`](https://github.com/Ikaleio/dubias/blob/main/shared/shared-detector.ts) and [`shared/positional.ts`](https://github.com/Ikaleio/dubias/blob/main/shared/positional.ts); training is in [`offline/train.ts`](https://github.com/Ikaleio/dubias/blob/main/offline/train.ts)
+
+## Reranking the top four
+
+Similar models often end up with nearly equal scores. This step takes the top four and compares them again, treating the three replies as one set. With one or two valid replies, modes that allow partial results return the initial ranking. Strict mode gives no ranking.
+
+Reference replies are also grouped in threes, so a full run of 36 prompts gives 12 sets. Every reference set of the four candidates and the set being tested get 20 blocks of features. Each block is standardized over the candidates' reference sets, each row is scaled to unit length, and the rows are averaged within the set, which gives $\varphi_j$. The similarity of two sets is:
+
+$$
+K(a,b)=0.75\sum_{j}\beta_j\,\varphi_j(a)^\top\varphi_j(b)
++0.25\exp\Big(-0.2\sum_{j\in T}\lVert\varphi_j(a)-\varphi_j(b)\rVert^2\Big)
+$$
+
+| Block | Weight $\beta_j$ |
+| --- | --- |
+| Frequency $h$ | 0.288 |
+| Blocks $o$ | 0.072 |
+| Position $p$ and order $t$ | 0.06 each |
+| Repeats: how soon and how often a number returns | 0.12 |
+| Direction changes, rank changes, coverage over time, position of each number, divisibility, overlap between the three replies, spread between the three replies, transitions at distances 2 to 5, transitions over three numbers, step transitions | 0.04 each |
+
+$T$ is five more blocks: size of the turns, distance to the preceding numbers, how fast new numbers appear, variation within windows, and overall statistics.
+
+Kernel ridge regression then gives $\delta_k$, how strongly the replies belong to each candidate. It is added to the first score, $S'_k=S_k+\delta_k$. Scores outside the top four do not change. $G_k$ is the collection of reference sets of candidate $k$:
+
+$$
+\delta_k=\sum_{i\in G_k}\sqrt{w_i}\,\alpha_i,\qquad
+\big(W^{1/2}\tilde KW^{1/2}+\eta I\big)\alpha=W^{1/2}\tilde k,\qquad
+w_i=\frac{1}{\lvert G_k\rvert}
+$$
+
+$\tilde K$ and $\tilde k$ are the similarities centered with the weights $w_i$, and $\eta$ is 0.1 times the mean diagonal value of $W^{1/2}\tilde KW^{1/2}$. The weights of each candidate's sets add up to 1, so a model gains nothing from having more reference replies.
+
+Code: [`sdk/rust/src/rerank/`](https://github.com/Ikaleio/dubias/tree/main/sdk/rust/src/rerank). The website and the command line use a WebAssembly build of it
+
+## Turning scores into confidence [#calibration]
+
+Scores only tell you which model is ahead. This step turns them into confidence values that add up to 100%:
+
+$$
+p_k=\frac{\exp(\tau S'_k)}{\sum_j\exp(\tau S'_j)},\qquad \tau=4.330
+$$
+
+$\tau$ sets how large a lead has to be to count as certain. The method is [temperature scaling](https://arxiv.org/abs/1706.04599). The 36 reference prompts fall into 12 conditions of 3 prompts each. Training leaves out one condition at a time, fits on the rest, and scores the prompts that were left out. This gives 1,441 sets of scores that took no part in training, and $\tau$ is the value with the lowest multiclass log loss on them.
+
+Retraining also holds out a second, nested condition as an acceptance check, which makes 78 fits in total. The log loss must beat always reporting the average accuracy, and the AUC must be above 0.75. Otherwise retraining fails with an error and leaves the existing detector file alone.
+
+$\tau$ was fitted on sets of three replies, so there is no confidence with only one or two valid replies. For how much confidence is enough, see [how to read a result](../results.mdx#confidence).
+
+Code: [`offline/calibrate.ts`](https://github.com/Ikaleio/dubias/blob/main/offline/calibrate.ts)
+
+## Results on the fixed evaluation [#evaluation]
+
+The fixed evaluation uses 6 other prompts in two sets of three, and its replies never enter the reference library. The report of December 30, 2026 planned 182 sets with 546 replies. It has 540 valid replies and 180 complete sets. The two missing sets belong to `kimi-k2.8-preview`, whose subscription quota ran out during collection.
+
+| Metric | 180 complete sets |
+| --- | --- |
+| Top name correct | 169 sets, 93.9% |
+| Correct model in the top three | 97.8% |
+| Model family correct | 97.8% |
+| Binary log loss of the top confidence | 0.1540 |
+| Brier score of the top confidence | 0.0484 |
+| ECE of the top confidence | 0.0455 |
+
+The [evaluation report](https://github.com/Ikaleio/dubias/blob/main/holdout/report/latest.md) lists every set (in Chinese). After you change scoring code, run `bun run holdout:evaluate`. It rebuilds the report and lists the sets whose top name changed. The algorithm was tuned with these scores in view, so the set is good for catching regressions. For an independent accuracy figure, collect new replies.

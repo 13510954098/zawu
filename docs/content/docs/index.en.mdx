@@ -1,0 +1,35 @@
+---
+title: Dubias
+description: Have a model write a few hundred random numbers, compare them with known models, and see which one is behind an API.
+---
+
+# Find out which model is behind an API
+
+Ask it for about 300 random integers from 1 to 355. Dubias compares them with what dozens of known models wrote and tells you which one is closest. A check usually takes three requests.
+
+<DetectButton>Open the detector</DetectButton>
+
+## Why numbers give a model away
+
+Every model has habits when it makes up numbers. The three models below answered the same 36 prompts. Claude Sonnet 5 keeps writing 199, and Qwen3.8 27B likes small numbers such as 12 and 14. Claude Opus 5.6 spreads its numbers evenly, so the order matters too.
+
+<NumberHabits models={["claude-sonnet-5", "qwen3.8-27b", "claude-opus-5.6"]} />
+
+[How it works](./principles/index.mdx) explains the comparison.
+
+## Where to start
+
+<Choices>
+  <Choice title="I have an API key" href="./web/index.mdx">Enter the URL, key and model name on the website and let it run</Choice>
+  <Choice title="I only have a chat window" href="./web/index.mdx">Copy the prompts to the model and paste its replies back</Choice>
+  <Choice title="I want many rounds or models" href="./cli/index.mdx">Run `npx lmfpd@latest` in a terminal</Choice>
+  <Choice title="I want it in my own program" href="./sdk/index.mdx">SDKs for TypeScript, Rust, Go, Python and C#</Choice>
+</Choices>
+
+## You may also want to know
+
+<Choices>
+  <Choice title="It named a different model" href="./results.mdx">Whether it was swapped, and how to check again</Choice>
+  <Choice title="Who sees my API key" href="./web/connection.mdx">Choosing between direct, the site proxy and your own Worker</Choice>
+  <Choice title="My model is not in the library" href="./cli/attested-sampling.mdx">Collect a set of samples with your own access</Choice>
+</Choices>

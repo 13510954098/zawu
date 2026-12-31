@@ -1,0 +1,122 @@
+---
+title: 验收贡献的样本
+description: 给维护者看的步骤：从 Pull Request 里的运行链接开始，验签、入库、评估，再把证据公开。
+---
+
+贡献者交来的 Pull Request 里只有一个链接，指向他仓库里的一次 GitHub Actions 运行。先验签，通过以后再入库。自行打包的文件和本地采的样本一律退回，请对方改用[采样仓库](./attested-sampling.mdx)。
+
+开始前更新到最新的 `main`，在仓库根目录装好依赖，并确认 `gh` 已经登录、电脑上有 `zstd`：
+
+```sh
+git switch main && git pull
+bun install
+gh auth status
+```
+
+## 验签 [#verify]
+
+把 Pull Request 里的链接传进去：
+
+```sh
+bun cli/attested/verify.ts https://github.com/OWNER/REPO/actions/runs/RUN_ID
+```
+
+它会下载样本包，核对签名，再解压到 `data/collections/<批次名>/`。通过时会看到 `Signature OK`，后面是平台、模型名、请求地址、每组的答题数和出过的错误，最后给出接下来要运行的命令。
+
+`Signature OK` 表示原包的签名、指定工作流、GitHub 托管环境和运行编号通过了核对，采样程序的提交也在当前检出版本的历史里。保持在更新后的 `main` 上验签。再核对 `Endpoint` 和回包型号。Azure 和 Google Cloud 地址里的 `redacted` 代替了资源名或项目 ID。
+
+| 看什么 | 怎么处理 |
+| --- | --- |
+| `asked for …, answered as …` | 两个名字应该是同一个型号，后者可以多带日期。 |
+| `Azure reported only the deployment name. The model itself is unconfirmed.` | 部署名是贡献者自己起的，证明不了型号。先不要入库，请他换一个平台重采。 |
+| `reference (…)` 一行 | 必须是 `36/36`，少一题都不能入库。请贡献者点「Re-run failed jobs」，再重新验签。 |
+| 入库档的 `holdout (…)` | 新模型缺题也可以入库，报告会标出未齐的组。已有模型从 OpenRouter 换直连时，六题都要有合格回答。 |
+| 批次名里的型号 | 核对版本号的写法和库里是否一致。快照日期会自动去掉，`claude-mythos-5-2` 会写成 `claude-mythos-5.2`。 |
+
+验签失败时会直接写明原因：
+
+| 提示 | 怎么处理 |
+| --- | --- |
+| `gh run download failed: …` | 样本包可能过期了，或者仓库被删、被改成私有。请贡献者重新运行。 |
+| `gh attestation verify failed: …` | 查看错误详情，先排除网络和权限问题。验签通过前不要入库。 |
+| `… was signed in another run: …` | 样本包来自另一次运行。请贡献者给出正确的链接。 |
+| `… which is not in the history of your checkout. Pull main; if it is still missing, reject the batch.` | 先确认本地有完整的 `main` 历史，更新后再试。仍找不到该提交就退回。 |
+| `… already exists. Move it away to unpack this run.` | 这批以前解压过。把旧目录移走再验一次。 |
+
+## 入库和重训 [#enroll]
+
+先把验签时打印的批次名存进变量，后面的命令都会用到。入库用的是批次里的 `reference` 目录：
+
+```sh
+BATCH="claude-mythos-5.2-anthropic-direct-low-20261226"
+bun run enroll "data/collections/$BATCH/reference" --data-dir ./data --dry-run
+bun run enroll "data/collections/$BATCH/reference" --data-dir ./data
+bun run retrain --data-dir ./data
+```
+
+`--dry-run` 会核对原始请求、回包和重复样本，不写库。全新的批次应显示 `36 new`，已完整入库的同一批次会显示 `0 new` 和 `36 duplicates skipped`。先确认预览结果，再执行写入和重训。保留重训输出中 `METRICS` 开头的那一行，写发布说明时要用。
+
+## 评估 [#evaluate]
+
+先跑一次评估，看加了新模型以后，原来认对的有没有认错：
+
+```sh
+bun run holdout:evaluate
+```
+
+打开 `holdout/report/latest.md`，记下哪些旧模型的第一名变了。然后把新模型的 6 道检验题导进来，再评估一次：
+
+```sh
+bun cli/attested/import-holdout.ts "data/collections/$BATCH"
+bun run holdout:evaluate
+```
+
+顺序不能反。先导入的话，两次评估的题目不一样，报告就不会列出旧模型的变化。
+
+导入时提示 `holdout/manifest.json already has …`，说明这个模型已有检验题。要把 OpenRouter 的检验题换成刚验过签的直连回答，先确认六题都已收齐，再运行下面两条命令。只支持第一次换来源。旧回答保留，评估从本批每题的第一次尝试开始，采用第一条合格回答，不会再请求模型。
+
+```sh
+bun cli/attested/import-holdout.ts "data/collections/$BATCH" --switch-to-direct
+bun run holdout:evaluate
+```
+
+看批次的 `run.json`。`effort` 是入库档，导入脚本只读该档的检验题。有 `high_effort` 时，到 `holdout/<对照档>/samples.jsonl` 找同题回答，按 `AGENTS.md` 的「跨推理档位验收」做对照。对照回答不进参考库，也不会写进固定评估报告。没有 `high_effort` 时，在发布说明里写「未采集」。
+
+## 发布证据 [#publish]
+
+先把发布说明写进 `notes.md`，要写的内容见 `AGENTS.md`「入库工作流」第 8 步，另外附上贡献者那次运行的链接。
+
+验签时，带签名的原包也放进了批次目录。直接上传它，不要重新打包，否则别人就没法验证签名：
+
+```sh
+shasum -a 256 "data/collections/$BATCH/$BATCH.tar.zst"
+gh release create "$BATCH" "data/collections/$BATCH/$BATCH.tar.zst" \
+  --title "$BATCH" --notes-file notes.md -R Ikaleio/dubias-collections
+```
+
+再从公开地址下载一份，核对 SHA-256，并确认签名仍然有效。`OWNER/REPO` 换成贡献者的仓库：
+
+```sh
+COPY="$(mktemp -d)"
+gh release download "$BATCH" -R Ikaleio/dubias-collections --dir "$COPY"
+shasum -a 256 "$COPY/$BATCH.tar.zst"
+gh attestation verify "$COPY/$BATCH.tar.zst" --repo OWNER/REPO \
+  --signer-workflow Ikaleio/dubias/.github/workflows/attested-sampling.yml \
+  --deny-self-hosted-runners
+```
+
+两次的 SHA-256 一致，就可以删掉本地的 `data/collections/<批次名>/`。
+
+## 提交改动 [#commit]
+
+先把新的样本包加进[参考数据页](../reference/data.mdx#batches)的下载列表，再更新 SDK 的测试数据，最后检查一遍：
+
+```sh
+bun run --cwd docs batches
+bun run sdk:generate
+bun run typecheck
+bun run build
+bun run sdk:check
+```
+
+提交信息写成 `feat(data): enroll <Model> from <渠道>`，入库的 Pull Request 里也放一份发布说明的内容。最后在贡献者的 Pull Request 里回复证据的下载地址，告诉他样本已经收录。

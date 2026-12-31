@@ -1,0 +1,278 @@
+---
+title: 函数与字段
+description: 查 SDK 的函数签名、检测参数、进度回调、返回字段和报错。
+---
+
+写代码时在这里查名字和默认值。第一次用先看[在程序里检测](./index.mdx)。
+
+## 函数
+
+```ts tab="TypeScript"
+export async function loadDetector(options: LoadOptions = {}): Promise<Detector>
+
+class Detector {
+  readonly builtAt: string
+  async detect(config: DetectConfig, { signal, onSample }: DetectOptions = {}): Promise<DetectResult>
+  analyze(outputs: Output[], options: { strict?: boolean } = {}): Analysis
+}
+
+export function generateChallenges(count = 3): Challenge[]
+export async function requestSample(config: DetectConfig, challenge: Challenge): Promise<Sample>
+export function buildRequest(config: DetectConfig, prompt: string):
+  { url: string; headers: Record<string, string>; body: Record<string, unknown> } | { error: string }
+export function parseNumbers(text: string): number[]
+```
+
+```rust tab="Rust"
+impl Detector {
+    pub fn load(options: &LoadOptions) -> Result<Self, Error>
+    pub fn built_at(&self) -> &str
+    pub fn detect(&self, config: &DetectConfig) -> Result<DetectResult, Error>
+    pub fn detect_with(
+        &self,
+        config: &DetectConfig,
+        mut on_sample: impl FnMut(usize, &Sample) + Send,
+    ) -> Result<DetectResult, Error>
+    pub fn analyze(&self, outputs: &[Output], strict: bool) -> Result<Analysis, Error>
+}
+
+impl DetectConfig {
+    pub fn new(base_url: impl Into<String>, api_key: impl Into<String>, model: impl Into<String>) -> Self
+}
+
+pub fn generate_challenges(count: usize) -> Result<Vec<Challenge>, Error>
+pub fn request_sample(config: &DetectConfig, challenge: &Challenge) -> Sample
+pub fn build_request(config: &DetectConfig, prompt: &str) -> Result<Request, Error>
+pub fn parse_numbers(text: &str) -> Vec<u32>
+```
+
+```go tab="Go"
+func Load(ctx context.Context, options LoadOptions) (*Detector, error)
+
+func (d *Detector) BuiltAt() string
+func (d *Detector) Detect(ctx context.Context, config DetectConfig, options ...DetectOption) (*DetectResult, error)
+func (d *Detector) Analyze(outputs []Output, strict bool) (*Analysis, error)
+func OnSample(fn func(index int, sample Sample)) DetectOption
+
+func GenerateChallenges(count int) ([]Challenge, error)
+func RequestSample(ctx context.Context, config DetectConfig, challenge Challenge) Sample
+func BuildRequest(config DetectConfig, prompt string) (*Request, error)
+func ParseNumbers(text string) []int
+```
+
+```python tab="Python"
+def load(source: str | Sequence[str] = DEFAULT_DATA_URLS, cache: str | os.PathLike[str] | None = None,
+         ttl: float = 86400.0) -> Detector
+
+class Detector:
+    @property
+    def built_at(self) -> str
+    def detect(self, base_url: str, api_key: str, model: str, *, api: str = "responses", effort: str = "",
+               service_tier: str = "default", stream: bool = True, strict: bool = False, count: int = 3,
+               parallel: int = 3, timeout: float = 120.0,
+               on_sample: Callable[[int, Sample], None] | None = None) -> DetectResult
+    def analyze(self, outputs: Sequence[Output], strict: bool = False) -> Analysis
+
+def generate_challenges(count: int = 3) -> list[Challenge]
+def request_sample(config: Mapping[str, Any], challenge: Challenge) -> Sample
+def build_request(config: Mapping[str, Any], prompt: str) -> dict[str, Any]
+def parse_numbers(text: str) -> list[int]
+```
+
+```csharp tab="C#"
+// Lmfpd.Detector
+static Detector Load(string directory)
+static Detector Load(Stream bank, Stream detector)
+string BuiltAt { get; }
+Task<DetectResult> DetectAsync(DetectConfig config, Action<int, Sample>? onSample = null,
+    HttpMessageHandler? handler = null, CancellationToken cancellationToken = default)
+Analysis Analyze(Output[] outputs, bool strict = false)
+
+static Challenge[] GenerateChallenges(int count = 3)
+static Challenge GenerateChallenge(int expectedCount)
+static Task<Sample> RequestSampleAsync(DetectConfig config, Challenge challenge,
+    HttpMessageHandler? handler = null, CancellationToken cancellationToken = default)
+static Request BuildRequest(DetectConfig config, string prompt)
+static int[] ParseNumbers(string text)
+```
+
+| TypeScript | 做什么 |
+| --- | --- |
+| `loadDetector` | 读取参考数据，参数见[参考数据](./data.mdx) |
+| `detect` | 出题、请求接口、打分，一次做完 |
+| `analyze` | 给一到三条已有的回答打分，不发请求 |
+| `generateChallenges` | 出一到三道题，每道要求写 292 到 332 个数 |
+| `requestSample` | 只发一道题，返回检查过的回答，不打分 |
+| `buildRequest` | 返回 `detect` 会发出的请求，但不发送 |
+| `parseNumbers` | 从一段文字里取出 1 到 355 的整数 |
+| `builtAt` | 参考数据的生成时间，可以用来区分数据版本 |
+
+其他语言的函数用途相同。Python 的 `request_sample` 和 `build_request` 接收一个字典，键名和 `detect` 的参数一样。
+
+`buildRequest` 返回的请求头里有你的 Key，不要把它整个打进日志。
+
+C# 用 `System.Text.Json` 保存 `DetectConfig` 时会省略 `ApiKey`。重新加载配置后，记得补上 Key。
+
+## 检测参数 [#detect-config]
+
+TypeScript 用 `baseUrl` 这样的写法，Rust 和 Python 用 `base_url`，Go 用 `BaseURL`，C# 用 `BaseUrl`，通过 `new DetectConfig(baseUrl, apiKey, model)` 创建配置。下表列 TypeScript 的名字，Go 有差别的地方另外注明。
+
+| 参数 | 默认 | 说明 |
+| --- | --- | --- |
+| `baseUrl` | 必填 | 接口地址，可以写到 `/v1`，也可以写完整的请求地址 |
+| `apiKey` | 必填 | 接口的 Key |
+| `model` | 必填 | 请求用的型号，照抄接口文档 |
+| `api` | `responses` | `responses`、`chat_completions`、`messages` 或 `gemini` |
+| `effort` | 空 | 推理强度，为空时不发送 |
+| `serviceTier` | `default` | `flex`、`default`、`fast` 或 `ultrafast`，`default` 不发送这个字段 |
+| `stream` | `true` | 是否用流式输出；Go 写成 `NoStream: true` 来关闭 |
+| `count` | `3` | 出几道题，1 到 3；少于 3 时没有置信度 |
+| `parallel` | `3` | 同时发几个请求，1 到 3 |
+| `strict` | `false` | 要求三条回答都有效，并且不截断多写的数；`count` 必须是 3 |
+| `timeout` | `120` 秒 | 等第一个字节的时间，不用流式时是等完整回答的时间；`0` 表示不限时 |
+
+几处容易填错的地方：
+
+- 地址里只有域名时会补上 `/v1`，Gemini 补 `/v1beta`。已经带了路径就原样往后接，所以 `https://api.example.com/openai` 会请求 `/openai/responses`，不会自动加 `/v1`。
+- `effort` 原样发给接口，填对方支持的值。`messages` 填 `none` 会关闭思考。`gemini` 可以填 `minimal`、`low`、`medium`、`high`、`xhigh`、`none`，或者思考预算的整数。
+- `messages` 请求固定带 `max_tokens: 8192`，思考也算在里面。推理强度开得太高，回答可能写不完，这条就会失败。
+- `serviceTier` 在 `messages` 里以 `speed` 字段发送。`gemini` 的 `fast` 对应官方的 `priority`，不支持 `ultrafast`。
+- Go 的 `Timeout` 是 `time.Duration`，写 `0` 等于默认的 120 秒，写负数才是不限时。
+
+请求不跟随重定向。接口换过域名的话，直接填新地址。
+
+接口在 `opencode.ai` 上时用 TypeScript 或 C#，这两种 SDK 会带上对方要求的会话请求头。C# 传入自定义 `handler` 时，请关闭自动重定向。
+
+## 显示进度 [#progress]
+
+传一个回调函数，每条样本有变化时都会调用它，第一个参数是题目的序号，从 0 开始：
+
+```ts tab="TypeScript"
+const result = await detector.detect(config, {
+  onSample: (index, sample) => console.log(index + 1, sample.state, `${sample.count}/${sample.expected_count}`),
+})
+```
+
+```rust tab="Rust"
+let result = detector.detect_with(&config, |index, sample| {
+    println!("{} {:?} {}/{}", index + 1, sample.state, sample.count, sample.expected_count);
+})?;
+```
+
+```go tab="Go"
+result, err := detector.Detect(ctx, config, lmfpd.OnSample(func(index int, sample lmfpd.Sample) {
+	fmt.Printf("%d %s %d/%d\n", index+1, sample.State, sample.Count, sample.ExpectedCount)
+}))
+```
+
+```python tab="Python"
+def show(index, sample):
+    print(index + 1, sample["state"], f'{sample["count"]}/{sample["expected_count"]}')
+
+result = detector.detect(base_url, api_key, model, on_sample=show)
+```
+
+```csharp tab="C#"
+var result = await detector.DetectAsync(config, (index, sample) =>
+    Console.WriteLine($"{index + 1} {sample.State} {sample.Count}/{sample.ExpectedCount}"));
+```
+
+每条样本先是 `queued`，发出请求后变成 `waiting`，收到第一个字节后变成 `streaming`，最后停在 `complete`、`truncated`、`failed` 或 `cancelled`。不用流式时没有 `streaming`。同一个状态可能连续出现很多次，因为每收到一段文字都会通知一次。
+
+回调不会同时执行两个。在 Rust、Go、Python 和 C# 里，回调跑得慢会拖慢取样，耗时的事放到别处做。
+
+回调出错时，TypeScript 抛出未捕获的异常，检测继续。Python 的 `detect` 会抛出原异常。C# 的 `DetectAsync` 会取消同一轮中尚未完成的请求，再抛出原异常。Rust 的 panic 会从 `detect_with` 传出来。Go 的 panic 会让程序退出。
+
+## 返回字段
+
+下面是 TypeScript、Rust 和 Python 的字段名。Go 和 C# 用 `ResponseModel` 这样的写法。Go 转成 JSON 后和下表一致。C# 要得到相同的字段名，把 `JsonSerializerOptions.PropertyNamingPolicy` 设为 `JsonNamingPolicy.SnakeCaseLower`。
+
+### `detect` 的结果
+
+| 字段 | 内容 |
+| --- | --- |
+| `challenges` | 这一轮的题目，每道有 `id`、`expected_count` 和 `prompt` |
+| `samples` | 每道题的回答，顺序和 `challenges` 相同 |
+| `analysis` | 打分结果；没有有效回答或已取消时为空 |
+| `error` | 没有排名的原因；有排名时为空 |
+
+### 样本
+
+| 字段 | 内容 |
+| --- | --- |
+| `state` | `complete` 是正常写完；`truncated` 是写够了要求的数量，后面的不再读，同样有效 |
+| `text` | 用来打分的文字，多写的数已经去掉 |
+| `raw_text` | 收到的原文 |
+| `count` | 读出了多少个数 |
+| `expected_count` | 题目要求多少个数 |
+| `first_byte_ms` | 从发出请求到第一个字节的毫秒数，不用流式时算到完整回答 |
+| `response_model` | 接口在回包里写的型号 |
+| `response_id` | 接口返回的请求编号，找服务商查问题时用得上 |
+| `error` | 这条失败的原因 |
+
+### 打分结果
+
+| 字段 | 内容 |
+| --- | --- |
+| `decision` | `scored`、`partial`、`not_model` 或 `unscorable`，含义见[看返回的结果](./index.mdx#results) |
+| `prediction`、`prediction_name` | 排第一的模型，前者是标识，后者是显示名称 |
+| `family_prediction`、`family_prediction_name` | 排第一的模型属于哪个系列 |
+| `results` | 全部候选，从最像到最不像；没有排名时是空列表 |
+| `ranking_score` | 排第一的分数，只能在同一次结果里比大小 |
+| `probability` | 排第一的置信度，0 到 1；精确重放或不足三条有效回答时为空 |
+| `replay` | 参考库命中和本轮重复样本对，未命中时为 `null` |
+| `probability_status` | `reference_calibrated` 表示有置信度，`unavailable` 表示没有 |
+| `probability_scope` | 有置信度时是 `reference-closed-set`，表示只在参考库的模型之间分配 |
+| `calibration` | 置信度校准的编号和参数，记录版本时用 |
+| `used_outputs` | 用了几条有效回答 |
+| `diagnostics` | 每条回答读出多少个数、至少要多少、有没有采用、有多少个数超出范围 |
+| `sequence` | 判断数字像不像模型写的用到的几个数，见[排名怎么算](../principles/ranking.mdx#sequence-check)。C# 中没有相邻数字可比较时，`SmallStepShare` 为空 |
+| `method` | 打分方法的名称 |
+| `model_version` | 检测器的 SHA-256，记录版本时用 |
+| `evidence` | 一句英文说明，写着为什么是这个 `decision` |
+
+`replay.references` 为每条命中的回答保留一个最接近的参考样本，字段为 `sample`、`model`、`reply_length`、`reference_length` 和 `edits`。`replay.pairs` 给出样本编号 `a`、`b`、较短数列的长度 `length` 和改动次数 `edits`。编号从 1 开始，跳过无效回答时保留原编号。任一项的 `edits` 为 0 时，所有候选的置信度和本轮 `calibration` 都为空。仅有非零命中时只给[警告](../results.mdx#replay)。
+
+`results` 里每一项有 `model`、`display_name`、`family`、`family_name`、`score` 和 `probability`。
+
+判断有没有结果看 `decision`。`evidence.insufficient` 在所有情况下都是 `true`，不要拿它做判断。
+
+## 报错
+
+| 函数 | 什么时候报错 |
+| --- | --- |
+| `loadDetector` | 数据下载不到、读不出来，或者 SDK 版本太旧 |
+| `detect` | 参数不对时会报错。请求失败写在样本的 `error` 里。回调抛出异常时，见[显示进度](#progress) |
+| `analyze` | 回答不是一到三条，或 `expected_count` 不是正整数 |
+| `generateChallenges` | `count` 不在 1 到 3 之间 |
+| `requestSample` | TypeScript 和 Python 在参数不对时报错，Rust、Go 和 C# 写进样本的 `error` |
+| `buildRequest` | 参数不对；TypeScript 不抛异常，返回 `{ error }` |
+
+TypeScript 抛出 `Error`，Python 抛出 `LmfpdError`，Rust 和 Go 返回错误值。C# 的参数错误会抛出 `ArgumentException`。
+
+样本 `error` 里的 Key 会换成 `[REDACTED]`，最多保留 500 个字符。遇到「Too few valid numbers」，说明回答里读出的数不够，多半是模型拒绝了，或者只写了一小段。
+
+## 取消和超时
+
+在 TypeScript 和 C# 中，如果调用前就已取消，返回的 `challenges` 和 `samples` 都是空数组，进度回调也不会执行。
+
+TypeScript、Go 和 C# 可以中途取消。取消后 `error` 会写明这一轮没有打分，已经发出的请求仍可能计费：
+
+```ts tab="TypeScript"
+const result = await detector.detect(config, { signal: AbortSignal.timeout(300_000) })
+```
+
+```go tab="Go"
+ctx, cancel := context.WithTimeout(context.Background(), 5*time.Minute)
+defer cancel()
+result, err := detector.Detect(ctx, config)
+```
+
+```csharp tab="C#"
+using var deadline = new CancellationTokenSource(TimeSpan.FromMinutes(5));
+var result = await detector.DetectAsync(config, cancellationToken: deadline.Token);
+```
+
+Rust 和 Python 不能取消，调用会一直占着当前线程。异步程序里把它放到单独的线程，例如 `asyncio.to_thread` 或 `tokio::task::spawn_blocking`。
+
+`timeout` 只管到第一个字节。流式回答开始之后就不再计时，对方中途卡住会一直等。TypeScript、Go 和 C# 可以像上面那样加一个总时限；Rust 和 Python 需要硬性时限时，放到子进程里跑。

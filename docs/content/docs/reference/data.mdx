@@ -1,0 +1,112 @@
+---
+title: 参考数据
+description: 参考数据有哪些文件、哪些不能手改，一行样本里有什么字段，以及怎么下载和核对每批样本的原始记录。
+---
+
+Dubias 用来比对的数据都在仓库的 [`data/`](https://github.com/Ikaleio/dubias/tree/main/data) 目录里。只想知道某个模型在不在库里，去[样本库](https://lm.ikale.io/#/library)搜名字更快。想查一批样本是怎么采来的，直接看[下载和核对](#batches)。
+
+## 有哪些文件
+
+| 文件 | 内容 | 由谁生成 | 能不能手改 |
+| --- | --- | --- | --- |
+| `enrollment-suite.json` | 采参考样本用的 36 道固定题。 | 仓库自带 | 不能。所有模型答的是同一套题，题目变了就没法互相比。 |
+| `unified_reference.jsonl` | 全部参考回答的原文，一行是一个批次。 | `fpd enroll` 追加 | 不能。它的 SHA-256 记在 `unified_bank.json` 里，改动以后入库和重训都会报错。 |
+| `unified_bank.json` | 从参考回答算出的统计，包括每个模型写各个数的次数。 | `fpd enroll` 重算 | 不能。 |
+| `shared_detector.bin` | 训练好的排序参数和置信度参数，检测时用它打分。 | `fpd retrain` | 不能。 |
+| `tokenizer_bank.json` | [分词器探测](../principles/tokenizer.mdx)用的测试文字、各类分词器的计数和型号对应关系。 | 仓库外的 `llm-tokenizer-fingerprint` 工具 | 只能改 `api_models` 和 `aliases`，用来补型号。重新生成文件时要把改动带上。 |
+| `fingerprint_palette.json` | 样本库里指纹色图的配色参数，不影响检测结果。 | `bun offline/palette.ts` | 不能。重算会改变所有模型的颜色。 |
+| `collections/` | 你在本机采的批次，Git 不跟踪。 | `fpd sample` | 不能。入库时会逐条核对原始记录。 |
+
+要加模型，按[建自己的参考库](../cli/sampling.mdx)里的顺序采样、入库、重训，这几个文件会自动更新。
+
+仓库的 `holdout/` 目录放[固定评估](../principles/ranking.mdx#evaluation)的题目和回答。不要把它们加进参考库，否则评估成绩会虚高。
+
+## 参考批次里有哪些字段
+
+`unified_reference.jsonl` 的每一行是一次采样，`samples` 里是这一批的回答。看某个模型的样本从哪些渠道来、用了什么推理强度，可以这样查：
+
+```sh
+jq -r 'select(.model.id == "kimi-k3.2-flash")
+  | [.id, .source.channel, .request.reasoning_effort, (.samples | length)]
+  | @tsv' data/unified_reference.jsonl
+```
+
+早期导入的记录有些信息已经找不到了，对应的字段是 `null`。
+
+### 批次
+
+| 字段 | 内容 |
+| --- | --- |
+| `schema_version` | 格式版本，目前是 `1`。 |
+| `id` | 批次编号，不重复。 |
+| `purpose` | 固定是 `reference`，其他用途的数据不能入库。 |
+| `created_at` | 开始采样的时间。 |
+| `model.id` | 模型在参考库里的名字，也就是检测结果里显示的名字。 |
+| `model.display_name` | 显示用的名字，只在和 `model.id` 不同时才有。 |
+| `model.family`、`model.family_name` | 模型家族的标识和名称。 |
+| `source.channel` | 采样渠道，例如 `openrouter/anthropic`。用订阅采的以 `-subscription` 结尾。 |
+| `source.endpoint` | 请求的接口地址。 |
+| `request.model` | 请求里写的模型名。 |
+| `request.format` | 接口协议：`chat_completions`、`responses`、`messages` 或 `gemini`。 |
+| `request.stream` | 是否流式输出。 |
+| `request.reasoning_effort` | 请求的推理强度。空字符串或 `default` 表示没有发送这个参数。 |
+| `request.response_models` | 接口返回的模型名必须在这个列表里，回答才会被接受。 |
+| `request.temperature`、`request.max_tokens` | 温度和输出上限，只有部分导入的批次才有。 |
+| `plan.suite_sha256` | 采样时所用题库的 SHA-256。 |
+| `plan.challenge_ids` | 计划要答的题号。 |
+| `imported_from` | 只在导入的批次里有，记录来源文件 `file` 和它的 `sha256`；从公开仓库导入的还有 `repository` 和 `commit`。 |
+| `samples` | 这一批的回答，字段见下表。 |
+
+### 回答
+
+| 字段 | 内容 |
+| --- | --- |
+| `id` | 回答编号，新批次是批次编号加题号。 |
+| `challenge_id` | 题号，参考题从 `query-01` 到 `query-36`。部分导入的记录另有编号。 |
+| `condition` | 题目条件，例如 `environment-07`。12 种条件的区别在于有没有系统提示、题目前面垫了多长的文字。改过提示词或推理强度的题，后面会多一段后缀。 |
+| `expected_count` | 要求写多少个数。 |
+| `system_prompt` | 系统提示，没有时是空字符串。 |
+| `prompt` | 实际发出的题目。 |
+| `base_prompt`、`user_prefix` | 题目本身和前面垫的文字，只有部分导入的记录才有。 |
+| `reasoning_effort` | 只在这道题的推理强度和整批不同时才有。 |
+| `attempt` | 采用的是第几次尝试。 |
+| `started_at`、`finished_at` | 请求开始和结束的时间。 |
+| `actual_channel` | 实际走的渠道。 |
+| `provider_reported` | 接口报告的供应商，例如 OpenRouter 实际转给了谁。 |
+| `response_model` | 接口返回的模型名。 |
+| `response_id` | 接口返回的响应编号。 |
+| `text` | 回答原文。 |
+| `completion` | 是否写完：`complete` 写完了，`truncated` 被截断，`unknown` 没有记录。 |
+| `finish_reason` | 接口返回的结束原因。 |
+| `usage` | 接口返回的用量。 |
+| `note` | 备注，例如为什么改了题目、为什么采用被截断的回答。 |
+| `evidence_path` | 原始请求和回包在压缩包里的位置，相对于批次目录。早期导入的记录写的是原来的文件位置。 |
+
+从网站的样本库点「导出全部样本」得到的是同一份数据，只把私有接口的域名换成了 `private.invalid`，所以它的 SHA-256 和仓库里的文件不同。
+
+## 下载和核对每批样本 [#batches]
+
+采样时的原始请求和回包打包放在 [dubias-collections](https://github.com/Ikaleio/dubias-collections/releases)。在下面搜模型名，下载压缩包，再算一遍 SHA-256：
+
+```sh tab="macOS"
+shasum -a 256 minimax-m4-openrouter-minimax-low-20261204.tar.zst
+```
+
+```sh tab="Linux"
+sha256sum minimax-m4-openrouter-minimax-low-20261204.tar.zst
+```
+
+```powershell tab="Windows PowerShell"
+Get-FileHash minimax-m4-openrouter-minimax-low-20261204.tar.zst
+```
+
+算出的值应当和列表一致，不一样就重新下载。要核对签名包的工作流和运行编号，见[验收贡献的样本](../cli/attested-review.mdx#verify)。
+
+每个包在单独的空目录里用 `tar --zstd -xf 文件名` 解压，避免多个签名包写到同一个 `attested/` 目录。提示找不到 `zstd` 时先装一个，macOS 上运行 `brew install zstd`。
+
+- 签名包的参考批次在 `attested/reference/`，从这里按 `evidence_path` 查原始记录。检验题在 `attested/holdout/<档位>/`，实际档位见 `attested/run.json`。
+- 旧格式的参考批次在 `data/collections/` 下，文件名以 `holdout-` 开头的包单独保存固定评估记录。
+
+<Batches />
+
+有些早期样本是从别处导入的，没有单独的压缩包，来源写在那一行的 `imported_from` 里。

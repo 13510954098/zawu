@@ -1,0 +1,8 @@
+{
+  "title": "Proxy API",
+  "pages": [
+    "index",
+    "checkProxy",
+    "relayRequest"
+  ]
+}

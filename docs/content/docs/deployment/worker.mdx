@@ -1,0 +1,88 @@
+---
+title: 部署自己的转发 Worker
+description: 让请求和 Key 只经过你自己的 Cloudflare 账号，不经过本站。
+---
+
+有些接口不允许网页直接调用，必须有人转发一下。如果你不想让 Key 经过本站，就在自己的 Cloudflare 账号里部署一个 Worker 来转发，网页照常用 lm.ikale.io。
+
+需要一个 Cloudflare 账号。免费版每天有 10 万次请求，测一次通常只用几次。接口本来就允许网页直连时用不着 Worker，把「连接方式」选成「直连」就行。
+
+## 选一种部署方式
+
+| 方式 | 适合谁 | 以后怎么更新 |
+| --- | --- | --- |
+| Playground | 想最快用上，没有 GitHub 账号也行 | 在 Cloudflare 后台粘贴新代码 |
+| 部署到 Cloudflare | 有 GitHub 或 GitLab 账号，想用仓库管理 | 改仓库里的文件，自动重新部署 |
+| 命令行 | 已经下载了 Dubias 的代码 | 拉取新代码后再运行一次命令 |
+
+前两种的按钮在网页上：展开「API 配置」，把「连接方式」选成「自建 Worker」，就会出现「部署自己的 Worker」。
+
+### Playground
+
+点「在 Playground 中打开」，代码会自动载入。点 Deploy，登录 Cloudflare，按提示完成。如果没有弹出新标签页，是浏览器拦截了，允许本站打开弹出窗口后再点一次。
+
+### 部署到 Cloudflare
+
+点「部署到 Cloudflare」。Cloudflare 会在你的 GitHub 或 GitLab 账号里建一个仓库，再从那里部署。
+
+### 命令行
+
+在 Dubias 仓库里运行：
+
+```sh
+bun install
+bunx wrangler login
+bun run deploy:worker
+```
+
+## 填进网页并检查
+
+部署完会得到一个地址，形如 `https://dubias-api-proxy.<你的子域>.workers.dev`。把它填进「Worker 地址」，点「检查代理」：
+
+| 看到的提示 | 怎么办 |
+| --- | --- |
+| Worker 可用。 | 可以开始检测了 |
+| 该地址有响应，但不允许本页面读取。 | 把你打开网页的地址加进 [`ALLOWED_ORIGINS`](#allowed-origins) |
+| 该地址有响应，但不是 Dubias 代理。 | 地址填错了，或者部署的不是 `worker/main.js` |
+| 无法连接该地址。 | 检查有没有拼错；`workers.dev` 在一些网络里打不开，可以在 Cloudflare 后台给 Worker 绑一个自己的域名 |
+
+地址保存在当前浏览器里，对所有 API 配置生效。
+
+## 允许哪些网页使用 [#allowed-origins]
+
+`ALLOWED_ORIGINS` 决定哪些网站的页面可以调用你的 Worker。默认只有 `https://lm.ikale.io`，用本站检测不用改。你自己部署了网站时，把它的地址加进去，用逗号隔开：
+
+```text
+https://lm.ikale.io,https://dubias.example.com
+```
+
+写的时候注意：
+
+- 要带 `https://`。只写 `dubias.example.com` 会被忽略。
+- 端口不同算不同的网站，本机调试要写 `http://localhost:5173` 这样的完整地址。
+- 不支持 `https://*.example.com`，每个子域名都要单独写。
+- 写 `*` 会允许所有网站。
+
+在哪里改，取决于你怎么部署的：
+
+| 部署方式 | 在哪里改 |
+| --- | --- |
+| Playground | Cloudflare 后台打开这个 Worker，在 Settings 的变量设置里添加 `ALLOWED_ORIGINS` |
+| 部署到 Cloudflare | 改你那份仓库里的 `wrangler.json`，提交后自动生效 |
+| 命令行 | 改 `worker/wrangler.json`，再运行 `bun run deploy:worker` |
+
+用后两种方式时不要去后台改，下次部署会被文件里的值覆盖。
+
+## 保护好地址和日志
+
+`ALLOWED_ORIGINS` 只能拦住别的网页，拦不住脚本。知道 Worker 地址的人可以带着他自己的 Key 用它转发，占用你的请求额度，但拿不到你的 Key。所以不要公开这个地址。发现有人在用，就删掉这个 Worker，换个名字重新部署。
+
+Worker 的代码不保存也不打印 Key。用后两种方式部署时，Cloudflare 的运行日志是关着的。Playground 部署的 Worker 可能默认开着日志，它会遮住 `Authorization` 里的 Key，也不记录请求正文；不想留下访问记录，就在这个 Worker 的 Settings 里关掉 Observability。
+
+如果你自己改了 `main.js`，不要把请求头或请求正文打进日志，里面有 Key 和你填的自定义请求头。
+
+## 提示要更新 Worker 时
+
+网页提示「这个 Worker 不支持自定义请求头」或者代理不支持获取模型列表时，说明你部署的是旧版。把 [`worker/main.js`](https://github.com/Ikaleio/dubias/blob/main/worker/main.js) 的最新内容复制过去：Playground 部署的在 Cloudflare 后台编辑代码，「部署到 Cloudflare」的改你仓库里的 `main.js`。命令行部署的拉取新代码后再运行 `bun run deploy:worker`。
+
+Worker 接受哪些地址和请求头，见[转发代理的规则](../reference/proxy-api/index.mdx)。
